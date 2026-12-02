@@ -671,7 +671,7 @@
 "id": "00-0032104",
 "last_pct": 0.32,
 "pos": "RB",
-"snap_pct": 0.118,
+"snap_pct": 0.117,
 "snaps": 55,
 "team": "JAX",
 "weeks": [
@@ -3249,7 +3249,7 @@
 "id": "00-0039338",
 "last_pct": 0.19,
 "pos": "TE",
-"snap_pct": 0.772,
+"snap_pct": 0.773,
 "snaps": 403,
 "team": "LV",
 "weeks": [
@@ -3885,7 +3885,7 @@
 "id": "00-0039918",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.983,
+"snap_pct": 0.982,
 "snaps": 552,
 "team": "CHI",
 "weeks": [
@@ -4546,7 +4546,7 @@
 "id": "00-0036358",
 "last_pct": 0.88,
 "pos": "WR",
-"snap_pct": 0.818,
+"snap_pct": 0.817,
 "snaps": 700,
 "team": "DAL",
 "weeks": [
@@ -5641,7 +5641,7 @@
 "id": "00-0041326",
 "last_pct": 0.44,
 "pos": "RB",
-"snap_pct": 0.282,
+"snap_pct": 0.283,
 "snaps": 154,
 "team": "NO",
 "weeks": [
@@ -8696,7 +8696,7 @@
 "id": "00-0035250",
 "last_pct": 0.46,
 "pos": "RB",
-"snap_pct": 0.367,
+"snap_pct": 0.368,
 "snaps": 194,
 "team": "NYG",
 "weeks": [
@@ -13853,7 +13853,7 @@
 "id": "00-0038938",
 "last_pct": 0.09,
 "pos": "WR",
-"snap_pct": 0.083,
+"snap_pct": 0.082,
 "snaps": 22,
 "team": "NYG",
 "weeks": [
@@ -19148,7 +19148,7 @@
 "id": "00-0034577",
 "last_pct": 0.01,
 "pos": "QB",
-"snap_pct": 0.037,
+"snap_pct": 0.038,
 "snaps": 11,
 "team": "BUF",
 "weeks": [
@@ -26415,7 +26415,7 @@
 "id": "00-0035039",
 "last_pct": 0.47,
 "pos": "TE",
-"snap_pct": 0.223,
+"snap_pct": 0.222,
 "snaps": 62,
 "team": "CHI",
 "weeks": [
@@ -26626,7 +26626,7 @@
 "id": "00-0041314",
 "last_pct": 0.22,
 "pos": "TE",
-"snap_pct": 0.233,
+"snap_pct": 0.232,
 "snaps": 60,
 "team": "NE",
 "weeks": [
