@@ -1,12 +1,12 @@
 {
  "_meta": {
   "season": 2026,
-  "week": 12,
-  "fetched_at": "2026-11-28T21:57:29Z",
+  "week": 13,
+  "fetched_at": "2026-12-02T08:05:52Z",
   "scoring": "half_ppr",
-  "games_covered": 16,
-  "games_priced": 11,
-  "players_projected": 405,
+  "games_covered": 14,
+  "games_priced": 14,
+  "players_projected": 374,
   "flags": {
    "blowout": {
     "min_abs_spread": 7.0,
@@ -33,1966 +33,2347 @@
  },
  "games": [
   {
-   "id": "401873079",
-   "away": "GB",
+   "id": "401873096",
+   "away": "KC",
    "home": "LAR",
-   "total": null,
-   "favorite": null,
-   "spread": null,
-   "implied": null,
+   "total": 42.5,
+   "favorite": "KC",
+   "spread": 2.5,
+   "implied": {
+    "KC": 22.5,
+    "LAR": 20.0
+   },
    "indoor": false,
-   "kick": "2026-11-26T01:00Z",
+   "kick": "2026-12-04T01:15Z",
    "blowout": false,
    "shootout": false,
    "def_out": {
-    "GB": [
-     {
-      "name": "Zaire Franklin",
-      "pos": "LB",
-      "status": "Out",
-      "part": "Shin"
-     }
-    ],
+    "KC": [],
     "LAR": []
    }
   },
   {
-   "id": "401873081",
-   "away": "CHI",
-   "home": "DET",
-   "total": null,
-   "favorite": null,
-   "spread": null,
-   "implied": null,
+   "id": "401873098",
+   "away": "DET",
+   "home": "ATL",
+   "total": 54.5,
+   "favorite": "DET",
+   "spread": 5.5,
+   "implied": {
+    "DET": 30.0,
+    "ATL": 24.5
+   },
    "indoor": true,
-   "kick": "2026-11-26T18:00Z",
+   "kick": "2026-12-06T18:00Z",
    "blowout": false,
    "shootout": false,
    "def_out": {
-    "CHI": [
-     {
-      "name": "Isaac Yiadom",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Coach's Decision"
-     },
-     {
-      "name": "Jayden Loving",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Coach's Decision"
-     }
-    ],
-    "DET": [
-     {
-      "name": "DJ Wonnum",
-      "pos": "LB",
-      "status": "Out",
-      "part": "Back"
-     },
-     {
-      "name": "Chuck Clark",
-      "pos": "S",
-      "status": "Out",
-      "part": "Hamstring"
-     },
-     {
-      "name": "Ennis Rakestraw Jr.",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Shoulder"
-     },
-     {
-      "name": "Tyrus Wheat",
-      "pos": "LB",
-      "status": "Out",
-      "part": "Coach's Decision"
-     },
-     {
-      "name": "Keith Abney II",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Coach's Decision"
-     }
-    ]
+    "DET": [],
+    "ATL": []
    }
   },
   {
-   "id": "401873080",
-   "away": "PHI",
-   "home": "DAL",
-   "total": null,
-   "favorite": null,
-   "spread": null,
-   "implied": null,
+   "id": "401873100",
+   "away": "JAX",
+   "home": "CHI",
+   "total": 46.5,
+   "favorite": "CHI",
+   "spread": 3.5,
+   "implied": {
+    "JAX": 21.5,
+    "CHI": 25.0
+   },
+   "indoor": false,
+   "kick": "2026-12-06T18:00Z",
+   "blowout": false,
+   "shootout": false,
+   "def_out": {
+    "JAX": [],
+    "CHI": []
+   }
+  },
+  {
+   "id": "401873097",
+   "away": "CIN",
+   "home": "CLE",
+   "total": 42.5,
+   "favorite": "CIN",
+   "spread": 6.5,
+   "implied": {
+    "CIN": 24.5,
+    "CLE": 18.0
+   },
+   "indoor": false,
+   "kick": "2026-12-06T18:00Z",
+   "blowout": false,
+   "shootout": false,
+   "def_out": {
+    "CIN": [],
+    "CLE": []
+   }
+  },
+  {
+   "id": "401873102",
+   "away": "WSH",
+   "home": "TEN",
+   "total": 45.5,
+   "favorite": "WSH",
+   "spread": 4.5,
+   "implied": {
+    "WSH": 25.0,
+    "TEN": 20.5
+   },
+   "indoor": false,
+   "kick": "2026-12-06T18:00Z",
+   "blowout": false,
+   "shootout": false,
+   "def_out": {
+    "WSH": [],
+    "TEN": []
+   }
+  },
+  {
+   "id": "401873099",
+   "away": "GB",
+   "home": "NO",
+   "total": 43.5,
+   "favorite": "GB",
+   "spread": 6.5,
+   "implied": {
+    "GB": 25.0,
+    "NO": 18.5
+   },
    "indoor": true,
-   "kick": "2026-11-26T21:30Z",
+   "kick": "2026-12-06T18:00Z",
+   "blowout": false,
+   "shootout": false,
+   "def_out": {
+    "GB": [],
+    "NO": []
+   }
+  },
+  {
+   "id": "401873095",
+   "away": "SF",
+   "home": "NYG",
+   "total": 45.5,
+   "favorite": "SF",
+   "spread": 6.5,
+   "implied": {
+    "SF": 26.0,
+    "NYG": 19.5
+   },
+   "indoor": false,
+   "kick": "2026-12-06T18:00Z",
+   "blowout": false,
+   "shootout": false,
+   "def_out": {
+    "SF": [],
+    "NYG": []
+   }
+  },
+  {
+   "id": "401873101",
+   "away": "LAC",
+   "home": "TB",
+   "total": 40.5,
+   "favorite": "TB",
+   "spread": 7.0,
+   "implied": {
+    "LAC": 16.75,
+    "TB": 23.75
+   },
+   "indoor": false,
+   "kick": "2026-12-06T18:00Z",
+   "blowout": true,
+   "shootout": false,
+   "def_out": {
+    "LAC": [],
+    "TB": []
+   }
+  },
+  {
+   "id": "401873103",
+   "away": "MIA",
+   "home": "DEN",
+   "total": 36.5,
+   "favorite": "DEN",
+   "spread": 16.5,
+   "implied": {
+    "MIA": 10.0,
+    "DEN": 26.5
+   },
+   "indoor": false,
+   "kick": "2026-12-06T21:05Z",
+   "blowout": true,
+   "shootout": false,
+   "def_out": {
+    "MIA": [],
+    "DEN": []
+   }
+  },
+  {
+   "id": "401873104",
+   "away": "PHI",
+   "home": "ARI",
+   "total": 38.5,
+   "favorite": "PHI",
+   "spread": 4.5,
+   "implied": {
+    "PHI": 21.5,
+    "ARI": 17.0
+   },
+   "indoor": true,
+   "kick": "2026-12-06T21:05Z",
    "blowout": false,
    "shootout": false,
    "def_out": {
     "PHI": [],
-    "DAL": [
-     {
-      "name": "Jonathan Bullard",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Coach's Decision"
-     },
-     {
-      "name": "Devin Moore",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "part": "Hip"
-     }
-    ]
+    "ARI": []
    }
   },
   {
-   "id": "401873082",
-   "away": "KC",
-   "home": "BUF",
-   "total": null,
-   "favorite": null,
-   "spread": null,
-   "implied": null,
-   "indoor": false,
-   "kick": "2026-11-27T01:20Z",
+   "id": "401873106",
+   "away": "CAR",
+   "home": "MIN",
+   "total": 43.5,
+   "favorite": "MIN",
+   "spread": 6.5,
+   "implied": {
+    "CAR": 18.5,
+    "MIN": 25.0
+   },
+   "indoor": true,
+   "kick": "2026-12-06T21:25Z",
    "blowout": false,
    "shootout": false,
    "def_out": {
-    "KC": [
-     {
-      "name": "Melvin Smith Jr.",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Coach's Decision"
-     }
-    ],
-    "BUF": [
-     {
-      "name": "Christian Benford",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Groin"
-     },
-     {
-      "name": "Jalon Kilgore",
-      "pos": "S",
-      "status": "Out",
-      "part": "Coach's Decision"
-     },
-     {
-      "name": "Mike Danna",
-      "pos": "DE",
-      "status": "Out",
-      "part": "Coach's Decision"
-     },
-     {
-      "name": "Greg Gaines",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Coach's Decision"
-     }
-    ]
+    "CAR": [],
+    "MIN": []
    }
   },
   {
-   "id": "401873083",
-   "away": "DEN",
-   "home": "PIT",
-   "total": null,
-   "favorite": null,
-   "spread": null,
-   "implied": null,
-   "indoor": false,
-   "kick": "2026-11-27T20:00Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "DEN": [
-     {
-      "name": "Taylor Rapp",
-      "pos": "S",
-      "status": "Out",
-      "part": "Quadriceps"
-     }
-    ],
-    "PIT": [
-     {
-      "name": "Cole Holcomb",
-      "pos": "LB",
-      "status": "Out",
-      "part": "Heel"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873087",
-   "away": "NO",
-   "home": "CIN",
-   "total": 48.5,
-   "favorite": "CIN",
+   "id": "401873105",
+   "away": "BUF",
+   "home": "NE",
+   "total": 42.5,
+   "favorite": "BUF",
    "spread": 9.5,
    "implied": {
-    "NO": 19.5,
-    "CIN": 29.0
+    "BUF": 26.0,
+    "NE": 16.5
    },
    "indoor": false,
-   "kick": "2026-11-29T18:00Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "NO": [
-     {
-      "name": "Christen Miller",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "part": "Knee"
-     }
-    ],
-    "CIN": [
-     {
-      "name": "Jalen Davis",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "part": "Hamstring"
-     },
-     {
-      "name": "Oren Burks",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "part": "Groin"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873088",
-   "away": "NYG",
-   "home": "IND",
-   "total": 41.5,
-   "favorite": "NYG",
-   "spread": 5.5,
-   "implied": {
-    "NYG": 23.5,
-    "IND": 18.0
-   },
-   "indoor": true,
-   "kick": "2026-11-29T18:00Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "NYG": [
-     {
-      "name": "Elijah Campbell",
-      "pos": "S",
-      "status": "Out",
-      "part": "Hamstring"
-     },
-     {
-      "name": "Shelby Harris",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Illness"
-     },
-     {
-      "name": "Greg Newsome II",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "part": "Ankle"
-     }
-    ],
-    "IND": [
-     {
-      "name": "Jerry Tillery",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Calf"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873089",
-   "away": "NYJ",
-   "home": "MIA",
-   "total": 39.5,
-   "favorite": "NYJ",
-   "spread": 5.5,
-   "implied": {
-    "NYJ": 22.5,
-    "MIA": 17.0
-   },
-   "indoor": false,
-   "kick": "2026-11-29T18:00Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "NYJ": [
-     {
-      "name": "David Onyemata",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "part": "Abdomen"
-     },
-     {
-      "name": "Kiko Mauigoa",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "part": "Quadriceps"
-     }
-    ],
-    "MIA": [
-     {
-      "name": "JuJu Brents",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Neck"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873084",
-   "away": "ATL",
-   "home": "MIN",
-   "total": 41.5,
-   "favorite": "MIN",
-   "spread": 7.0,
-   "implied": {
-    "ATL": 17.25,
-    "MIN": 24.25
-   },
-   "indoor": true,
-   "kick": "2026-11-29T18:00Z",
+   "kick": "2026-12-06T21:25Z",
    "blowout": true,
    "shootout": false,
    "def_out": {
-    "ATL": [
-     {
-      "name": "DeMarcco Hellams",
-      "pos": "S",
-      "status": "Out",
-      "part": "Foot"
-     },
-     {
-      "name": "Billy Bowman Jr.",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Hamstring"
-     }
-    ],
-    "MIN": [
-     {
-      "name": "Isaiah Rodgers",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Thigh"
-     }
-    ]
+    "BUF": [],
+    "NE": []
    }
   },
   {
-   "id": "401873090",
-   "away": "TEN",
-   "home": "JAX",
-   "total": 48.5,
-   "favorite": "JAX",
-   "spread": 14.0,
-   "implied": {
-    "TEN": 17.25,
-    "JAX": 31.25
-   },
-   "indoor": false,
-   "kick": "2026-11-29T18:00Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "TEN": [
-     {
-      "name": "Terrell Burgess",
-      "pos": "S",
-      "status": "Out",
-      "part": "Knee"
-     },
-     {
-      "name": "Cor'Dale Flott",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Neck"
-     },
-     {
-      "name": "Jaylen Harrell",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "part": "Knee - ACL"
-     }
-    ],
-    "JAX": [
-     {
-      "name": "B.J. Green II",
-      "pos": "DE",
-      "status": "Injured Reserve",
-      "part": "Forearm"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873085",
-   "away": "BAL",
-   "home": "HOU",
-   "total": 47.5,
+   "id": "401873107",
+   "away": "HOU",
+   "home": "PIT",
+   "total": 39.5,
    "favorite": "HOU",
-   "spread": 6.5,
+   "spread": 2.5,
    "implied": {
-    "BAL": 20.5,
-    "HOU": 27.0
-   },
-   "indoor": true,
-   "kick": "2026-11-29T18:00Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "BAL": [
-     {
-      "name": "Nnamdi Madubuike",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Hamstring"
-     },
-     {
-      "name": "Jaylinn Hawkins",
-      "pos": "S",
-      "status": "Out",
-      "part": "Knee"
-     }
-    ],
-    "HOU": [
-     {
-      "name": "Danielle Hunter",
-      "pos": "DE",
-      "status": "Out",
-      "part": "Hamstring"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873093",
-   "away": "NE",
-   "home": "LAC",
-   "total": 35.5,
-   "favorite": "NE",
-   "spread": 3.0,
-   "implied": {
-    "NE": 19.25,
-    "LAC": 16.25
+    "HOU": 21.0,
+    "PIT": 18.5
    },
    "indoor": false,
-   "kick": "2026-11-29T21:05Z",
+   "kick": "2026-12-07T01:20Z",
    "blowout": false,
    "shootout": false,
    "def_out": {
-    "NE": [],
-    "LAC": [
-     {
-      "name": "Akheem Mesidor",
-      "pos": "LB",
-      "status": "Doubtful",
-      "part": "Ankle"
-     }
-    ]
+    "HOU": [],
+    "PIT": []
    }
   },
   {
-   "id": "401873092",
-   "away": "WSH",
-   "home": "ARI",
-   "total": 41.5,
-   "favorite": "WSH",
-   "spread": 6.5,
-   "implied": {
-    "WSH": 24.0,
-    "ARI": 17.5
-   },
-   "indoor": true,
-   "kick": "2026-11-29T21:25Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "WSH": [
-     {
-      "name": "Amik Robertson",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Ankle"
-     },
-     {
-      "name": "Daron Payne",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "part": "Foot"
-     }
-    ],
-    "ARI": [
-     {
-      "name": "Zachary Carter",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "part": "Knee"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873091",
-   "away": "SEA",
-   "home": "SF",
-   "total": 41.5,
+   "id": "401873108",
+   "away": "DAL",
+   "home": "SEA",
+   "total": 51.5,
    "favorite": "SEA",
-   "spread": 1.5,
+   "spread": 6.5,
    "implied": {
-    "SEA": 21.5,
-    "SF": 20.0
+    "DAL": 22.5,
+    "SEA": 29.0
    },
    "indoor": false,
-   "kick": "2026-11-29T21:25Z",
+   "kick": "2026-12-08T01:15Z",
    "blowout": false,
    "shootout": false,
    "def_out": {
-    "SEA": [
-     {
-      "name": "Jarran Reed",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Toe"
-     }
-    ],
-    "SF": []
-   }
-  },
-  {
-   "id": "401873086",
-   "away": "LV",
-   "home": "CLE",
-   "total": 38.5,
-   "favorite": "CLE",
-   "spread": 4.5,
-   "implied": {
-    "LV": 17.0,
-    "CLE": 21.5
-   },
-   "indoor": false,
-   "kick": "2026-11-30T01:20Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "LV": [
-     {
-      "name": "Darrell Luter Jr.",
-      "pos": "CB",
-      "status": "Out",
-      "part": "Knee"
-     },
-     {
-      "name": "Tim Keenan III",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "part": "Knee"
-     },
-     {
-      "name": "Adam Butler",
-      "pos": "DT",
-      "status": "Out",
-      "part": "Concussion"
-     }
-    ],
-    "CLE": [
-     {
-      "name": "Derek Barnett",
-      "pos": "DE",
-      "status": "Out",
-      "part": "Hamstring"
-     },
-     {
-      "name": "Kalia Davis",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "part": "Quadriceps"
-     }
-    ]
-   }
-  },
-  {
-   "id": "401873094",
-   "away": "CAR",
-   "home": "TB",
-   "total": 43.5,
-   "favorite": "TB",
-   "spread": 3.0,
-   "implied": {
-    "CAR": 20.25,
-    "TB": 23.25
-   },
-   "indoor": false,
-   "kick": "2026-12-01T01:15Z",
-   "blowout": false,
-   "shootout": false,
-   "def_out": {
-    "CAR": [
-     {
-      "name": "Patrick Jones II",
-      "pos": "LB",
-      "status": "Out",
-      "part": "Ankle"
-     },
-     {
-      "name": "Bobby Okereke",
-      "pos": "LB",
-      "status": "Out",
-      "part": "Foot"
-     }
-    ],
-    "TB": [
-     {
-      "name": "Benjamin Morrison",
-      "pos": "CB",
-      "status": "Injured Reserve",
-      "part": "Hamstring"
-     },
-     {
-      "name": "Antoine Winfield Jr.",
-      "pos": "S",
-      "status": "Out",
-      "part": "Ankle"
-     }
-    ]
+    "DAL": [],
+    "SEA": []
    }
   }
  ],
  "projections": {
-  "anthony tyus iii": {
-   "pts": 0.15,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.4,
-   "tgt": 0.1,
-   "rush_yd": 0.6,
-   "rush_att": 0.1
+  "dak prescott": {
+   "pts": 15.37,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "QB",
+   "rush_yd": 10.2,
+   "rush_att": 2.8,
+   "pass_yd": 221.1
   },
-  "emeka egbuka": {
-   "pts": 7.67,
-   "team": "TB",
-   "opp": "CAR",
-   "pos": "WR",
-   "rec": 3.6,
-   "rec_yd": 38.9,
-   "tgt": 6.8,
-   "rush_yd": 1.2,
-   "rush_att": 0.3
-  },
-  "tez johnson": {
-   "pts": 2.7,
-   "team": "TB",
-   "opp": "CAR",
+  "tory horton": {
+   "pts": 2.53,
+   "team": "SEA",
+   "opp": "DAL",
    "pos": "WR",
    "rec": 0.9,
-   "rec_yd": 16.5,
-   "tgt": 1.8,
-   "rush_yd": 0.5,
+   "rec_yd": 11.8,
+   "tgt": 1.6,
+   "rush_yd": 0.3,
    "rush_att": 0.1
   },
-  "mitchell evans": {
-   "pts": 2.55,
-   "team": "CAR",
-   "opp": "TB",
+  "luke schoonmaker": {
+   "pts": 0.84,
+   "team": "DAL",
+   "opp": "SEA",
    "pos": "TE",
-   "rec": 1.4,
-   "rec_yd": 14.8,
-   "tgt": 1.8
+   "rec": 0.6,
+   "rec_yd": 4.3,
+   "tgt": 0.8
   },
-  "bucky irving": {
-   "pts": 19.2,
-   "team": "TB",
-   "opp": "CAR",
+  "ceedee lamb": {
+   "pts": 14.5,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "WR",
+   "rec": 6.7,
+   "rec_yd": 81.0,
+   "tgt": 11.0,
+   "rush_yd": 0.7,
+   "rush_att": 0.2
+  },
+  "ryan flournoy": {
+   "pts": 5.27,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "WR",
+   "rec": 2.7,
+   "rec_yd": 29.2,
+   "tgt": 4.1,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "zach charbonnet": {
+   "pts": 13.56,
+   "team": "SEA",
+   "opp": "DAL",
    "pos": "RB",
-   "rec": 2.9,
-   "rec_yd": 15.9,
-   "tgt": 3.6,
-   "rush_yd": 97.0,
-   "rush_att": 19.3
+   "rec": 2.0,
+   "rec_yd": 14.3,
+   "tgt": 2.5,
+   "rush_yd": 82.7,
+   "rush_att": 15.8
   },
-  "payne durham": {
-   "pts": 0.14,
-   "team": "TB",
-   "opp": "CAR",
+  "jashaun corbin": {
+   "pts": 1.75,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "RB",
+   "rec": 0.3,
+   "rec_yd": 1.6,
+   "tgt": 0.4,
+   "rush_yd": 9.9,
+   "rush_att": 2.8
+  },
+  "james mitchell": {
+   "pts": 0.21,
+   "team": "DAL",
+   "opp": "SEA",
    "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 1.0,
+   "tgt": 0.2
+  },
+  "jadarian price": {
+   "pts": 8.07,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "RB",
+   "rec": 1.4,
+   "rec_yd": 12.3,
+   "tgt": 1.9,
+   "rush_yd": 41.6,
+   "rush_att": 8.8
+  },
+  "nick kallerup": {
+   "pts": 0.24,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 1.2,
+   "tgt": 0.2
+  },
+  "brevyn spann ford": {
+   "pts": 0.79,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "TE",
+   "rec": 0.5,
+   "rec_yd": 4.0,
+   "tgt": 0.8
+  },
+  "jaxon smith njigba": {
+   "pts": 23.96,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "WR",
+   "rec": 7.3,
+   "rec_yd": 121.8,
+   "tgt": 10.2,
+   "rush_yd": 3.1,
+   "rush_att": 0.5
+  },
+  "kavontae turpin": {
+   "pts": 1.69,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "WR",
+   "rec": 0.6,
+   "rec_yd": 6.8,
+   "tgt": 1.2,
+   "rush_yd": 2.9,
+   "rush_att": 0.5
+  },
+  "george pickens": {
+   "pts": 11.21,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "WR",
+   "rec": 4.9,
+   "rec_yd": 67.3,
+   "tgt": 8.6,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "javonte williams": {
+   "pts": 12.57,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "RB",
+   "rec": 2.5,
+   "rec_yd": 8.2,
+   "tgt": 3.0,
+   "rush_yd": 54.4,
+   "rush_att": 16.5
+  },
+  "cooper kupp": {
+   "pts": 6.2,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "WR",
+   "rec": 2.3,
+   "rec_yd": 31.0,
+   "tgt": 3.5,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "irvin charles": {
+   "pts": 0.1,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "WR",
+   "rec": 0.0,
+   "rec_yd": 0.5,
+   "tgt": 0.1
+  },
+  "rashid shaheed": {
+   "pts": 5.77,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "WR",
+   "rec": 2.1,
+   "rec_yd": 29.8,
+   "tgt": 3.8,
+   "rush_yd": 5.4,
+   "rush_att": 0.7
+  },
+  "eric saubert": {
+   "pts": 1.46,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "TE",
+   "rec": 0.6,
+   "rec_yd": 6.1,
+   "tgt": 0.9
+  },
+  "jake ferguson": {
+   "pts": 5.99,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "TE",
+   "rec": 3.4,
+   "rec_yd": 23.4,
+   "tgt": 4.9
+  },
+  "sam darnold": {
+   "pts": 20.28,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "QB",
+   "rush_yd": 16.5,
+   "rush_att": 2.7,
+   "pass_yd": 252.1
+  },
+  "camden brown": {
+   "pts": 0.16,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "WR",
+   "rec": 0.1,
+   "rec_yd": 0.9,
+   "tgt": 0.1
+  },
+  "aj barner": {
+   "pts": 7.02,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "TE",
+   "rec": 3.2,
+   "rec_yd": 31.1,
+   "tgt": 4.5,
+   "rush_yd": 2.7,
+   "rush_att": 0.7
+  },
+  "hunter luepke": {
+   "pts": 0.64,
+   "team": "DAL",
+   "opp": "SEA",
+   "pos": "FB",
+   "rec": 0.3,
+   "rec_yd": 1.9,
+   "tgt": 0.4,
+   "rush_yd": 1.6,
+   "rush_att": 0.5
+  },
+  "brady russell": {
+   "pts": 0.14,
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "RB",
    "rec": 0.1,
    "rec_yd": 0.7,
    "tgt": 0.1
   },
-  "bryce young": {
-   "pts": 15.17,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "QB",
-   "rush_yd": 15.0,
-   "rush_att": 3.0,
-   "pass_yd": 226.4
-  },
-  "chuba hubbard": {
-   "pts": 14.08,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "RB",
-   "rec": 3.0,
-   "rec_yd": 19.4,
-   "tgt": 3.5,
-   "rush_yd": 67.4,
-   "rush_att": 17.3
-  },
-  "ted hurst iii": {
-   "pts": 1.86,
+  "sean tucker": {
+   "pts": 1.55,
    "team": "TB",
-   "opp": "CAR",
+   "opp": "LAC",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.9,
+   "tgt": 0.1,
+   "rush_yd": 7.6,
+   "rush_att": 1.6
+  },
+  "brenton strange": {
+   "pts": 6.92,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "TE",
+   "rec": 3.6,
+   "rec_yd": 41.3,
+   "tgt": 4.5
+  },
+  "tay martin": {
+   "pts": 0.15,
+   "team": "DET",
+   "opp": "ATL",
    "pos": "WR",
-   "rec": 0.7,
-   "rec_yd": 10.1,
-   "tgt": 1.5,
-   "rush_yd": 0.5,
+   "rec": 0.1,
+   "rec_yd": 0.8,
+   "tgt": 0.1
+  },
+  "christian watson": {
+   "pts": 14.73,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "WR",
+   "rec": 4.5,
+   "rec_yd": 85.3,
+   "tgt": 7.2,
+   "rush_yd": 0.6,
    "rush_att": 0.1
   },
-  "john metchie iii": {
-   "pts": 2.78,
-   "team": "CAR",
-   "opp": "TB",
+  "jameson williams": {
+   "pts": 11.61,
+   "team": "DET",
+   "opp": "ATL",
    "pos": "WR",
+   "rec": 3.8,
+   "rec_yd": 63.7,
+   "tgt": 6.3,
+   "rush_yd": 3.3,
+   "rush_att": 0.6
+  },
+  "james cook iii": {
+   "pts": 17.82,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "RB",
    "rec": 1.4,
-   "rec_yd": 15.8,
-   "tgt": 2.4,
-   "rush_yd": 0.0,
-   "rush_att": 0.0
+   "rec_yd": 11.3,
+   "tgt": 1.8,
+   "rush_yd": 105.3,
+   "rush_att": 21.3
   },
   "cade otton": {
-   "pts": 4.7,
+   "pts": 5.11,
    "team": "TB",
-   "opp": "CAR",
+   "opp": "LAC",
    "pos": "TE",
    "rec": 2.9,
-   "rec_yd": 27.0,
-   "tgt": 4.6
+   "rec_yd": 30.0,
+   "tgt": 4.3
   },
-  "baker mayfield": {
-   "pts": 15.4,
-   "team": "TB",
-   "opp": "CAR",
-   "pos": "QB",
-   "rush_yd": 25.9,
-   "rush_att": 5.0,
-   "pass_yd": 183.6
+  "tommy tremble": {
+   "pts": 3.53,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "TE",
+   "rec": 1.9,
+   "rec_yd": 17.8,
+   "tgt": 2.8
   },
-  "kameron johnson": {
-   "pts": 0.36,
-   "team": "TB",
+  "jamarr chase": {
+   "pts": 14.81,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "WR",
+   "rec": 5.7,
+   "rec_yd": 80.7,
+   "tgt": 8.9,
+   "rush_yd": 1.3,
+   "rush_att": 0.3
+  },
+  "cody white": {
+   "pts": 0.31,
+   "team": "MIN",
    "opp": "CAR",
    "pos": "WR",
    "rec": 0.1,
-   "rec_yd": 1.7,
-   "tgt": 0.3,
+   "rec_yd": 1.4,
+   "tgt": 0.2
+  },
+  "rico dowdle": {
+   "pts": 8.35,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "RB",
+   "rec": 1.6,
+   "rec_yd": 10.6,
+   "tgt": 2.0,
+   "rush_yd": 41.6,
+   "rush_att": 11.4
+  },
+  "jk dobbins": {
+   "pts": 4.77,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "RB",
+   "rec": 0.5,
+   "rec_yd": 3.3,
+   "tgt": 0.6,
+   "rush_yd": 27.9,
+   "rush_att": 6.7
+  },
+  "justin jefferson": {
+   "pts": 14.28,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "WR",
+   "rec": 5.9,
+   "rec_yd": 76.6,
+   "tgt": 9.4,
    "rush_yd": 0.3,
    "rush_att": 0.1
   },
-  "xavier legette": {
-   "pts": 1.91,
-   "team": "CAR",
-   "opp": "TB",
+  "tony pollard": {
+   "pts": 13.19,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "RB",
+   "rec": 3.0,
+   "rec_yd": 15.9,
+   "tgt": 3.6,
+   "rush_yd": 64.6,
+   "rush_att": 16.0
+  },
+  "dawson knox": {
+   "pts": 2.63,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "TE",
+   "rec": 1.4,
+   "rec_yd": 13.6,
+   "tgt": 1.9
+  },
+  "tyler conklin": {
+   "pts": 0.09,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 0.5,
+   "tgt": 0.1
+  },
+  "aaron jones sr": {
+   "pts": 10.43,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "RB",
+   "rec": 2.2,
+   "rec_yd": 13.7,
+   "tgt": 2.9,
+   "rush_yd": 49.8,
+   "rush_att": 10.6
+  },
+  "evan engram": {
+   "pts": 4.66,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "TE",
+   "rec": 2.1,
+   "rec_yd": 25.6,
+   "tgt": 3.1
+  },
+  "austin hooper": {
+   "pts": 2.74,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "TE",
+   "rec": 1.4,
+   "rec_yd": 12.8,
+   "tgt": 1.7
+  },
+  "zavion thomas": {
+   "pts": 2.58,
+   "team": "CHI",
+   "opp": "JAX",
    "pos": "WR",
-   "rec": 0.7,
-   "rec_yd": 12.0,
-   "tgt": 1.7,
-   "rush_yd": 0.2,
+   "rec": 1.1,
+   "rec_yd": 11.9,
+   "tgt": 1.5,
+   "rush_yd": 3.9,
+   "rush_att": 0.7
+  },
+  "jonah coleman": {
+   "pts": 17.6,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "RB",
+   "rec": 2.4,
+   "rec_yd": 22.7,
+   "tgt": 2.6,
+   "rush_yd": 75.8,
+   "rush_att": 17.2
+  },
+  "bauer sharp": {
+   "pts": 0.08,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.5,
+   "tgt": 0.1
+  },
+  "nate boerkircher": {
+   "pts": 3.4,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "TE",
+   "rec": 1.7,
+   "rec_yd": 19.9,
+   "tgt": 2.6
+  },
+  "kc concepcion jr": {
+   "pts": 8.64,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "rec": 3.7,
+   "rec_yd": 51.6,
+   "tgt": 6.3,
+   "rush_yd": 5.6,
+   "rush_att": 1.2
+  },
+  "caleb douglas": {
+   "pts": 6.54,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "rec": 3.4,
+   "rec_yd": 40.4,
+   "tgt": 6.5,
+   "rush_yd": 0.1,
    "rush_att": 0.1
   },
-  "jalen mcmillan": {
-   "pts": 2.74,
-   "team": "TB",
+  "carson beck": {
+   "pts": 12.83,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "QB",
+   "rush_yd": 11.5,
+   "rush_att": 3.2,
+   "pass_yd": 206.5
+  },
+  "myles price": {
+   "pts": 1.43,
+   "team": "MIN",
    "opp": "CAR",
    "pos": "WR",
-   "rec": 1.3,
-   "rec_yd": 14.8,
-   "tgt": 2.1
+   "rec": 0.6,
+   "rec_yd": 6.8,
+   "tgt": 1.0,
+   "rush_yd": 1.0,
+   "rush_att": 0.2
+  },
+  "mark redman": {
+   "pts": 0.46,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "TE",
+   "rec": 0.2,
+   "rec_yd": 2.4,
+   "tgt": 0.3
+  },
+  "gavin bartholomew": {
+   "pts": 1.45,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "TE",
+   "rec": 0.8,
+   "rec_yd": 7.3,
+   "tgt": 1.1
+  },
+  "jordan watkins": {
+   "pts": 1.1,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "WR",
+   "rec": 0.4,
+   "rec_yd": 7.2,
+   "tgt": 0.6
+  },
+  "tahj brooks": {
+   "pts": 0.59,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.6,
+   "tgt": 0.1,
+   "rush_yd": 3.3,
+   "rush_att": 0.8
+  },
+  "chimere dike": {
+   "pts": 9.01,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "WR",
+   "rec": 4.4,
+   "rec_yd": 45.6,
+   "tgt": 6.0,
+   "rush_yd": 0.7,
+   "rush_att": 0.2
+  },
+  "shedeur sanders": {
+   "pts": 13.62,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "QB",
+   "rush_yd": 14.2,
+   "rush_att": 2.8,
+   "pass_yd": 219.8
+  },
+  "omarion hampton": {
+   "pts": 11.21,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "RB",
+   "rec": 2.5,
+   "rec_yd": 14.3,
+   "tgt": 2.9,
+   "rush_yd": 56.1,
+   "rush_att": 16.2
+  },
+  "isaiah bond": {
+   "pts": 0.89,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "rec": 0.3,
+   "rec_yd": 5.1,
+   "tgt": 0.6,
+   "rush_yd": 0.9,
+   "rush_att": 0.2
+  },
+  "ollie gordon ii": {
+   "pts": 8.52,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "RB",
+   "rec": 2.2,
+   "rec_yd": 8.7,
+   "tgt": 2.8,
+   "rush_yd": 48.7,
+   "rush_att": 15.5
+  },
+  "kyle mccord": {
+   "pts": 7.42,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "QB",
+   "rush_yd": 6.2,
+   "rush_att": 2.2,
+   "pass_yd": 128.1
+  },
+  "pat bryant": {
+   "pts": 7.05,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "WR",
+   "rec": 2.6,
+   "rec_yd": 39.6,
+   "tgt": 3.6,
+   "rush_yd": 0.7,
+   "rush_att": 0.1
+  },
+  "david martin robinson": {
+   "pts": 0.09,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 0.4,
+   "tgt": 0.1
+  },
+  "colson yankoff": {
+   "pts": 0.44,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "TE",
+   "rec": 0.2,
+   "rec_yd": 2.4,
+   "tgt": 0.3
+  },
+  "marvin harrison jr": {
+   "pts": 5.39,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "WR",
+   "rec": 1.9,
+   "rec_yd": 28.5,
+   "tgt": 3.8
+  },
+  "will shipley": {
+   "pts": 6.11,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "RB",
+   "rec": 1.4,
+   "rec_yd": 12.0,
+   "tgt": 2.1,
+   "rush_yd": 24.8,
+   "rush_att": 7.9
+  },
+  "dalton kincaid": {
+   "pts": 7.86,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "TE",
+   "rec": 3.6,
+   "rec_yd": 49.5,
+   "tgt": 4.5
+  },
+  "xavier hutchinson": {
+   "pts": 4.2,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "WR",
+   "rec": 1.8,
+   "rec_yd": 24.4,
+   "tgt": 3.5,
+   "rush_yd": 0.3,
+   "rush_att": 0.1
+  },
+  "darnell washington": {
+   "pts": 4.03,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "TE",
+   "rec": 1.7,
+   "rec_yd": 20.9,
+   "tgt": 2.6
+  },
+  "chase brown": {
+   "pts": 10.16,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "RB",
+   "rec": 3.2,
+   "rec_yd": 14.7,
+   "tgt": 3.7,
+   "rush_yd": 56.9,
+   "rush_att": 13.1
   },
   "ko kieft": {
    "pts": 0.03,
    "team": "TB",
-   "opp": "CAR",
+   "opp": "LAC",
    "pos": "TE",
    "rec": 0.0,
    "rec_yd": 0.2,
    "tgt": 0.0
   },
-  "kenny gainwell": {
-   "pts": 5.36,
-   "team": "TB",
-   "opp": "CAR",
+  "julius chestnut": {
+   "pts": 0.3,
+   "team": "TEN",
+   "opp": "WAS",
    "pos": "RB",
-   "rec": 1.6,
-   "rec_yd": 11.3,
-   "tgt": 2.1,
-   "rush_yd": 24.2,
-   "rush_att": 5.0
-  },
-  "bauer sharp": {
-   "pts": 0.08,
-   "team": "TB",
-   "opp": "CAR",
-   "pos": "TE",
    "rec": 0.0,
-   "rec_yd": 0.4,
-   "tgt": 0.1
-  },
-  "trevor etienne": {
-   "pts": 0.43,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "RB",
-   "rec": 0.2,
-   "rec_yd": 1.2,
-   "tgt": 0.2,
-   "rush_yd": 1.5,
+   "rec_yd": 0.3,
+   "tgt": 0.1,
+   "rush_yd": 1.8,
    "rush_att": 0.5
   },
-  "jatavion sanders": {
-   "pts": 0.23,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "TE",
-   "rec": 0.1,
-   "rec_yd": 1.1,
-   "tgt": 0.2
+  "brock purdy": {
+   "pts": 19.92,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "QB",
+   "rush_yd": 24.0,
+   "rush_att": 4.2,
+   "pass_yd": 260.6
   },
-  "tommy tremble": {
-   "pts": 4.25,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "TE",
-   "rec": 2.2,
-   "rec_yd": 20.6,
-   "tgt": 3.2
+  "rachaad white": {
+   "pts": 4.81,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "RB",
+   "rec": 1.9,
+   "rec_yd": 13.6,
+   "tgt": 2.0,
+   "rush_yd": 12.9,
+   "rush_att": 3.0
   },
-  "feleipe franks": {
-   "pts": 0.06,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "TE",
-   "rec": 0.0,
-   "rec_yd": 0.2,
-   "tgt": 0.0,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "jalen coker": {
-   "pts": 9.27,
-   "team": "CAR",
-   "opp": "TB",
+  "romeo doubs": {
+   "pts": 6.18,
+   "team": "NE",
+   "opp": "BUF",
    "pos": "WR",
-   "rec": 3.8,
-   "rec_yd": 51.8,
-   "tgt": 6.4,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
+   "rec": 2.3,
+   "rec_yd": 35.4,
+   "tgt": 4.8
   },
-  "sean tucker": {
-   "pts": 1.32,
-   "team": "TB",
-   "opp": "CAR",
+  "khalil herbert": {
+   "pts": 0.96,
+   "team": "ATL",
+   "opp": "DET",
    "pos": "RB",
    "rec": 0.1,
-   "rec_yd": 0.8,
+   "rec_yd": 0.6,
    "tgt": 0.1,
-   "rush_yd": 6.3,
-   "rush_att": 1.2
+   "rush_yd": 5.6,
+   "rush_att": 1.3
   },
-  "chris godwin jr": {
-   "pts": 6.37,
-   "team": "TB",
-   "opp": "CAR",
-   "pos": "WR",
-   "rec": 3.7,
-   "rec_yd": 38.1,
-   "tgt": 5.2,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "darren waller": {
-   "pts": 6.85,
-   "team": "CAR",
-   "opp": "TB",
+  "kylen granson": {
+   "pts": 0.13,
+   "team": "TEN",
+   "opp": "WAS",
    "pos": "TE",
-   "rec": 2.9,
-   "rec_yd": 35.4,
-   "tgt": 4.4
+   "rec": 0.1,
+   "rec_yd": 0.7,
+   "tgt": 0.1
   },
-  "tetairoa mcmillan": {
-   "pts": 11.62,
-   "team": "CAR",
-   "opp": "TB",
+  "quintin morris": {
+   "pts": 0.37,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "TE",
+   "rec": 0.2,
+   "rec_yd": 2.0,
+   "tgt": 0.3
+  },
+  "hunter long": {
+   "pts": 0.2,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 1.0,
+   "tgt": 0.2
+  },
+  "salvon ahmed": {
+   "pts": 2.26,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "RB",
+   "rec": 0.5,
+   "rec_yd": 4.3,
+   "tgt": 0.7,
+   "rush_yd": 8.9,
+   "rush_att": 2.7
+  },
+  "adam trautman": {
+   "pts": 2.36,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "TE",
+   "rec": 1.1,
+   "rec_yd": 13.0,
+   "tgt": 1.5
+  },
+  "michael pittman jr": {
+   "pts": 5.05,
+   "team": "PIT",
+   "opp": "HOU",
    "pos": "WR",
-   "rec": 4.9,
-   "rec_yd": 72.7,
-   "tgt": 8.5,
+   "rec": 2.4,
+   "rec_yd": 29.0,
+   "tgt": 4.0
+  },
+  "tee higgins": {
+   "pts": 12.34,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "WR",
+   "rec": 4.5,
+   "rec_yd": 74.2,
+   "tgt": 7.0,
    "rush_yd": 0.3,
    "rush_att": 0.1
   },
-  "jonathon brooks": {
-   "pts": 2.92,
-   "team": "CAR",
-   "opp": "TB",
-   "pos": "RB",
-   "rec": 0.7,
-   "rec_yd": 6.2,
-   "tgt": 1.0,
-   "rush_yd": 13.2,
-   "rush_att": 3.8
+  "joe burrow": {
+   "pts": 20.67,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "QB",
+   "rush_yd": 16.7,
+   "rush_att": 3.6,
+   "pass_yd": 257.0
   },
-  "brycen tremayne": {
-   "pts": 0.23,
-   "team": "CAR",
-   "opp": "TB",
+  "devin singletary": {
+   "pts": 2.64,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "RB",
+   "rec": 0.5,
+   "rec_yd": 3.1,
+   "tgt": 0.6,
+   "rush_yd": 12.5,
+   "rush_att": 4.4
+  },
+  "tj hockenson": {
+   "pts": 8.4,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "TE",
+   "rec": 4.5,
+   "rec_yd": 42.0,
+   "tgt": 5.7
+  },
+  "zay jones": {
+   "pts": 1.55,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "WR",
+   "rec": 0.7,
+   "rec_yd": 9.4,
+   "tgt": 1.5
+  },
+  "dallen bentley": {
+   "pts": 0.19,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 1.0,
+   "tgt": 0.1
+  },
+  "colbie young": {
+   "pts": 0.09,
+   "team": "CIN",
+   "opp": "CLE",
    "pos": "WR",
    "rec": 0.1,
-   "rec_yd": 1.2,
-   "tgt": 0.2,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "zach charbonnet": {
-   "pts": 9.06,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "RB",
-   "rec": 1.9,
-   "rec_yd": 10.6,
-   "tgt": 2.5,
-   "rush_yd": 52.5,
-   "rush_att": 14.5
-  },
-  "anthony richardson sr": {
-   "pts": 13.87,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "QB",
-   "rush_yd": 30.4,
-   "rush_att": 5.5,
-   "pass_yd": 179.1
-  },
-  "irvin charles": {
-   "pts": 0.08,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "WR",
-   "rec": 0.0,
    "rec_yd": 0.4,
    "tgt": 0.1
   },
-  "drew ogletree": {
-   "pts": 0.42,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 2.1,
-   "tgt": 0.4
-  },
-  "connor heyward": {
-   "pts": 0.54,
-   "team": "LV",
-   "opp": "CLE",
+  "riley nowakowski": {
+   "pts": 0.08,
+   "team": "PIT",
+   "opp": "HOU",
    "pos": "RB",
-   "rec": 0.2,
-   "rec_yd": 1.5,
-   "tgt": 0.2,
-   "rush_yd": 1.6,
-   "rush_att": 0.5
+   "rec": 0.0,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
   },
-  "chris olave": {
-   "pts": 12.84,
-   "team": "NO",
-   "opp": "CIN",
+  "eli heidenreich": {
+   "pts": 0.12,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "RB",
+   "rec": 0.0,
+   "rec_yd": 0.3,
+   "tgt": 0.1,
+   "rush_yd": 0.3,
+   "rush_att": 0.1
+  },
+  "eli raridon": {
+   "pts": 4.31,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "TE",
+   "rec": 2.0,
+   "rec_yd": 24.0,
+   "tgt": 3.5
+  },
+  "kaelon black": {
+   "pts": 4.79,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "RB",
+   "rec": 0.6,
+   "rec_yd": 3.7,
+   "tgt": 0.8,
+   "rush_yd": 32.6,
+   "rush_att": 6.8
+  },
+  "jam miller": {
+   "pts": 2.29,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "RB",
+   "rec": 0.4,
+   "rec_yd": 2.9,
+   "tgt": 0.5,
+   "rush_yd": 11.1,
+   "rush_att": 2.7
+  },
+  "josh cameron": {
+   "pts": 7.74,
+   "team": "JAX",
+   "opp": "CHI",
    "pos": "WR",
-   "rec": 5.6,
-   "rec_yd": 81.2,
-   "tgt": 8.8,
+   "rec": 2.9,
+   "rec_yd": 45.1,
+   "tgt": 4.8,
+   "rush_yd": 0.6,
+   "rush_att": 0.1
+  },
+  "marlin klein": {
+   "pts": 0.74,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "TE",
+   "rec": 0.4,
+   "rec_yd": 3.9,
+   "tgt": 0.5
+  },
+  "jeremiyah love": {
+   "pts": 5.5,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "RB",
+   "rec": 1.3,
+   "rec_yd": 8.4,
+   "tgt": 1.8,
+   "rush_yd": 28.8,
+   "rush_att": 8.1
+  },
+  "germie bernard": {
+   "pts": 5.75,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "WR",
+   "rec": 3.1,
+   "rec_yd": 33.0,
+   "tgt": 4.8,
    "rush_yd": 0.2,
    "rush_att": 0.1
   },
-  "treylon burks": {
-   "pts": 5.33,
-   "team": "WAS",
-   "opp": "ARI",
+  "ben yurosek": {
+   "pts": 0.49,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "TE",
+   "rec": 0.3,
+   "rec_yd": 2.4,
+   "tgt": 0.3
+  },
+  "jackson hawes": {
+   "pts": 0.7,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "TE",
+   "rec": 0.4,
+   "rec_yd": 3.9,
+   "tgt": 0.5
+  },
+  "matthew golden": {
+   "pts": 14.27,
+   "team": "GB",
+   "opp": "NO",
    "pos": "WR",
-   "rec": 1.7,
-   "rec_yd": 30.1,
-   "tgt": 3.2,
-   "rush_yd": 1.1,
+   "rec": 5.2,
+   "rec_yd": 86.2,
+   "tgt": 9.5,
+   "rush_yd": 1.0,
    "rush_att": 0.2
   },
-  "tyler allgeier": {
-   "pts": 8.78,
-   "team": "ARI",
-   "opp": "WAS",
+  "bhayshul tuten": {
+   "pts": 13.12,
+   "team": "JAX",
+   "opp": "CHI",
    "pos": "RB",
-   "rec": 2.6,
-   "rec_yd": 17.1,
-   "tgt": 2.8,
-   "rush_yd": 39.9,
-   "rush_att": 10.3
+   "rec": 2.4,
+   "rec_yd": 23.4,
+   "tgt": 2.7,
+   "rush_yd": 62.8,
+   "rush_att": 15.0
   },
-  "jalen tolbert": {
-   "pts": 0.78,
-   "team": "MIA",
-   "opp": "NYJ",
+  "mitchell evans": {
+   "pts": 2.76,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "TE",
+   "rec": 1.6,
+   "rec_yd": 16.6,
+   "tgt": 2.0
+  },
+  "devaughn vele": {
+   "pts": 6.48,
+   "team": "NO",
+   "opp": "GB",
    "pos": "WR",
-   "rec": 0.3,
-   "rec_yd": 4.4,
+   "rec": 3.2,
+   "rec_yd": 34.6,
+   "tgt": 5.1,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "sione vaki": {
+   "pts": 3.91,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "RB",
+   "rec": 1.1,
+   "rec_yd": 8.6,
+   "tgt": 1.2,
+   "rush_yd": 17.6,
+   "rush_att": 3.8
+  },
+  "malik nabers": {
+   "pts": 12.16,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "WR",
+   "rec": 6.0,
+   "rec_yd": 72.7,
+   "tgt": 9.2,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "malachi corley": {
+   "pts": 0.2,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "rec": 0.0,
+   "rec_yd": 0.5,
+   "tgt": 0.1,
+   "rush_yd": 1.0,
+   "rush_att": 0.1
+  },
+  "theo johnson": {
+   "pts": 1.09,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "TE",
+   "rec": 0.5,
+   "rec_yd": 5.8,
+   "tgt": 0.9
+  },
+  "bucky irving": {
+   "pts": 18.64,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "RB",
+   "rec": 2.9,
+   "rec_yd": 18.3,
+   "tgt": 3.4,
+   "rush_yd": 91.7,
+   "rush_att": 20.4
+  },
+  "marshawn lloyd": {
+   "pts": 1.89,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "RB",
+   "rec": 0.5,
+   "rec_yd": 4.3,
+   "tgt": 0.7,
+   "rush_yd": 6.7,
+   "rush_att": 1.6
+  },
+  "audric estime": {
+   "pts": 3.49,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "RB",
+   "rec": 1.2,
+   "rec_yd": 7.2,
+   "tgt": 1.4,
+   "rush_yd": 11.0,
+   "rush_att": 3.3
+  },
+  "jaleel mclaughlin": {
+   "pts": 1.24,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "RB",
+   "rec": 0.2,
+   "rec_yd": 1.1,
+   "tgt": 0.3,
+   "rush_yd": 6.5,
+   "rush_att": 1.4
+  },
+  "nate adkins": {
+   "pts": 1.18,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "TE",
+   "rec": 0.5,
+   "rec_yd": 4.9,
    "tgt": 0.6
   },
-  "simi fehoko": {
-   "pts": 4.05,
-   "team": "ARI",
-   "opp": "WAS",
+  "xavier gipson": {
+   "pts": 0.44,
+   "team": "NYG",
+   "opp": "SF",
    "pos": "WR",
-   "rec": 1.9,
-   "rec_yd": 22.0,
-   "tgt": 3.1
+   "rec": 0.1,
+   "rec_yd": 1.1,
+   "tgt": 0.2,
+   "rush_yd": 1.4,
+   "rush_att": 0.3
   },
-  "kene nwangwu": {
-   "pts": 0.09,
-   "team": "NYJ",
-   "opp": "MIA",
+  "keaton mitchell": {
+   "pts": 4.2,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "RB",
+   "rec": 1.6,
+   "rec_yd": 9.6,
+   "tgt": 1.9,
+   "rush_yd": 17.6,
+   "rush_att": 4.5
+  },
+  "lew nichols": {
+   "pts": 0.1,
+   "team": "PIT",
+   "opp": "HOU",
    "pos": "RB",
    "rec": 0.0,
    "rec_yd": 0.1,
    "tgt": 0.0,
    "rush_yd": 0.5,
-   "rush_att": 0.2
+   "rush_att": 0.1
   },
-  "tylan wallace": {
-   "pts": 0.62,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "WR",
-   "rec": 0.3,
-   "rec_yd": 3.4,
-   "tgt": 0.4
-  },
-  "hunter long": {
-   "pts": 0.21,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "TE",
-   "rec": 0.1,
-   "rec_yd": 1.1,
-   "tgt": 0.2
-  },
-  "van jefferson": {
-   "pts": 1.27,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "WR",
-   "rec": 0.5,
-   "rec_yd": 7.0,
-   "tgt": 0.9
-  },
-  "jonathan taylor": {
-   "pts": 14.6,
-   "team": "IND",
-   "opp": "NYG",
+  "bijan robinson": {
+   "pts": 19.41,
+   "team": "ATL",
+   "opp": "DET",
    "pos": "RB",
-   "rec": 2.0,
-   "rec_yd": 13.8,
-   "tgt": 2.9,
-   "rush_yd": 83.4,
-   "rush_att": 17.2
+   "rec": 3.6,
+   "rec_yd": 23.6,
+   "tgt": 4.2,
+   "rush_yd": 100.4,
+   "rush_att": 19.5
   },
-  "david montgomery": {
-   "pts": 9.82,
+  "tank dell": {
+   "pts": 6.37,
    "team": "HOU",
-   "opp": "BAL",
-   "pos": "RB",
-   "rec": 2.1,
-   "rec_yd": 16.5,
-   "tgt": 2.3,
-   "rush_yd": 32.3,
-   "rush_att": 12.1
-  },
-  "deebo samuel sr": {
-   "pts": 6.12,
-   "team": "SF",
-   "opp": "SEA",
+   "opp": "PIT",
    "pos": "WR",
-   "rec": 3.1,
-   "rec_yd": 25.3,
-   "tgt": 4.5,
-   "rush_yd": 7.8,
-   "rush_att": 1.2
-  },
-  "mack hollins": {
-   "pts": 6.91,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "WR",
-   "rec": 3.2,
-   "rec_yd": 43.7,
-   "tgt": 5.0,
+   "rec": 2.9,
+   "rec_yd": 34.4,
+   "tgt": 4.4,
    "rush_yd": 0.2,
    "rush_att": 0.1
   },
-  "josh johnson": {
-   "pts": 13.72,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "QB",
-   "rush_yd": 10.4,
-   "rush_att": 2.8,
-   "pass_yd": 209.3
-  },
-  "colbie young": {
-   "pts": 0.1,
-   "team": "CIN",
-   "opp": "NO",
+  "demario douglas": {
+   "pts": 6.14,
+   "team": "NE",
+   "opp": "BUF",
    "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 0.5,
-   "tgt": 0.1
-  },
-  "bryce lance": {
-   "pts": 0.14,
-   "team": "NO",
-   "opp": "CIN",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 0.7,
-   "tgt": 0.1
-  },
-  "josh cameron": {
-   "pts": 8.25,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "WR",
-   "rec": 2.9,
-   "rec_yd": 44.2,
-   "tgt": 4.2,
-   "rush_yd": 0.7,
-   "rush_att": 0.1
-  },
-  "denzel boston": {
-   "pts": 8.65,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "WR",
-   "rec": 2.9,
-   "rec_yd": 48.7,
-   "tgt": 5.3,
+   "rec": 2.6,
+   "rec_yd": 34.4,
+   "tgt": 4.8,
    "rush_yd": 0.8,
    "rush_att": 0.2
   },
-  "marlin klein": {
-   "pts": 0.81,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "TE",
-   "rec": 0.4,
-   "rec_yd": 4.2,
-   "tgt": 0.5
-  },
-  "fernando mendoza": {
-   "pts": 12.98,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "QB",
-   "rush_yd": 15.7,
-   "rush_att": 3.8,
-   "pass_yd": 188.7
-  },
-  "lan larison": {
-   "pts": 2.07,
-   "team": "NE",
-   "opp": "LAC",
+  "tank bigsby": {
+   "pts": 2.44,
+   "team": "PHI",
+   "opp": "ARI",
    "pos": "RB",
-   "rec": 0.7,
-   "rec_yd": 5.6,
-   "tgt": 0.9,
-   "rush_yd": 6.7,
-   "rush_att": 1.6
+   "rec": 0.2,
+   "rec_yd": 2.2,
+   "tgt": 0.4,
+   "rush_yd": 14.1,
+   "rush_att": 3.6
   },
-  "keandre lambert smith": {
-   "pts": 1.28,
-   "team": "LAC",
-   "opp": "NE",
+  "britain covey": {
+   "pts": 0.12,
+   "team": "PHI",
+   "opp": "ARI",
    "pos": "WR",
-   "rec": 0.7,
-   "rec_yd": 7.2,
-   "tgt": 1.2
-  },
-  "xavier restrepo": {
-   "pts": 2.13,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "WR",
-   "rec": 1.1,
-   "rec_yd": 11.8,
-   "tgt": 1.6
-  },
-  "gunnar helm": {
-   "pts": 4.16,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "TE",
-   "rec": 2.7,
-   "rec_yd": 23.9,
-   "tgt": 3.6
-  },
-  "mason taylor": {
-   "pts": 5.7,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "TE",
-   "rec": 2.9,
-   "rec_yd": 26.2,
-   "tgt": 3.7
-  },
-  "kyle mccord": {
-   "pts": 13.1,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "QB",
-   "rush_yd": 9.5,
-   "rush_att": 2.4,
-   "pass_yd": 184.5
-  },
-  "jack bech": {
-   "pts": 4.95,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "WR",
-   "rec": 2.1,
-   "rec_yd": 25.0,
-   "tgt": 3.7,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "cam skattebo": {
-   "pts": 15.31,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "RB",
-   "rec": 1.9,
-   "rec_yd": 18.2,
-   "tgt": 2.5,
-   "rush_yd": 79.0,
-   "rush_att": 17.2
-  },
-  "devaughn vele": {
-   "pts": 4.79,
-   "team": "NO",
-   "opp": "CIN",
-   "pos": "WR",
-   "rec": 2.2,
-   "rec_yd": 26.5,
-   "tgt": 3.3,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "kimani vidal": {
-   "pts": 7.41,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "RB",
-   "rec": 1.8,
-   "rec_yd": 11.7,
-   "tgt": 2.5,
-   "rush_yd": 35.0,
-   "rush_att": 8.7
-  },
-  "tommy devito": {
-   "pts": 14.33,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "QB",
-   "rush_yd": 11.0,
-   "rush_att": 3.0,
-   "pass_yd": 223.6
-  },
-  "emari demercado": {
-   "pts": 0.51,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "RB",
    "rec": 0.1,
    "rec_yd": 0.6,
-   "tgt": 0.1,
-   "rush_yd": 2.7,
-   "rush_att": 0.6
-  },
-  "tank dell": {
-   "pts": 5.65,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "WR",
-   "rec": 2.4,
-   "rec_yd": 30.3,
-   "tgt": 3.7,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "jaxon smith njigba": {
-   "pts": 21.11,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "WR",
-   "rec": 7.5,
-   "rec_yd": 108.7,
-   "tgt": 10.7,
-   "rush_yd": 2.2,
-   "rush_att": 0.5
-  },
-  "michael mayer": {
-   "pts": 4.9,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "TE",
-   "rec": 3.0,
-   "rec_yd": 29.3,
-   "tgt": 4.1
-  },
-  "evan hull": {
-   "pts": 0.9,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "RB",
-   "rec": 0.2,
-   "rec_yd": 2.0,
-   "tgt": 0.3,
-   "rush_yd": 3.2,
-   "rush_att": 1.0
+   "tgt": 0.1
   },
   "daniel bellinger": {
-   "pts": 1.47,
+   "pts": 1.54,
    "team": "TEN",
-   "opp": "JAX",
+   "opp": "WAS",
    "pos": "TE",
    "rec": 0.9,
-   "rec_yd": 7.7,
+   "rec_yd": 7.4,
    "tgt": 1.2
   },
-  "jelani woods": {
-   "pts": 0.5,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 2.5,
-   "tgt": 0.3
-  },
-  "breece hall": {
-   "pts": 11.09,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "RB",
-   "rec": 2.7,
-   "rec_yd": 24.8,
-   "tgt": 2.8,
-   "rush_yd": 49.3,
-   "rush_att": 13.7
-  },
-  "jamarr chase": {
-   "pts": 15.89,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "WR",
-   "rec": 6.0,
-   "rec_yd": 85.4,
-   "tgt": 8.6,
-   "rush_yd": 1.3,
-   "rush_att": 0.3
-  },
-  "ashton dulin": {
-   "pts": 5.33,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "WR",
-   "rec": 1.8,
-   "rec_yd": 32.1,
-   "tgt": 4.3,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "justice hill": {
-   "pts": 6.12,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "RB",
-   "rec": 2.2,
-   "rec_yd": 12.5,
-   "tgt": 3.0,
-   "rush_yd": 24.7,
-   "rush_att": 4.5
-  },
-  "foster moreau": {
-   "pts": 2.05,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "TE",
-   "rec": 0.8,
-   "rec_yd": 8.9,
-   "tgt": 1.1
-  },
-  "mark andrews": {
-   "pts": 6.13,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "TE",
-   "rec": 3.8,
-   "rec_yd": 30.8,
-   "tgt": 5.4,
-   "rush_yd": 0.7,
-   "rush_att": 0.2
-  },
-  "mike gesicki": {
-   "pts": 6.57,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "TE",
-   "rec": 2.6,
-   "rec_yd": 30.7,
-   "tgt": 3.5
-  },
-  "calvin ridley": {
-   "pts": 3.78,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "WR",
-   "rec": 1.7,
-   "rec_yd": 22.6,
-   "tgt": 3.0,
-   "rush_yd": 0.0,
-   "rush_att": 0.0
-  },
-  "patrick ricard": {
-   "pts": 0.31,
+  "isaiah likely": {
+   "pts": 11.22,
    "team": "NYG",
-   "opp": "IND",
-   "pos": "FB",
-   "rec": 0.1,
-   "rec_yd": 1.5,
-   "tgt": 0.2,
+   "opp": "SF",
+   "pos": "TE",
+   "rec": 5.3,
+   "rec_yd": 53.4,
+   "tgt": 7.4
+  },
+  "jahan dotson": {
+   "pts": 6.36,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "WR",
+   "rec": 2.0,
+   "rec_yd": 38.7,
+   "tgt": 3.9,
    "rush_yd": 0.1,
    "rush_att": 0.0
   },
-  "george kittle": {
-   "pts": 8.98,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "TE",
-   "rec": 4.6,
-   "rec_yd": 44.7,
-   "tgt": 6.5
+  "jalen tolbert": {
+   "pts": 1.37,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "rec": 0.7,
+   "rec_yd": 7.9,
+   "tgt": 1.4
   },
-  "eric saubert": {
-   "pts": 1.23,
-   "team": "SEA",
-   "opp": "SF",
+  "luke farrell": {
+   "pts": 1.33,
+   "team": "SF",
+   "opp": "NYG",
    "pos": "TE",
-   "rec": 0.6,
-   "rec_yd": 4.9,
+   "rec": 0.8,
+   "rec_yd": 7.0,
    "tgt": 1.0
   },
-  "zay jones": {
-   "pts": 1.7,
+  "simi fehoko": {
+   "pts": 5.7,
    "team": "ARI",
-   "opp": "WAS",
+   "opp": "PHI",
    "pos": "WR",
-   "rec": 0.8,
-   "rec_yd": 9.7,
-   "tgt": 1.5
+   "rec": 2.5,
+   "rec_yd": 32.2,
+   "tgt": 4.7
   },
-  "mike evans": {
-   "pts": 10.68,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "WR",
-   "rec": 4.0,
-   "rec_yd": 63.4,
-   "tgt": 6.7
-  },
-  "keenan allen": {
-   "pts": 4.28,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "WR",
-   "rec": 2.8,
-   "rec_yd": 23.9,
-   "tgt": 4.5
-  },
-  "dj herman": {
-   "pts": 0.89,
-   "team": "MIA",
-   "opp": "NYJ",
+  "chuba hubbard": {
+   "pts": 13.89,
+   "team": "CAR",
+   "opp": "MIN",
    "pos": "RB",
-   "rec": 0.5,
-   "rec_yd": 4.3,
+   "rec": 3.0,
+   "rec_yd": 19.0,
+   "tgt": 3.5,
+   "rush_yd": 65.0,
+   "rush_att": 15.5
+  },
+  "nico collins": {
+   "pts": 12.79,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "WR",
+   "rec": 4.5,
+   "rec_yd": 68.1,
+   "tgt": 6.9,
+   "rush_yd": 1.0,
+   "rush_att": 0.2
+  },
+  "darnell mooney": {
+   "pts": 1.83,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "WR",
+   "rec": 0.9,
+   "rec_yd": 12.0,
+   "tgt": 1.9,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "van jefferson": {
+   "pts": 4.31,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "WR",
+   "rec": 1.9,
+   "rec_yd": 24.6,
+   "tgt": 3.0
+  },
+  "liljordan humphrey": {
+   "pts": 0.91,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "WR",
+   "rec": 0.4,
+   "rec_yd": 5.0,
+   "tgt": 0.6
+  },
+  "deebo samuel sr": {
+   "pts": 7.42,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "WR",
+   "rec": 2.9,
+   "rec_yd": 32.5,
+   "tgt": 4.1,
+   "rush_yd": 9.7,
+   "rush_att": 1.2
+  },
+  "mike gesicki": {
+   "pts": 6.38,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "TE",
+   "rec": 2.5,
+   "rec_yd": 29.6,
+   "tgt": 3.6
+  },
+  "mason rudolph": {
+   "pts": 12.03,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "QB",
+   "rush_yd": 4.5,
+   "rush_att": 1.4,
+   "pass_yd": 198.1
+  },
+  "baker mayfield": {
+   "pts": 16.5,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "QB",
+   "rush_yd": 24.6,
+   "rush_att": 5.3,
+   "pass_yd": 201.6
+  },
+  "samaje perine": {
+   "pts": 7.77,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "RB",
+   "rec": 1.7,
+   "rec_yd": 13.2,
+   "tgt": 2.1,
+   "rush_yd": 34.2,
+   "rush_att": 7.8
+  },
+  "jonnu smith": {
+   "pts": 1.81,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "TE",
+   "rec": 0.9,
+   "rec_yd": 10.4,
+   "tgt": 1.2
+  },
+  "chris godwin jr": {
+   "pts": 6.41,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "WR",
+   "rec": 3.5,
+   "rec_yd": 38.9,
+   "tgt": 4.6,
+   "rush_yd": 0.5,
+   "rush_att": 0.1
+  },
+  "christian mccaffrey": {
+   "pts": 18.34,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "RB",
+   "rec": 3.8,
+   "rec_yd": 30.6,
+   "tgt": 4.6,
+   "rush_yd": 77.3,
+   "rush_att": 15.5
+  },
+  "jared goff": {
+   "pts": 19.55,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "QB",
+   "rush_yd": 5.4,
+   "rush_att": 1.7,
+   "pass_yd": 279.8
+  },
+  "chris manhertz": {
+   "pts": 0.08,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.4,
+   "tgt": 0.1
+  },
+  "j michael sturdivant": {
+   "pts": 0.99,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "WR",
+   "rec": 0.4,
+   "rec_yd": 5.2,
    "tgt": 0.7,
    "rush_yd": 0.2,
    "rush_att": 0.1
   },
-  "tanner koziol": {
-   "pts": 1.09,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "TE",
-   "rec": 0.6,
-   "rec_yd": 6.0,
-   "tgt": 0.7
-  },
-  "kaytron allen": {
-   "pts": 2.27,
-   "team": "MIA",
-   "opp": "NYJ",
+  "gregory desrosiers jr": {
+   "pts": 0.01,
+   "team": "NYG",
+   "opp": "SF",
    "pos": "RB",
-   "rec": 0.4,
-   "rec_yd": 4.1,
-   "tgt": 0.6,
-   "rush_yd": 12.2,
-   "rush_att": 3.4
-  },
-  "kenyon sadiq": {
-   "pts": 4.94,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "TE",
-   "rec": 2.3,
-   "rec_yd": 24.9,
-   "tgt": 3.1,
-   "rush_yd": 0.4,
-   "rush_att": 0.1
-  },
-  "matt hibner": {
-   "pts": 1.87,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "TE",
-   "rec": 1.0,
-   "rec_yd": 9.8,
-   "tgt": 1.4
-  },
-  "chris bell": {
-   "pts": 3.54,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "WR",
-   "rec": 1.6,
-   "rec_yd": 19.8,
-   "tgt": 3.5,
-   "rush_yd": 0.2,
-   "rush_att": 0.0
-  },
-  "mike washington jr": {
-   "pts": 5.45,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "RB",
-   "rec": 0.7,
-   "rec_yd": 5.3,
-   "tgt": 1.2,
-   "rush_yd": 32.2,
-   "rush_att": 7.2
-  },
-  "antonio williams": {
-   "pts": 7.94,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "WR",
-   "rec": 3.3,
-   "rec_yd": 44.5,
-   "tgt": 5.0,
-   "rush_yd": 0.6,
-   "rush_att": 0.1
-  },
-  "caleb douglas": {
-   "pts": 8.03,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "WR",
-   "rec": 3.1,
-   "rec_yd": 48.2,
-   "tgt": 5.5,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "tyler shough": {
-   "pts": 16.91,
-   "team": "NO",
-   "opp": "CIN",
-   "pos": "QB",
-   "rush_yd": 23.1,
-   "rush_att": 4.5,
-   "pass_yd": 232.2
-  },
-  "lequint allen jr": {
-   "pts": 5.46,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "RB",
-   "rec": 1.1,
-   "rec_yd": 8.7,
-   "tgt": 1.5,
-   "rush_yd": 25.5,
-   "rush_att": 5.6
-  },
-  "efton chism iii": {
-   "pts": 5.11,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "WR",
-   "rec": 2.4,
-   "rec_yd": 28.1,
-   "tgt": 3.4,
+   "rec": 0.0,
+   "rec_yd": 0.0,
+   "tgt": 0.0,
    "rush_yd": 0.1,
    "rush_att": 0.0
   },
-  "chimere dike": {
-   "pts": 6.84,
-   "team": "TEN",
-   "opp": "JAX",
+  "kaden wetjen": {
+   "pts": 0.12,
+   "team": "PIT",
+   "opp": "HOU",
    "pos": "WR",
-   "rec": 3.4,
-   "rec_yd": 36.4,
-   "tgt": 4.6,
+   "rec": 0.0,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "tanner koziol": {
+   "pts": 0.88,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "TE",
+   "rec": 0.5,
+   "rec_yd": 5.0,
+   "tgt": 0.6
+  },
+  "kaytron allen": {
+   "pts": 0.58,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 4.1,
+   "rush_att": 1.7
+  },
+  "skyler bell": {
+   "pts": 0.03,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "WR",
+   "rec": 0.0,
+   "rec_yd": 0.2,
+   "tgt": 0.0
+  },
+  "zach ertz": {
+   "pts": 2.24,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "TE",
+   "rec": 1.0,
+   "rec_yd": 11.0,
+   "tgt": 1.5
+  },
+  "sam roush": {
+   "pts": 5.62,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "TE",
+   "rec": 3.2,
+   "rec_yd": 32.9,
+   "tgt": 4.1
+  },
+  "makai lemon": {
+   "pts": 6.3,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "WR",
+   "rec": 3.2,
+   "rec_yd": 35.4,
+   "tgt": 5.0,
+   "rush_yd": 0.3,
+   "rush_att": 0.1
+  },
+  "jordyn tyson": {
+   "pts": 7.0,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "WR",
+   "rec": 4.2,
+   "rec_yd": 35.8,
+   "tgt": 6.2,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "cj donaldson": {
+   "pts": 0.77,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "RB",
+   "rec": 0.3,
+   "rec_yd": 1.2,
+   "tgt": 0.3,
+   "rush_yd": 3.2,
+   "rush_att": 0.8
+  },
+  "thomas fidone ii": {
+   "pts": 0.73,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "TE",
+   "rec": 0.4,
+   "rec_yd": 3.8,
+   "tgt": 0.6
+  },
+  "jacory croskey merritt": {
+   "pts": 10.36,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "RB",
+   "rec": 1.2,
+   "rec_yd": 10.2,
+   "tgt": 1.5,
+   "rush_yd": 49.1,
+   "rush_att": 13.0
+  },
+  "travis hunter": {
+   "pts": 3.57,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "DB",
+   "rec": 1.7,
+   "rec_yd": 20.4,
+   "tgt": 2.4,
    "rush_yd": 0.6,
-   "rush_att": 0.2
+   "rush_att": 0.1
+  },
+  "xavier restrepo": {
+   "pts": 1.8,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "WR",
+   "rec": 0.9,
+   "rec_yd": 9.3,
+   "tgt": 1.3
   },
   "harold fannin jr": {
-   "pts": 8.81,
+   "pts": 9.08,
    "team": "CLE",
-   "opp": "LV",
+   "opp": "CIN",
    "pos": "TE",
-   "rec": 3.8,
-   "rec_yd": 45.0,
-   "tgt": 5.2,
+   "rec": 3.9,
+   "rec_yd": 49.6,
+   "tgt": 5.6,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "gunnar helm": {
+   "pts": 4.09,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "TE",
+   "rec": 2.5,
+   "rec_yd": 21.7,
+   "tgt": 3.3
+  },
+  "tai felton": {
+   "pts": 2.89,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "WR",
+   "rec": 1.4,
+   "rec_yd": 15.5,
+   "tgt": 2.6
+  },
+  "oronde gadsden": {
+   "pts": 3.63,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "TE",
+   "rec": 1.9,
+   "rec_yd": 18.7,
+   "tgt": 2.8
+  },
+  "tez johnson": {
+   "pts": 2.38,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "WR",
+   "rec": 0.8,
+   "rec_yd": 14.5,
+   "tgt": 1.4,
    "rush_yd": 0.5,
    "rush_att": 0.1
   },
-  "malik nabers": {
-   "pts": 13.43,
+  "cam skattebo": {
+   "pts": 8.46,
    "team": "NYG",
-   "opp": "IND",
-   "pos": "WR",
-   "rec": 5.5,
-   "rec_yd": 84.1,
-   "tgt": 9.1,
-   "rush_yd": 1.2,
-   "rush_att": 0.3
-  },
-  "dylan laube": {
-   "pts": 0.37,
-   "team": "LV",
-   "opp": "CLE",
+   "opp": "SF",
    "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.6,
-   "tgt": 0.1,
-   "rush_yd": 1.3,
-   "rush_att": 0.4
+   "rec": 1.6,
+   "rec_yd": 11.8,
+   "tgt": 2.1,
+   "rush_yd": 42.8,
+   "rush_att": 12.4
   },
-  "blake whiteheart": {
-   "pts": 1.7,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "TE",
-   "rec": 0.8,
-   "rec_yd": 7.9,
-   "tgt": 1.1
+  "woody marks": {
+   "pts": 6.85,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "RB",
+   "rec": 1.6,
+   "rec_yd": 11.5,
+   "tgt": 2.1,
+   "rush_yd": 37.0,
+   "rush_att": 12.4
   },
-  "demario douglas": {
-   "pts": 6.48,
-   "team": "NE",
-   "opp": "LAC",
+  "tyrone tracy jr": {
+   "pts": 6.3,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "RB",
+   "rec": 1.2,
+   "rec_yd": 9.4,
+   "tgt": 1.6,
+   "rush_yd": 20.4,
+   "rush_att": 6.8
+  },
+  "jaylen wright": {
+   "pts": 1.97,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "RB",
+   "rec": 0.6,
+   "rec_yd": 3.4,
+   "tgt": 1.0,
+   "rush_yd": 9.1,
+   "rush_att": 4.9
+  },
+  "brian thomas jr": {
+   "pts": 4.06,
+   "team": "JAX",
+   "opp": "CHI",
    "pos": "WR",
-   "rec": 2.7,
-   "rec_yd": 37.3,
-   "tgt": 4.4,
-   "rush_yd": 0.8,
-   "rush_att": 0.2
+   "rec": 1.6,
+   "rec_yd": 24.1,
+   "tgt": 3.2,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
   },
-  "nick muse": {
+  "cade stover": {
    "pts": 0.14,
-   "team": "ATL",
-   "opp": "MIN",
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "jj mccarthy": {
+   "pts": 14.58,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "QB",
+   "rush_yd": 16.6,
+   "rush_att": 3.6,
+   "pass_yd": 226.8
+  },
+  "joe milton": {
+   "pts": 15.36,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "QB",
+   "rush_yd": 13.0,
+   "rush_att": 2.7,
+   "pass_yd": 218.3
+  },
+  "mitch tinsley": {
+   "pts": 0.2,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "WR",
+   "rec": 0.1,
+   "rec_yd": 1.0,
+   "tgt": 0.2
+  },
+  "sam laporta": {
+   "pts": 10.35,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "TE",
+   "rec": 4.9,
+   "rec_yd": 54.6,
+   "tgt": 6.7,
+   "rush_yd": 0.3,
+   "rush_att": 0.1
+  },
+  "payne durham": {
+   "pts": 0.15,
+   "team": "TB",
+   "opp": "LAC",
    "pos": "TE",
    "rec": 0.1,
    "rec_yd": 0.8,
    "tgt": 0.1
   },
-  "teagan quitoriano": {
-   "pts": 1.02,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "TE",
-   "rec": 0.5,
-   "rec_yd": 5.3,
-   "tgt": 0.8
-  },
-  "chig okonkwo": {
-   "pts": 8.08,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "TE",
-   "rec": 3.8,
-   "rec_yd": 41.2,
-   "tgt": 5.4
-  },
-  "greg dulcich": {
-   "pts": 5.36,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "TE",
-   "rec": 2.9,
-   "rec_yd": 31.1,
-   "tgt": 4.3
-  },
-  "garrett wilson": {
-   "pts": 13.11,
-   "team": "NYJ",
-   "opp": "MIA",
+  "andrei iosivas": {
+   "pts": 3.63,
+   "team": "CIN",
+   "opp": "CLE",
    "pos": "WR",
-   "rec": 5.3,
-   "rec_yd": 70.7,
-   "tgt": 7.9,
-   "rush_yd": 0.7,
+   "rec": 1.6,
+   "rec_yd": 19.9,
+   "tgt": 2.8,
+   "rush_yd": 1.0,
    "rush_att": 0.2
   },
-  "zonovan knight": {
-   "pts": 7.47,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "RB",
-   "rec": 1.8,
-   "rec_yd": 15.3,
-   "tgt": 2.4,
-   "rush_yd": 31.5,
-   "rush_att": 8.9
-  },
-  "luke farrell": {
-   "pts": 1.01,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "TE",
-   "rec": 0.8,
-   "rec_yd": 4.9,
-   "tgt": 1.1
-  },
-  "khalil herbert": {
-   "pts": 4.03,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "RB",
-   "rec": 0.7,
-   "rec_yd": 3.9,
-   "tgt": 0.9,
-   "rush_yd": 22.6,
-   "rush_att": 5.8
-  },
-  "trevor lawrence": {
-   "pts": 21.54,
-   "team": "JAX",
-   "opp": "TEN",
+  "cj stroud": {
+   "pts": 18.04,
+   "team": "HOU",
+   "opp": "PIT",
    "pos": "QB",
-   "rush_yd": 17.6,
-   "rush_att": 3.5,
-   "pass_yd": 287.8
+   "rush_yd": 12.9,
+   "rush_att": 3.1,
+   "pass_yd": 251.6
   },
-  "justin jefferson": {
-   "pts": 15.18,
-   "team": "MIN",
-   "opp": "ATL",
+  "quentin johnston": {
+   "pts": 5.08,
+   "team": "LAC",
+   "opp": "TB",
    "pos": "WR",
-   "rec": 6.2,
-   "rec_yd": 80.4,
-   "tgt": 9.2,
+   "rec": 1.8,
+   "rec_yd": 30.8,
+   "tgt": 3.9,
+   "rush_yd": 0.6,
+   "rush_att": 0.2
+  },
+  "jahmyr gibbs": {
+   "pts": 24.98,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "RB",
+   "rec": 5.3,
+   "rec_yd": 37.7,
+   "tgt": 6.3,
+   "rush_yd": 101.9,
+   "rush_att": 18.8
+  },
+  "nick muse": {
+   "pts": 0.18,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 0.9,
+   "tgt": 0.1
+  },
+  "jaylen warren": {
+   "pts": 12.26,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "RB",
+   "rec": 1.9,
+   "rec_yd": 16.2,
+   "tgt": 2.6,
+   "rush_yd": 72.2,
+   "rush_att": 15.1
+  },
+  "bo melton": {
+   "pts": 0.23,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "WR",
+   "rec": 0.1,
+   "rec_yd": 1.1,
+   "tgt": 0.2,
    "rush_yd": 0.3,
    "rush_att": 0.1
   },
-  "jerry jeudy": {
-   "pts": 3.05,
-   "team": "CLE",
-   "opp": "LV",
+  "grant calcaterra": {
+   "pts": 0.93,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "TE",
+   "rec": 0.4,
+   "rec_yd": 4.7,
+   "tgt": 0.6
+  },
+  "greg dulcich": {
+   "pts": 3.79,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "TE",
+   "rec": 2.8,
+   "rec_yd": 21.3,
+   "tgt": 4.2
+  },
+  "skyy moore": {
+   "pts": 0.44,
+   "team": "GB",
+   "opp": "NO",
    "pos": "WR",
-   "rec": 1.4,
-   "rec_yd": 19.6,
-   "tgt": 2.2,
-   "rush_yd": 0.2,
-   "rush_att": 0.0
-  },
-  "andrew beck": {
-   "pts": 0.07,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.2,
-   "tgt": 0.0,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "devin singletary": {
-   "pts": 6.93,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "RB",
-   "rec": 1.5,
-   "rec_yd": 11.8,
-   "tgt": 1.9,
-   "rush_yd": 26.6,
-   "rush_att": 6.6
-  },
-  "tony pollard": {
-   "pts": 12.55,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "RB",
-   "rec": 2.9,
-   "rec_yd": 16.1,
-   "tgt": 3.6,
-   "rush_yd": 59.0,
-   "rush_att": 15.0
-  },
-  "jakobi meyers": {
-   "pts": 10.72,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "WR",
-   "rec": 4.2,
-   "rec_yd": 65.3,
-   "tgt": 6.0,
-   "rush_yd": 0.5,
+   "rec": 0.2,
+   "rec_yd": 2.0,
+   "tgt": 0.3,
+   "rush_yd": 0.7,
    "rush_att": 0.1
   },
-  "noah fant": {
-   "pts": 5.0,
-   "team": "NO",
+  "treylon burks": {
+   "pts": 7.39,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "WR",
+   "rec": 2.8,
+   "rec_yd": 44.0,
+   "tgt": 4.6,
+   "rush_yd": 1.1,
+   "rush_att": 0.2
+  },
+  "tyler allgeier": {
+   "pts": 10.12,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "RB",
+   "rec": 2.5,
+   "rec_yd": 16.7,
+   "tgt": 2.9,
+   "rush_yd": 50.8,
+   "rush_att": 12.6
+  },
+  "charlie kolar": {
+   "pts": 2.78,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "TE",
+   "rec": 1.5,
+   "rec_yd": 14.8,
+   "tgt": 2.2
+  },
+  "michael carter": {
+   "pts": 2.19,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "RB",
+   "rec": 1.1,
+   "rec_yd": 6.8,
+   "tgt": 1.3,
+   "rush_yd": 4.9,
+   "rush_att": 1.4
+  },
+  "tylan wallace": {
+   "pts": 0.62,
+   "team": "CLE",
    "opp": "CIN",
-   "pos": "TE",
-   "rec": 2.2,
-   "rec_yd": 21.7,
-   "tgt": 3.1
-  },
-  "sam darnold": {
-   "pts": 15.91,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "QB",
-   "rush_yd": 14.1,
-   "rush_att": 3.2,
-   "pass_yd": 215.2
-  },
-  "pharaoh brown": {
-   "pts": 0.49,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "TE",
+   "pos": "WR",
    "rec": 0.3,
-   "rec_yd": 2.5,
-   "tgt": 0.4
+   "rec_yd": 3.6,
+   "tgt": 0.5
   },
-  "tim patrick": {
-   "pts": 0.1,
-   "team": "NYJ",
+  "kenny gainwell": {
+   "pts": 5.11,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "RB",
+   "rec": 1.6,
+   "rec_yd": 13.0,
+   "tgt": 2.0,
+   "rush_yd": 21.4,
+   "rush_att": 4.9
+  },
+  "jaylen waddle": {
+   "pts": 9.78,
+   "team": "DEN",
    "opp": "MIA",
    "pos": "WR",
-   "rec": 0.0,
-   "rec_yd": 0.5,
-   "tgt": 0.1
+   "rec": 3.7,
+   "rec_yd": 58.4,
+   "tgt": 6.0,
+   "rush_yd": 1.7,
+   "rush_att": 0.3
   },
-  "alvin kamara": {
-   "pts": 4.63,
-   "team": "NO",
-   "opp": "CIN",
-   "pos": "RB",
-   "rec": 1.4,
-   "rec_yd": 8.5,
-   "tgt": 1.7,
-   "rush_yd": 15.6,
-   "rush_att": 3.8
+  "trevor lawrence": {
+   "pts": 18.13,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "QB",
+   "rush_yd": 17.2,
+   "rush_att": 3.7,
+   "pass_yd": 269.9
   },
-  "chris manhertz": {
-   "pts": 0.09,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "TE",
-   "rec": 0.0,
-   "rec_yd": 0.5,
-   "tgt": 0.1
+  "jordan love": {
+   "pts": 20.16,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "QB",
+   "rush_yd": 14.4,
+   "rush_att": 3.0,
+   "pass_yd": 274.1
   },
-  "stefon diggs": {
-   "pts": 10.83,
-   "team": "WAS",
-   "opp": "ARI",
+  "olamide zaccheaus": {
+   "pts": 2.6,
+   "team": "ATL",
+   "opp": "DET",
    "pos": "WR",
-   "rec": 4.0,
-   "rec_yd": 52.3,
-   "tgt": 6.4,
+   "rec": 1.1,
+   "rec_yd": 12.5,
+   "tgt": 2.3,
+   "rush_yd": 0.9,
+   "rush_att": 0.2
+  },
+  "ty johnson": {
+   "pts": 4.55,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "RB",
+   "rec": 2.2,
+   "rec_yd": 21.1,
+   "tgt": 2.4,
+   "rush_yd": 6.9,
+   "rush_att": 1.8
+  },
+  "jakobi meyers": {
+   "pts": 9.07,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "WR",
+   "rec": 3.7,
+   "rec_yd": 57.7,
+   "tgt": 6.1,
    "rush_yd": 0.4,
    "rush_att": 0.1
   },
-  "ameer abdullah": {
-   "pts": 5.38,
-   "team": "JAX",
-   "opp": "TEN",
+  "david montgomery": {
+   "pts": 8.15,
+   "team": "HOU",
+   "opp": "PIT",
    "pos": "RB",
-   "rec": 0.8,
-   "rec_yd": 6.1,
-   "tgt": 0.9,
-   "rush_yd": 28.0,
-   "rush_att": 6.3
+   "rec": 2.0,
+   "rec_yd": 14.3,
+   "tgt": 2.2,
+   "rush_yd": 31.9,
+   "rush_att": 12.2
   },
-  "geno smith": {
-   "pts": 18.28,
-   "team": "NYJ",
+  "courtland sutton": {
+   "pts": 5.18,
+   "team": "DEN",
    "opp": "MIA",
+   "pos": "WR",
+   "rec": 1.9,
+   "rec_yd": 29.8,
+   "tgt": 3.5
+  },
+  "josh allen": {
+   "pts": 21.33,
+   "team": "BUF",
+   "opp": "NE",
    "pos": "QB",
-   "rush_yd": 11.5,
-   "rush_att": 3.0,
-   "pass_yd": 242.5
+   "rush_yd": 27.8,
+   "rush_att": 5.7,
+   "pass_yd": 255.5
   },
-  "gregory desrosiers jr": {
-   "pts": 0.83,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.9,
-   "tgt": 0.1,
-   "rush_yd": 4.2,
-   "rush_att": 0.9
+  "dj moore": {
+   "pts": 10.93,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "WR",
+   "rec": 4.0,
+   "rec_yd": 64.7,
+   "tgt": 6.6,
+   "rush_yd": 1.6,
+   "rush_att": 0.4
   },
-  "barion brown": {
-   "pts": 0.58,
-   "team": "NO",
-   "opp": "CIN",
+  "johnny mundt": {
+   "pts": 0.76,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "TE",
+   "rec": 0.4,
+   "rec_yd": 3.8,
+   "tgt": 0.6
+  },
+  "demarcus robinson": {
+   "pts": 0.46,
+   "team": "SF",
+   "opp": "NYG",
    "pos": "WR",
    "rec": 0.2,
-   "rec_yd": 3.6,
+   "rec_yd": 2.6,
    "tgt": 0.3
   },
+  "keenan allen": {
+   "pts": 6.12,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "WR",
+   "rec": 3.1,
+   "rec_yd": 35.5,
+   "tgt": 4.7
+  },
+  "dillon bell": {
+   "pts": 0.04,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "rec": 0.0,
+   "rec_yd": 0.2,
+   "tgt": 0.0
+  },
   "max bredeson": {
-   "pts": 0.09,
+   "pts": 0.08,
    "team": "MIN",
-   "opp": "ATL",
+   "opp": "CAR",
    "pos": "RB",
    "rec": 0.0,
    "rec_yd": 0.4,
@@ -2001,2606 +2382,1621 @@
    "rush_att": 0.0
   },
   "will kacmarek": {
-   "pts": 0.93,
+   "pts": 0.65,
    "team": "MIA",
-   "opp": "NYJ",
+   "opp": "DEN",
    "pos": "TE",
    "rec": 0.5,
-   "rec_yd": 4.4,
-   "tgt": 0.9
-  },
-  "kc concepcion jr": {
-   "pts": 8.63,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "WR",
-   "rec": 3.7,
-   "rec_yd": 46.7,
-   "tgt": 5.9,
-   "rush_yd": 6.5,
-   "rush_att": 1.4
-  },
-  "jakobi lane": {
-   "pts": 5.17,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "WR",
-   "rec": 2.7,
-   "rec_yd": 31.1,
-   "tgt": 5.2,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "nicholas singleton": {
-   "pts": 0.46,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.4,
-   "tgt": 0.1,
-   "rush_yd": 2.5,
-   "rush_att": 0.8
-  },
-  "jadarian price": {
-   "pts": 5.49,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "RB",
-   "rec": 1.6,
-   "rec_yd": 11.3,
-   "tgt": 2.3,
-   "rush_yd": 24.8,
-   "rush_att": 7.8
-  },
-  "cj donaldson": {
-   "pts": 2.9,
-   "team": "NO",
-   "opp": "CIN",
-   "pos": "RB",
-   "rec": 1.1,
-   "rec_yd": 6.8,
-   "tgt": 1.4,
-   "rush_yd": 10.1,
-   "rush_att": 2.0
-  },
-  "ben yurosek": {
-   "pts": 0.44,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 2.2,
-   "tgt": 0.3
-  },
-  "travis hunter": {
-   "pts": 4.66,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "DB",
-   "rec": 2.1,
-   "rec_yd": 25.7,
-   "tgt": 2.7,
-   "rush_yd": 0.7,
-   "rush_att": 0.2
-  },
-  "isaiah bond": {
-   "pts": 0.89,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "WR",
-   "rec": 0.3,
-   "rec_yd": 4.6,
-   "tgt": 0.6,
-   "rush_yd": 1.0,
-   "rush_att": 0.2
-  },
-  "jordan james": {
-   "pts": 0.35,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.3,
-   "tgt": 0.1,
-   "rush_yd": 2.0,
-   "rush_att": 0.6
-  },
-  "colson yankoff": {
-   "pts": 0.6,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "TE",
-   "rec": 0.3,
-   "rec_yd": 3.2,
-   "tgt": 0.4
-  },
-  "anthony gould": {
-   "pts": 4.91,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "WR",
-   "rec": 2.2,
-   "rec_yd": 29.0,
-   "tgt": 4.0
-  },
-  "kirk cousins": {
-   "pts": 17.63,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "QB",
-   "rush_yd": 8.2,
-   "rush_att": 2.5,
-   "pass_yd": 231.9
-  },
-  "devontez walker": {
-   "pts": 2.32,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "WR",
-   "rec": 0.8,
-   "rec_yd": 13.2,
-   "tgt": 1.7,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "malachi corley": {
-   "pts": 0.22,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "WR",
-   "rec": 0.0,
-   "rec_yd": 0.4,
-   "tgt": 0.1,
-   "rush_yd": 1.1,
-   "rush_att": 0.1
-  },
-  "rasheen ali": {
-   "pts": 0.21,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.7,
-   "tgt": 0.1,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "nikko remigio": {
-   "pts": 0.15,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 0.9,
-   "tgt": 0.1
-  },
-  "brady russell": {
-   "pts": 0.12,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.6,
-   "tgt": 0.1
-  },
-  "tre tucker": {
-   "pts": 6.57,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "WR",
-   "rec": 2.3,
-   "rec_yd": 39.2,
-   "tgt": 4.6,
-   "rush_yd": 1.2,
-   "rush_att": 0.3
-  },
-  "cameron latu": {
-   "pts": 0.54,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "TE",
-   "rec": 0.3,
-   "rec_yd": 2.9,
-   "tgt": 0.4
-  },
-  "cj stroud": {
-   "pts": 21.42,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "QB",
-   "rush_yd": 11.6,
-   "rush_att": 2.7,
-   "pass_yd": 280.7
-  },
-  "quentin johnston": {
-   "pts": 5.74,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "WR",
-   "rec": 2.3,
-   "rec_yd": 36.5,
-   "tgt": 4.6,
-   "rush_yd": 0.6,
-   "rush_att": 0.2
-  },
-  "brenton strange": {
-   "pts": 9.14,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "TE",
-   "rec": 4.4,
-   "rec_yd": 53.0,
-   "tgt": 5.1
-  },
-  "jeremy ruckert": {
-   "pts": 0.52,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "TE",
-   "rec": 0.3,
-   "rec_yd": 2.3,
-   "tgt": 0.3
-  },
-  "charlie kolar": {
-   "pts": 2.69,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "TE",
-   "rec": 1.5,
-   "rec_yd": 15.2,
-   "tgt": 2.1
-  },
-  "rhamondre stevenson": {
-   "pts": 13.28,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "RB",
-   "rec": 3.8,
-   "rec_yd": 28.6,
-   "tgt": 4.5,
-   "rush_yd": 54.2,
-   "rush_att": 14.0
-  },
-  "michael carter": {
-   "pts": 2.34,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "RB",
-   "rec": 1.0,
-   "rec_yd": 6.9,
-   "tgt": 1.3,
-   "rush_yd": 6.8,
-   "rush_att": 2.0
-  },
-  "kylen granson": {
-   "pts": 0.12,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "TE",
-   "rec": 0.1,
-   "rec_yd": 0.7,
-   "tgt": 0.1
-  },
-  "nico collins": {
-   "pts": 15.01,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "WR",
-   "rec": 4.9,
-   "rec_yd": 78.7,
-   "tgt": 7.6,
-   "rush_yd": 1.0,
-   "rush_att": 0.2
-  },
-  "deejay dallas": {
-   "pts": 1.21,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "RB",
-   "rec": 0.6,
-   "rec_yd": 3.8,
-   "tgt": 0.7,
-   "rush_yd": 2.6,
-   "rush_att": 0.6
-  },
-  "tj hockenson": {
-   "pts": 8.52,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "TE",
-   "rec": 4.6,
-   "rec_yd": 42.4,
-   "tgt": 5.7
-  },
-  "samaje perine": {
-   "pts": 8.84,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "RB",
-   "rec": 1.7,
-   "rec_yd": 13.4,
-   "tgt": 2.0,
-   "rush_yd": 36.3,
-   "rush_att": 8.4
-  },
-  "christian mccaffrey": {
-   "pts": 15.03,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "RB",
-   "rec": 4.0,
-   "rec_yd": 22.4,
-   "tgt": 5.0,
-   "rush_yd": 57.8,
-   "rush_att": 15.6
-  },
-  "jacoby brissett": {
-   "pts": 13.15,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "QB",
-   "rush_yd": 10.4,
-   "rush_att": 3.1,
-   "pass_yd": 217.9
-  },
-  "derrick henry": {
-   "pts": 13.19,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "RB",
-   "rec": 1.4,
-   "rec_yd": 8.8,
-   "tgt": 1.7,
-   "rush_yd": 58.1,
-   "rush_att": 16.6
-  },
-  "malik mcclain": {
-   "pts": 0.01,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "WR",
-   "rec": 0.0,
-   "rec_yd": 0.0,
-   "tgt": 0.0
-  },
-  "kyle juszczyk": {
-   "pts": 1.13,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "FB",
-   "rec": 0.7,
-   "rec_yd": 4.5,
-   "tgt": 0.9,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "eli raridon": {
-   "pts": 4.37,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "TE",
-   "rec": 2.0,
-   "rec_yd": 24.5,
-   "tgt": 3.1
-  },
-  "robert henry jr": {
-   "pts": 0.32,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 1.2,
-   "tgt": 0.2,
-   "rush_yd": 0.6,
-   "rush_att": 0.1
-  },
-  "kevin coleman jr": {
-   "pts": 1.89,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "WR",
-   "rec": 0.8,
-   "rec_yd": 8.3,
-   "tgt": 2.0
-  },
-  "malachi fields": {
-   "pts": 5.33,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "WR",
-   "rec": 1.9,
-   "rec_yd": 34.8,
-   "tgt": 3.6,
-   "rush_yd": 0.2,
-   "rush_att": 0.0
-  },
-  "josh cuevas": {
-   "pts": 2.1,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "TE",
-   "rec": 1.1,
-   "rec_yd": 12.1,
-   "tgt": 1.5
-  },
-  "dj uiagalelei": {
-   "pts": 12.33,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "QB",
-   "rush_yd": 9.5,
-   "rush_att": 2.8,
-   "pass_yd": 203.9
-  },
-  "tahj brooks": {
-   "pts": 0.68,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.7,
-   "tgt": 0.1,
-   "rush_yd": 3.5,
-   "rush_att": 0.9
-  },
-  "ashton jeanty": {
-   "pts": 11.36,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "RB",
-   "rec": 3.2,
-   "rec_yd": 24.8,
-   "tgt": 4.3,
-   "rush_yd": 49.2,
-   "rush_att": 13.0
-  },
-  "quinshon judkins": {
-   "pts": 12.4,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "RB",
-   "rec": 1.7,
-   "rec_yd": 12.2,
-   "tgt": 1.9,
-   "rush_yd": 64.2,
-   "rush_att": 15.9
-  },
-  "tre harris": {
-   "pts": 5.33,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "WR",
-   "rec": 2.7,
-   "rec_yd": 35.4,
-   "tgt": 4.3,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "omarion hampton": {
-   "pts": 10.62,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "RB",
-   "rec": 2.2,
-   "rec_yd": 12.7,
-   "tgt": 2.5,
-   "rush_yd": 54.1,
-   "rush_att": 15.5
-  },
-  "tai felton": {
-   "pts": 5.89,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "WR",
-   "rec": 2.8,
-   "rec_yd": 31.8,
-   "tgt": 4.9
-  },
-  "ollie gordon ii": {
-   "pts": 12.13,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "RB",
-   "rec": 1.8,
-   "rec_yd": 9.8,
-   "tgt": 2.3,
-   "rush_yd": 71.1,
-   "rush_att": 16.1
-  },
-  "woody marks": {
-   "pts": 7.81,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "RB",
-   "rec": 1.6,
-   "rec_yd": 13.0,
-   "tgt": 2.2,
-   "rush_yd": 36.9,
-   "rush_att": 11.8
-  },
-  "raheim sanders": {
-   "pts": 1.0,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "RB",
-   "rec": 0.5,
-   "rec_yd": 3.3,
-   "tgt": 0.5,
-   "rush_yd": 2.3,
-   "rush_att": 0.5
-  },
-  "david martin robinson": {
-   "pts": 0.08,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "TE",
-   "rec": 0.1,
-   "rec_yd": 0.4,
-   "tgt": 0.1
-  },
-  "jaylen wright": {
-   "pts": 2.23,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "RB",
-   "rec": 0.6,
-   "rec_yd": 4.2,
-   "tgt": 0.9,
-   "rush_yd": 10.0,
-   "rush_att": 3.6
-  },
-  "ladd mcconkey": {
-   "pts": 9.42,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "WR",
-   "rec": 4.0,
-   "rec_yd": 58.4,
-   "tgt": 6.2,
-   "rush_yd": 0.4,
-   "rush_att": 0.1
-  },
-  "brian thomas jr": {
-   "pts": 6.4,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "WR",
-   "rec": 2.4,
-   "rec_yd": 36.4,
-   "tgt": 4.2,
-   "rush_yd": 0.2,
-   "rush_att": 0.0
-  },
-  "jacob cowing": {
-   "pts": 0.01,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "WR",
-   "rec": 0.0,
-   "rec_yd": 0.1,
-   "tgt": 0.0
-  },
-  "malik washington": {
-   "pts": 8.02,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "WR",
-   "rec": 3.9,
-   "rec_yd": 42.4,
-   "tgt": 6.1,
-   "rush_yd": 5.5,
-   "rush_att": 1.1
-  },
-  "brock bowers": {
-   "pts": 12.21,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "TE",
-   "rec": 5.0,
-   "rec_yd": 65.4,
-   "tgt": 7.7,
-   "rush_yd": 1.0,
-   "rush_att": 0.2
-  },
-  "theo johnson": {
-   "pts": 2.61,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "TE",
-   "rec": 1.0,
-   "rec_yd": 14.9,
-   "tgt": 1.9
-  },
-  "ben sinnott": {
-   "pts": 0.95,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "TE",
-   "rec": 0.5,
-   "rec_yd": 4.8,
-   "tgt": 0.6
-  },
-  "isaiah davis": {
-   "pts": 0.35,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.8,
-   "tgt": 0.1,
-   "rush_yd": 1.3,
-   "rush_att": 0.3
-  },
-  "michael penix jr": {
-   "pts": 12.22,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "QB",
-   "rush_yd": 12.0,
-   "rush_att": 2.9,
-   "pass_yd": 194.3
-  },
-  "xavier gipson": {
-   "pts": 0.42,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.4,
-   "tgt": 0.2,
-   "rush_yd": 1.1,
-   "rush_att": 0.2
-  },
-  "elijah higgins": {
-   "pts": 5.5,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "TE",
-   "rec": 3.0,
-   "rec_yd": 29.2,
-   "tgt": 3.4
-  },
-  "andrei iosivas": {
-   "pts": 3.79,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "WR",
-   "rec": 1.6,
-   "rec_yd": 20.2,
-   "tgt": 2.7,
-   "rush_yd": 1.1,
-   "rush_att": 0.2
-  },
-  "xavier hutchinson": {
-   "pts": 6.9,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "WR",
-   "rec": 2.7,
-   "rec_yd": 40.7,
-   "tgt": 5.3,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "bijan robinson": {
-   "pts": 17.56,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "RB",
-   "rec": 3.8,
-   "rec_yd": 23.7,
-   "tgt": 4.9,
-   "rush_yd": 92.0,
-   "rush_att": 19.0
-  },
-  "jalin hyatt": {
-   "pts": 0.37,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 2.3,
-   "tgt": 0.3
-  },
-  "jordan mason": {
-   "pts": 10.17,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "RB",
-   "rec": 1.1,
-   "rec_yd": 7.2,
-   "tgt": 1.5,
-   "rush_yd": 62.6,
-   "rush_att": 12.3
-  },
-  "jalen nailor": {
-   "pts": 2.31,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "WR",
-   "rec": 0.9,
-   "rec_yd": 12.0,
-   "tgt": 2.1,
-   "rush_yd": 1.1,
-   "rush_att": 0.2
-  },
-  "isaiah likely": {
-   "pts": 12.02,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "TE",
-   "rec": 5.0,
-   "rec_yd": 61.5,
-   "tgt": 7.3
-  },
-  "john bates": {
-   "pts": 1.59,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "TE",
-   "rec": 0.9,
-   "rec_yd": 8.2,
-   "tgt": 1.1
-  },
-  "rashod bateman": {
-   "pts": 4.85,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "WR",
-   "rec": 2.0,
-   "rec_yd": 31.0,
-   "tgt": 3.7,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "kyle pitts sr": {
-   "pts": 6.58,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "TE",
-   "rec": 3.2,
-   "rec_yd": 30.9,
-   "tgt": 5.0
-  },
-  "mac jones": {
-   "pts": 12.44,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "QB",
-   "rush_yd": 10.5,
-   "rush_att": 3.9,
-   "pass_yd": 191.5
-  },
-  "chris blair": {
-   "pts": 0.82,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "WR",
-   "rec": 0.4,
-   "rec_yd": 4.6,
-   "tgt": 0.7
-  },
-  "nick westbrook ikhine": {
-   "pts": 0.3,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.8,
-   "tgt": 0.3
-  },
-  "darnell mooney": {
-   "pts": 2.48,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "WR",
-   "rec": 0.9,
-   "rec_yd": 17.2,
-   "tgt": 2.2,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "jauan jennings": {
-   "pts": 3.74,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "WR",
-   "rec": 1.8,
-   "rec_yd": 18.8,
-   "tgt": 2.9
-  },
-  "drew sample": {
-   "pts": 3.22,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "TE",
-   "rec": 1.9,
-   "rec_yd": 14.3,
-   "tgt": 2.1
-  },
-  "dalton schultz": {
-   "pts": 6.92,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "TE",
-   "rec": 3.6,
-   "rec_yd": 41.6,
-   "tgt": 4.9
-  },
-  "austin ekeler": {
-   "pts": 6.03,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "RB",
-   "rec": 1.5,
-   "rec_yd": 13.1,
-   "tgt": 1.8,
-   "rush_yd": 25.1,
-   "rush_att": 6.5
-  },
-  "cooper kupp": {
-   "pts": 5.25,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "WR",
-   "rec": 2.3,
-   "rec_yd": 26.9,
-   "tgt": 3.6,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "sterling shepard": {
-   "pts": 3.0,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "WR",
-   "rec": 1.4,
-   "rec_yd": 14.6,
-   "tgt": 1.9
-  },
-  "seydou traore": {
-   "pts": 0.07,
-   "team": "MIA",
-   "opp": "NYJ",
-   "pos": "TE",
-   "rec": 0.0,
-   "rec_yd": 0.4,
-   "tgt": 0.1
-  },
-  "kaelon black": {
-   "pts": 3.83,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "RB",
-   "rec": 0.7,
-   "rec_yd": 2.5,
-   "tgt": 0.9,
-   "rush_yd": 23.8,
-   "rush_att": 6.8
-  },
-  "brenen thompson": {
-   "pts": 0.67,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "WR",
-   "rec": 0.3,
-   "rec_yd": 3.9,
-   "tgt": 0.6
-  },
-  "deion burks": {
-   "pts": 3.23,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "WR",
-   "rec": 1.5,
-   "rec_yd": 18.1,
-   "tgt": 3.4
-  },
-  "oscar delp": {
-   "pts": 1.64,
-   "team": "NO",
-   "opp": "CIN",
-   "pos": "TE",
-   "rec": 1.0,
-   "rec_yd": 8.2,
-   "tgt": 1.2
-  },
-  "reggie virgil": {
-   "pts": 4.17,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "WR",
-   "rec": 1.9,
-   "rec_yd": 22.7,
-   "tgt": 3.1
-  },
-  "dohnte meyers": {
-   "pts": 1.88,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "WR",
-   "rec": 0.9,
-   "rec_yd": 10.0,
-   "tgt": 1.3,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "nick kallerup": {
-   "pts": 0.21,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "TE",
-   "rec": 0.1,
-   "rec_yd": 1.0,
-   "tgt": 0.2
-  },
-  "beaux collins": {
-   "pts": 0.19,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.1,
-   "tgt": 0.2
-  },
-  "kyle williams": {
-   "pts": 3.77,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "WR",
-   "rec": 1.1,
-   "rec_yd": 22.9,
-   "tgt": 2.5,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "cam ward": {
-   "pts": 13.47,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "QB",
-   "rush_yd": 13.8,
-   "rush_att": 3.5,
-   "pass_yd": 208.5
-  },
-  "tyler warren": {
-   "pts": 7.99,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "TE",
-   "rec": 4.7,
-   "rec_yd": 37.3,
-   "tgt": 7.2,
-   "rush_yd": 1.3,
-   "rush_att": 0.3
-  },
-  "elic ayomanor": {
-   "pts": 5.66,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "WR",
-   "rec": 2.2,
-   "rec_yd": 34.2,
-   "tgt": 4.3,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "oronde gadsden": {
-   "pts": 3.46,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "TE",
-   "rec": 1.9,
-   "rec_yd": 18.9,
-   "tgt": 2.8
-  },
-  "marvin harrison jr": {
-   "pts": 4.9,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "WR",
-   "rec": 1.6,
-   "rec_yd": 25.9,
-   "tgt": 3.3
-  },
-  "adonai mitchell": {
-   "pts": 7.69,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "WR",
-   "rec": 2.8,
-   "rec_yd": 46.4,
-   "tgt": 5.3,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "aj barner": {
-   "pts": 5.9,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "TE",
-   "rec": 3.2,
-   "rec_yd": 26.2,
-   "tgt": 4.7,
-   "rush_yd": 1.6,
-   "rush_att": 0.6
-  },
-  "braelon allen": {
-   "pts": 8.22,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "RB",
-   "rec": 1.9,
-   "rec_yd": 12.5,
-   "tgt": 2.2,
-   "rush_yd": 42.5,
-   "rush_att": 9.6
-  },
-  "jj mccarthy": {
-   "pts": 17.25,
-   "team": "NYG",
-   "opp": "IND",
-   "pos": "QB",
-   "rush_yd": 19.6,
-   "rush_att": 3.4,
-   "pass_yd": 256.1
-  },
-  "mitch tinsley": {
-   "pts": 0.22,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.1,
-   "tgt": 0.2
-  },
-  "derius davis": {
-   "pts": 0.43,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "WR",
-   "rec": 0.2,
-   "rec_yd": 1.9,
-   "tgt": 0.3,
-   "rush_yd": 0.6,
-   "rush_att": 0.1
-  },
-  "zay flowers": {
-   "pts": 13.53,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "WR",
-   "rec": 5.9,
-   "rec_yd": 84.8,
-   "tgt": 9.3,
-   "rush_yd": 1.0,
-   "rush_att": 0.2
-  },
-  "chase brown": {
-   "pts": 12.19,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "RB",
-   "rec": 3.3,
-   "rec_yd": 17.5,
-   "tgt": 3.6,
-   "rush_yd": 63.1,
-   "rush_att": 14.3
-  },
-  "rashid shaheed": {
-   "pts": 4.82,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "WR",
-   "rec": 2.1,
-   "rec_yd": 25.3,
-   "tgt": 3.9,
-   "rush_yd": 4.0,
-   "rush_att": 0.7
-  },
-  "julius chestnut": {
-   "pts": 0.28,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.3,
-   "tgt": 0.1,
-   "rush_yd": 1.6,
-   "rush_att": 0.4
-  },
-  "rachaad white": {
-   "pts": 4.18,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "RB",
-   "rec": 1.6,
-   "rec_yd": 11.9,
-   "tgt": 1.8,
-   "rush_yd": 11.9,
-   "rush_att": 2.8
-  },
-  "trey mcbride": {
-   "pts": 12.1,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "TE",
-   "rec": 6.5,
-   "rec_yd": 59.1,
-   "tgt": 8.1,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "drake london": {
-   "pts": 11.95,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "WR",
-   "rec": 5.2,
-   "rec_yd": 85.7,
-   "tgt": 9.2,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "travis etienne jr": {
-   "pts": 11.57,
-   "team": "NO",
-   "opp": "CIN",
-   "pos": "RB",
-   "rec": 1.9,
-   "rec_yd": 13.2,
-   "tgt": 2.4,
-   "rush_yd": 67.7,
-   "rush_att": 14.6
-  },
-  "quintin morris": {
-   "pts": 0.41,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 2.2,
-   "tgt": 0.3
-  },
-  "reggie gilliam": {
-   "pts": 0.13,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.6,
-   "tgt": 0.1,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "charlie woerner": {
-   "pts": 0.49,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "TE",
-   "rec": 0.3,
-   "rec_yd": 2.3,
-   "tgt": 0.4
-  },
-  "quez watkins": {
-   "pts": 1.04,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "WR",
-   "rec": 0.5,
-   "rec_yd": 5.7,
-   "tgt": 0.9
-  },
-  "devin duvernay": {
-   "pts": 2.85,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "WR",
-   "rec": 1.6,
-   "rec_yd": 15.2,
-   "tgt": 2.2,
-   "rush_yd": 0.2,
-   "rush_att": 0.0
-  },
-  "tee higgins": {
-   "pts": 13.7,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "WR",
-   "rec": 5.0,
-   "rec_yd": 82.4,
-   "tgt": 7.3,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "joe burrow": {
-   "pts": 22.89,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "QB",
-   "rush_yd": 16.4,
-   "rush_att": 3.6,
-   "pass_yd": 275.5
-  },
-  "olamide zaccheaus": {
-   "pts": 3.3,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "WR",
-   "rec": 1.6,
-   "rec_yd": 18.0,
-   "tgt": 3.6,
-   "rush_yd": 0.9,
-   "rush_att": 0.2
-  },
-  "ian thomas": {
-   "pts": 0.44,
-   "team": "LV",
-   "opp": "CLE",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 2.2,
-   "tgt": 0.3
-  },
-  "aaron jones sr": {
-   "pts": 10.07,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "RB",
-   "rec": 2.3,
-   "rec_yd": 14.4,
-   "tgt": 2.8,
-   "rush_yd": 51.0,
-   "rush_att": 11.2
-  },
-  "david njoku": {
-   "pts": 3.07,
-   "team": "LAC",
-   "opp": "NE",
-   "pos": "TE",
-   "rec": 1.8,
-   "rec_yd": 17.4,
-   "tgt": 2.5
-  },
-  "deshaun watson": {
-   "pts": 15.8,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "QB",
-   "rush_yd": 23.9,
-   "rush_att": 4.4,
-   "pass_yd": 212.9
-  },
-  "hunter henry": {
-   "pts": 8.01,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "TE",
-   "rec": 4.2,
-   "rec_yd": 45.1,
-   "tgt": 5.3
-  },
-  "austin hooper": {
-   "pts": 4.12,
-   "team": "ATL",
-   "opp": "MIN",
-   "pos": "TE",
-   "rec": 2.2,
-   "rec_yd": 20.3,
-   "tgt": 3.0
-  },
-  "laquon treadwell": {
-   "pts": 5.12,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "WR",
-   "rec": 2.2,
-   "rec_yd": 31.7,
-   "tgt": 4.6
-  },
-  "harrison wallace iii": {
-   "pts": 1.67,
-   "team": "ARI",
-   "opp": "WAS",
-   "pos": "WR",
-   "rec": 0.8,
-   "rec_yd": 9.1,
-   "tgt": 1.2
-  },
-  "adam randall": {
-   "pts": 0.18,
-   "team": "BAL",
-   "opp": "HOU",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.2,
-   "tgt": 0.0,
-   "rush_yd": 0.9,
-   "rush_att": 0.2
-  },
-  "nate boerkircher": {
-   "pts": 2.34,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "TE",
-   "rec": 1.1,
-   "rec_yd": 13.2,
-   "tgt": 1.5
-  },
-  "jack endries": {
-   "pts": 1.2,
-   "team": "CIN",
-   "opp": "NO",
-   "pos": "TE",
-   "rec": 0.6,
-   "rec_yd": 5.5,
+   "rec_yd": 3.1,
    "tgt": 0.8
   },
-  "jordyn tyson": {
-   "pts": 9.26,
+  "bryce lance": {
+   "pts": 0.11,
    "team": "NO",
-   "opp": "CIN",
+   "opp": "GB",
    "pos": "WR",
-   "rec": 5.0,
-   "rec_yd": 48.8,
-   "tgt": 6.8,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "carnell tate": {
-   "pts": 9.44,
-   "team": "TEN",
-   "opp": "JAX",
-   "pos": "WR",
-   "rec": 4.7,
-   "rec_yd": 61.3,
-   "tgt": 7.3,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "myles price": {
-   "pts": 2.23,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "WR",
-   "rec": 1.1,
-   "rec_yd": 11.7,
-   "tgt": 1.6
-  },
-  "gavin bartholomew": {
-   "pts": 1.51,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "TE",
-   "rec": 0.8,
-   "rec_yd": 7.6,
-   "tgt": 1.1
-  },
-  "jacory croskey merritt": {
-   "pts": 8.35,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "RB",
-   "rec": 1.1,
-   "rec_yd": 9.9,
-   "tgt": 1.5,
-   "rush_yd": 48.5,
-   "rush_att": 13.0
-  },
-  "tory horton": {
-   "pts": 2.16,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "WR",
-   "rec": 0.9,
-   "rec_yd": 9.9,
-   "tgt": 1.6,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "corey kiner": {
-   "pts": 7.07,
-   "team": "NE",
-   "opp": "LAC",
-   "pos": "RB",
-   "rec": 1.0,
-   "rec_yd": 8.6,
-   "tgt": 1.3,
-   "rush_yd": 42.0,
-   "rush_att": 9.4
-  },
-  "dj giddens": {
-   "pts": 3.72,
-   "team": "IND",
-   "opp": "NYG",
-   "pos": "RB",
-   "rec": 0.6,
-   "rec_yd": 4.7,
-   "tgt": 1.0,
-   "rush_yd": 23.1,
-   "rush_att": 4.2
-  },
-  "dylan sampson": {
-   "pts": 7.91,
-   "team": "CLE",
-   "opp": "LV",
-   "pos": "RB",
-   "rec": 2.2,
-   "rec_yd": 19.0,
-   "tgt": 2.8,
-   "rush_yd": 28.4,
-   "rush_att": 6.8
-  },
-  "jeshaun jones": {
-   "pts": 1.34,
-   "team": "MIN",
-   "opp": "ATL",
-   "pos": "WR",
-   "rec": 0.6,
-   "rec_yd": 7.0,
-   "tgt": 1.0
-  },
-  "luke mccaffrey": {
-   "pts": 0.37,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 2.0,
-   "tgt": 0.2
-  },
-  "isaiah williams": {
-   "pts": 2.82,
-   "team": "NYJ",
-   "opp": "MIA",
-   "pos": "WR",
-   "rec": 1.2,
-   "rec_yd": 14.2,
-   "tgt": 1.6,
-   "rush_yd": 0.4,
-   "rush_att": 0.1
-  },
-  "cade stover": {
-   "pts": 0.16,
-   "team": "HOU",
-   "opp": "BAL",
-   "pos": "TE",
-   "rec": 0.1,
-   "rec_yd": 0.5,
-   "tgt": 0.1,
-   "rush_yd": 0.4,
-   "rush_att": 0.1
-  },
-  "jayden daniels": {
-   "pts": 21.25,
-   "team": "WAS",
-   "opp": "ARI",
-   "pos": "QB",
-   "rush_yd": 33.4,
-   "rush_att": 5.5,
-   "pass_yd": 229.5
-  },
-  "emanuel wilson": {
-   "pts": 0.33,
-   "team": "SEA",
-   "opp": "SF",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.2,
-   "tgt": 0.0,
-   "rush_yd": 1.8,
-   "rush_att": 0.6
-  },
-  "brayden willis": {
-   "pts": 0.06,
-   "team": "SF",
-   "opp": "SEA",
-   "pos": "TE",
-   "rec": 0.0,
-   "rec_yd": 0.3,
-   "tgt": 0.1
-  },
-  "chris rodriguez jr": {
-   "pts": 15.94,
-   "team": "JAX",
-   "opp": "TEN",
-   "pos": "RB",
-   "rec": 1.3,
-   "rec_yd": 12.6,
-   "tgt": 1.5,
-   "rush_yd": 73.5,
-   "rush_att": 15.5
-  },
-  "darnell washington": {
-   "pts": 3.9,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "TE",
-   "rec": 1.8,
-   "rec_yd": 19.7,
-   "tgt": 2.7
-  },
-  "adam trautman": {
-   "pts": 2.0,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "TE",
-   "rec": 1.0,
-   "rec_yd": 11.2,
-   "tgt": 1.5
-  },
-  "pat bryant": {
-   "pts": 6.2,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "WR",
-   "rec": 2.6,
-   "rec_yd": 35.3,
-   "tgt": 3.7,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "roman wilson": {
-   "pts": 3.13,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "WR",
-   "rec": 1.2,
-   "rec_yd": 15.8,
-   "tgt": 2.4,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "adam prentice": {
-   "pts": 0.55,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "FB",
-   "rec": 0.2,
-   "rec_yd": 2.3,
-   "tgt": 0.3,
-   "rush_yd": 1.0,
-   "rush_att": 0.2
-  },
-  "dk metcalf": {
-   "pts": 5.63,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "WR",
-   "rec": 2.4,
-   "rec_yd": 31.9,
-   "tgt": 5.2,
-   "rush_yd": 0.8,
-   "rush_att": 0.1
-  },
-  "evan engram": {
-   "pts": 4.06,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "TE",
-   "rec": 2.1,
-   "rec_yd": 22.1,
-   "tgt": 3.2
-  },
-  "max hurleman": {
-   "pts": 1.85,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "WR",
-   "rec": 0.9,
-   "rec_yd": 9.6,
-   "tgt": 1.5
-  },
-  "nate adkins": {
-   "pts": 1.06,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "TE",
-   "rec": 0.5,
-   "rec_yd": 4.3,
-   "tgt": 0.6
-  },
-  "lew nichols": {
-   "pts": 0.09,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.1,
-   "tgt": 0.0,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "marvin mims jr": {
-   "pts": 2.91,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "WR",
-   "rec": 1.3,
-   "rec_yd": 15.9,
-   "tgt": 2.0,
-   "rush_yd": 2.2,
-   "rush_att": 0.5
-  },
-  "jaylen waddle": {
-   "pts": 8.3,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "WR",
-   "rec": 3.6,
-   "rec_yd": 50.5,
-   "tgt": 6.2,
-   "rush_yd": 1.3,
-   "rush_att": 0.2
-  },
-  "courtland sutton": {
-   "pts": 5.74,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "WR",
-   "rec": 2.4,
-   "rec_yd": 34.0,
-   "tgt": 4.6
-  },
-  "rico dowdle": {
-   "pts": 6.98,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "RB",
-   "rec": 1.8,
-   "rec_yd": 10.6,
-   "tgt": 2.3,
-   "rush_yd": 36.5,
-   "rush_att": 9.4
-  },
-  "mason rudolph": {
-   "pts": 11.97,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "QB",
-   "rush_yd": 9.2,
-   "rush_att": 2.6,
-   "pass_yd": 172.0
-  },
-  "riley nowakowski": {
-   "pts": 0.08,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.3,
-   "tgt": 0.1,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "troy franklin": {
-   "pts": 1.77,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "WR",
-   "rec": 0.8,
-   "rec_yd": 10.2,
-   "tgt": 1.5,
-   "rush_yd": 0.4,
-   "rush_att": 0.1
-  },
-  "jaylen warren": {
-   "pts": 11.79,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "RB",
-   "rec": 2.5,
-   "rec_yd": 18.6,
-   "tgt": 3.3,
-   "rush_yd": 74.8,
-   "rush_att": 14.2
-  },
-  "pat freiermuth": {
-   "pts": 5.86,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "TE",
-   "rec": 2.7,
-   "rec_yd": 23.9,
-   "tgt": 3.8
-  },
-  "michael pittman jr": {
-   "pts": 4.22,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "WR",
-   "rec": 2.1,
-   "rec_yd": 23.4,
-   "tgt": 3.6
-  },
-  "jonah coleman": {
-   "pts": 16.33,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "RB",
-   "rec": 2.4,
-   "rec_yd": 20.4,
-   "tgt": 2.7,
-   "rush_yd": 71.3,
-   "rush_att": 19.0
-  },
-  "bo nix": {
-   "pts": 14.14,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "QB",
-   "rush_yd": 17.9,
-   "rush_att": 4.6,
-   "pass_yd": 204.1
-  },
-  "tyler badie": {
-   "pts": 4.29,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "RB",
-   "rec": 1.5,
-   "rec_yd": 12.4,
-   "tgt": 1.8,
-   "rush_yd": 15.8,
-   "rush_att": 3.8
-  },
-  "travis homer": {
-   "pts": 0.03,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "RB",
-   "rec": 0.0,
-   "rec_yd": 0.1,
-   "tgt": 0.0,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "robert tonyan": {
-   "pts": 0.06,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "TE",
-   "rec": 0.0,
-   "rec_yd": 0.3,
-   "tgt": 0.0
-  },
-  "germie bernard": {
-   "pts": 3.9,
-   "team": "PIT",
-   "opp": "DEN",
-   "pos": "WR",
-   "rec": 2.3,
-   "rec_yd": 20.8,
-   "tgt": 3.6,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "cody schrader": {
-   "pts": 0.6,
-   "team": "DEN",
-   "opp": "PIT",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.4,
-   "tgt": 0.1,
-   "rush_yd": 4.0,
-   "rush_att": 1.0
-  },
-  "amon ra st brown": {
-   "pts": 17.6,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "WR",
-   "rec": 7.0,
-   "rec_yd": 97.5,
-   "tgt": 10.5,
-   "rush_yd": 1.4,
-   "rush_att": 0.3
-  },
-  "devonta smith": {
-   "pts": 11.72,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "WR",
-   "rec": 4.8,
-   "rec_yd": 69.6,
-   "tgt": 7.8,
-   "rush_yd": 0.2,
-   "rush_att": 0.0
-  },
-  "ty johnson": {
-   "pts": 3.52,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "RB",
-   "rec": 1.6,
-   "rec_yd": 15.5,
-   "tgt": 1.9,
-   "rush_yd": 7.2,
-   "rush_att": 2.1
-  },
-  "dj moore": {
-   "pts": 8.53,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "WR",
-   "rec": 3.1,
-   "rec_yd": 51.2,
-   "tgt": 5.6,
-   "rush_yd": 1.6,
-   "rush_att": 0.4
-  },
-  "kalif raymond": {
-   "pts": 6.17,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "WR",
-   "rec": 3.0,
-   "rec_yd": 33.5,
-   "tgt": 3.9,
-   "rush_yd": 1.2,
-   "rush_att": 0.2
-  },
-  "travis kelce": {
-   "pts": 7.87,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "TE",
-   "rec": 3.4,
-   "rec_yd": 45.2,
-   "tgt": 4.9
-  },
-  "cyrus allen": {
-   "pts": 1.73,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "WR",
-   "rec": 0.7,
-   "rec_yd": 9.7,
-   "tgt": 1.4,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "jackson hawes": {
-   "pts": 0.53,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "TE",
-   "rec": 0.3,
-   "rec_yd": 3.0,
-   "tgt": 0.4
-  },
-  "ryan flournoy": {
-   "pts": 6.68,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "WR",
-   "rec": 2.7,
-   "rec_yd": 39.5,
-   "tgt": 4.2,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "keon coleman": {
-   "pts": 5.21,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "WR",
-   "rec": 2.2,
-   "rec_yd": 32.0,
-   "tgt": 3.6,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "joe milton": {
-   "pts": 14.49,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "QB",
-   "rush_yd": 14.0,
-   "rush_att": 2.4,
-   "pass_yd": 227.5
-  },
-  "hunter luepke": {
-   "pts": 0.89,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "FB",
-   "rec": 0.3,
-   "rec_yd": 2.5,
-   "tgt": 0.4,
-   "rush_yd": 3.0,
-   "rush_att": 0.7
-  },
-  "sam laporta": {
-   "pts": 10.58,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "TE",
-   "rec": 4.6,
-   "rec_yd": 60.2,
-   "tgt": 6.6,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "josh downs": {
-   "pts": 5.38,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "WR",
-   "rec": 2.3,
-   "rec_yd": 31.8,
-   "tgt": 4.1
-  },
-  "tay martin": {
-   "pts": 0.27,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.6,
-   "tgt": 0.2
-  },
-  "james cook iii": {
-   "pts": 16.79,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "RB",
-   "rec": 1.1,
-   "rec_yd": 8.5,
-   "tgt": 1.5,
-   "rush_yd": 105.5,
-   "rush_att": 22.6
-  },
-  "johnny mundt": {
-   "pts": 0.78,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "TE",
-   "rec": 0.4,
-   "rec_yd": 4.1,
-   "tgt": 0.6
-  },
-  "dak prescott": {
-   "pts": 20.78,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "QB",
-   "rush_yd": 14.0,
-   "rush_att": 3.0,
-   "pass_yd": 282.7
-  },
-  "jared goff": {
-   "pts": 20.43,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "QB",
-   "rush_yd": 5.0,
-   "rush_att": 1.6,
-   "pass_yd": 320.4
-  },
-  "makai lemon": {
-   "pts": 6.44,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "WR",
-   "rec": 3.5,
-   "rec_yd": 37.5,
-   "tgt": 5.2,
-   "rush_yd": 0.4,
-   "rush_att": 0.1
-  },
-  "jake briningstool": {
-   "pts": 0.49,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 2.5,
-   "tgt": 0.4
-  },
-  "isaac teslaa": {
-   "pts": 3.66,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "WR",
-   "rec": 1.3,
-   "rec_yd": 24.5,
-   "tgt": 2.7,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "kyle monangai": {
-   "pts": 6.6,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "RB",
-   "rec": 1.0,
-   "rec_yd": 8.2,
-   "tgt": 1.2,
-   "rush_yd": 30.8,
-   "rush_att": 6.3
-  },
-  "ray davis": {
-   "pts": 0.91,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 1.0,
-   "tgt": 0.1,
-   "rush_yd": 5.7,
-   "rush_att": 1.6
-  },
-  "kavontae turpin": {
-   "pts": 2.1,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "WR",
-   "rec": 0.6,
-   "rec_yd": 8.9,
-   "tgt": 1.1,
-   "rush_yd": 3.9,
-   "rush_att": 0.6
-  },
-  "james mitchell": {
-   "pts": 0.5,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 2.7,
-   "tgt": 0.3
-  },
-  "khalil shakir": {
-   "pts": 6.02,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "WR",
-   "rec": 2.8,
-   "rec_yd": 38.0,
-   "tgt": 4.2,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "greg dortch": {
-   "pts": 0.42,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.9,
-   "tgt": 0.3,
-   "rush_yd": 0.6,
-   "rush_att": 0.1
-  },
-  "saquon barkley": {
-   "pts": 14.78,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "RB",
-   "rec": 1.6,
-   "rec_yd": 12.0,
-   "tgt": 2.2,
-   "rush_yd": 82.6,
-   "rush_att": 15.8
-  },
-  "deandre carter": {
-   "pts": 0.4,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 2.2,
-   "tgt": 0.3,
-   "rush_yd": 0.4,
-   "rush_att": 0.1
-  },
-  "jaydn ott": {
-   "pts": 2.72,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "RB",
-   "rec": 0.4,
-   "rec_yd": 3.3,
-   "tgt": 0.6,
-   "rush_yd": 14.1,
-   "rush_att": 3.5
-  },
-  "zavion thomas": {
-   "pts": 2.79,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "WR",
-   "rec": 1.1,
-   "rec_yd": 12.3,
-   "tgt": 1.6,
-   "rush_yd": 3.4,
-   "rush_att": 0.6
-  },
-  "zach ertz": {
-   "pts": 2.23,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "TE",
-   "rec": 1.1,
-   "rec_yd": 11.9,
-   "tgt": 1.8
-  },
-  "darius cooper": {
-   "pts": 2.54,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "WR",
-   "rec": 0.8,
-   "rec_yd": 12.8,
-   "tgt": 1.6
-  },
-  "jahdae walker": {
-   "pts": 0.23,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.0,
-   "tgt": 0.1
-  },
-  "andrew armstrong": {
-   "pts": 0.19,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.0,
-   "tgt": 0.1
-  },
-  "jalen royals": {
-   "pts": 0.07,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "WR",
-   "rec": 0.0,
-   "rec_yd": 0.3,
-   "tgt": 0.1,
-   "rush_yd": 0.0,
-   "rush_att": 0.0
-  },
-  "xavier worthy": {
-   "pts": 4.0,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "WR",
-   "rec": 2.0,
-   "rec_yd": 20.8,
-   "tgt": 3.5,
-   "rush_yd": 0.8,
-   "rush_att": 0.1
-  },
-  "jacob saylors": {
-   "pts": 0.26,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "RB",
-   "rec": 0.1,
-   "rec_yd": 0.5,
-   "tgt": 0.1,
-   "rush_yd": 1.2,
-   "rush_att": 0.2
-  },
-  "luke schoonmaker": {
-   "pts": 3.4,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "TE",
-   "rec": 1.8,
-   "rec_yd": 19.3,
-   "tgt": 2.5
-  },
-  "rashee rice": {
-   "pts": 9.81,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "WR",
-   "rec": 4.2,
-   "rec_yd": 53.9,
-   "tgt": 6.0,
-   "rush_yd": 1.5,
-   "rush_att": 0.4
-  },
-  "britain covey": {
-   "pts": 0.12,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 0.7,
-   "tgt": 0.1
-  },
-  "jameson williams": {
-   "pts": 11.92,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "WR",
-   "rec": 3.6,
-   "rec_yd": 70.8,
-   "tgt": 6.4,
-   "rush_yd": 3.1,
-   "rush_att": 0.6
-  },
-  "brock wright": {
-   "pts": 1.52,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "TE",
-   "rec": 0.8,
-   "rec_yd": 8.3,
-   "tgt": 1.0
-  },
-  "dallas goedert": {
-   "pts": 8.78,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "TE",
-   "rec": 4.0,
-   "rec_yd": 45.8,
-   "tgt": 5.2
-  },
-  "josh allen": {
-   "pts": 20.19,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "QB",
-   "rush_yd": 35.6,
-   "rush_att": 7.8,
-   "pass_yd": 202.5
-  },
-  "patrick mahomes": {
-   "pts": 16.73,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "QB",
-   "rush_yd": 22.5,
-   "rush_att": 4.0,
-   "pass_yd": 197.0
-  },
-  "camden brown": {
-   "pts": 0.2,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "WR",
-   "rec": 0.1,
-   "rec_yd": 1.1,
-   "tgt": 0.1
-  },
-  "emmett johnson": {
-   "pts": 17.46,
-   "team": "KC",
-   "opp": "BUF",
-   "pos": "RB",
-   "rec": 2.2,
-   "rec_yd": 27.0,
-   "tgt": 2.7,
-   "rush_yd": 91.6,
-   "rush_att": 22.3
-  },
-  "luther burden iii": {
-   "pts": 13.56,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "WR",
-   "rec": 5.6,
-   "rec_yd": 76.7,
-   "tgt": 7.3,
-   "rush_yd": 3.2,
-   "rush_att": 0.7
-  },
-  "colston loveland": {
-   "pts": 9.97,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "TE",
-   "rec": 4.9,
-   "rec_yd": 51.2,
-   "tgt": 6.8,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "sione vaki": {
-   "pts": 4.14,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "RB",
-   "rec": 1.0,
-   "rec_yd": 10.4,
-   "tgt": 1.2,
-   "rush_yd": 16.9,
-   "rush_att": 3.8
-  },
-  "rome odunze": {
-   "pts": 10.84,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "WR",
-   "rec": 4.1,
-   "rec_yd": 69.5,
-   "tgt": 6.5,
-   "rush_yd": 0.1,
-   "rush_att": 0.0
-  },
-  "caleb williams": {
-   "pts": 21.05,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "QB",
-   "rush_yd": 23.3,
-   "rush_att": 4.7,
-   "pass_yd": 272.9
-  },
-  "tyrell shavers": {
-   "pts": 1.27,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "WR",
-   "rec": 0.5,
-   "rec_yd": 8.4,
-   "tgt": 0.9
-  },
-  "george pickens": {
-   "pts": 12.55,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "WR",
-   "rec": 4.4,
-   "rec_yd": 79.9,
-   "tgt": 7.7,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "elijah moore": {
-   "pts": 1.17,
-   "team": "PHI",
-   "opp": "DAL",
-   "pos": "WR",
-   "rec": 0.6,
-   "rec_yd": 6.2,
-   "tgt": 0.9,
-   "rush_yd": 0.3,
-   "rush_att": 0.1
-  },
-  "salvon ahmed": {
-   "pts": 2.4,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "RB",
-   "rec": 0.5,
-   "rec_yd": 4.6,
-   "tgt": 0.7,
-   "rush_yd": 9.0,
-   "rush_att": 2.5
-  },
-  "dandre swift": {
-   "pts": 13.51,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "RB",
-   "rec": 2.8,
-   "rec_yd": 19.1,
-   "tgt": 3.1,
-   "rush_yd": 48.1,
-   "rush_att": 12.4
-  },
-  "dawson knox": {
-   "pts": 2.05,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "TE",
-   "rec": 1.1,
-   "rec_yd": 10.4,
-   "tgt": 1.6
-  },
-  "tyler conklin": {
-   "pts": 0.1,
-   "team": "DET",
-   "opp": "CHI",
-   "pos": "TE",
    "rec": 0.1,
    "rec_yd": 0.6,
    "tgt": 0.1
   },
   "eli stowers": {
-   "pts": 2.31,
+   "pts": 3.12,
    "team": "PHI",
-   "opp": "DAL",
+   "opp": "ARI",
    "pos": "TE",
-   "rec": 1.1,
-   "rec_yd": 13.2,
-   "tgt": 1.6,
+   "rec": 1.4,
+   "rec_yd": 17.5,
+   "tgt": 2.1,
    "rush_yd": 0.1,
    "rush_att": 0.0
   },
-  "jaydon blue": {
-   "pts": 0.42,
+  "denzel boston": {
+   "pts": 8.25,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "rec": 2.6,
+   "rec_yd": 49.4,
+   "tgt": 5.4,
+   "rush_yd": 0.7,
+   "rush_att": 0.1
+  },
+  "chris bell": {
+   "pts": 3.4,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "rec": 2.1,
+   "rec_yd": 19.9,
+   "tgt": 4.8,
+   "rush_yd": 0.2,
+   "rush_att": 0.0
+  },
+  "carnell tate": {
+   "pts": 11.51,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "WR",
+   "rec": 5.3,
+   "rec_yd": 70.1,
+   "tgt": 8.0,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "darius cooper": {
+   "pts": 5.09,
    "team": "PHI",
-   "opp": "DAL",
+   "opp": "ARI",
+   "pos": "WR",
+   "rec": 1.5,
+   "rec_yd": 25.4,
+   "tgt": 3.1
+  },
+  "keandre lambert smith": {
+   "pts": 2.0,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "WR",
+   "rec": 0.9,
+   "rec_yd": 10.8,
+   "tgt": 1.9
+  },
+  "kyle williams": {
+   "pts": 4.95,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "WR",
+   "rec": 1.4,
+   "rec_yd": 29.4,
+   "tgt": 3.8,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "efton chism iii": {
+   "pts": 4.53,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "WR",
+   "rec": 2.2,
+   "rec_yd": 23.9,
+   "tgt": 3.5,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "isaac teslaa": {
+   "pts": 2.95,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "WR",
+   "rec": 1.1,
+   "rec_yd": 18.2,
+   "tgt": 2.3,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "kyle monangai": {
+   "pts": 6.61,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "RB",
+   "rec": 0.9,
+   "rec_yd": 7.6,
+   "tgt": 1.1,
+   "rush_yd": 29.5,
+   "rush_att": 6.6
+  },
+  "trevor etienne": {
+   "pts": 0.37,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.8,
+   "tgt": 0.1,
+   "rush_yd": 1.6,
+   "rush_att": 0.5
+  },
+  "raheim sanders": {
+   "pts": 0.32,
+   "team": "CLE",
+   "opp": "CIN",
    "pos": "RB",
    "rec": 0.1,
    "rec_yd": 0.4,
    "tgt": 0.1,
-   "rush_yd": 2.2,
-   "rush_att": 0.5
+   "rush_yd": 1.9,
+   "rush_att": 0.4
   },
-  "brevyn spann ford": {
-   "pts": 4.5,
-   "team": "DAL",
-   "opp": "PHI",
+  "dylan sampson": {
+   "pts": 7.43,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "RB",
+   "rec": 1.9,
+   "rec_yd": 17.8,
+   "tgt": 2.6,
+   "rush_yd": 30.1,
+   "rush_att": 7.5
+  },
+  "jeshaun jones": {
+   "pts": 0.64,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "WR",
+   "rec": 0.3,
+   "rec_yd": 3.4,
+   "tgt": 0.5
+  },
+  "jalen coker": {
+   "pts": 9.51,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "WR",
+   "rec": 4.1,
+   "rec_yd": 55.5,
+   "tgt": 7.2,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "keon coleman": {
+   "pts": 6.66,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "WR",
+   "rec": 2.7,
+   "rec_yd": 40.0,
+   "tgt": 4.2,
+   "rush_yd": 0.2,
+   "rush_att": 0.0
+  },
+  "roman wilson": {
+   "pts": 1.25,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "WR",
+   "rec": 0.4,
+   "rec_yd": 6.8,
+   "tgt": 0.9,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "troy franklin": {
+   "pts": 2.07,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "WR",
+   "rec": 0.9,
+   "rec_yd": 11.6,
+   "tgt": 1.5,
+   "rush_yd": 0.6,
+   "rush_att": 0.1
+  },
+  "rome odunze": {
+   "pts": 10.56,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "WR",
+   "rec": 4.1,
+   "rec_yd": 70.5,
+   "tgt": 6.6,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "ben sinnott": {
+   "pts": 0.99,
+   "team": "WAS",
+   "opp": "TEN",
    "pos": "TE",
-   "rec": 2.4,
-   "rec_yd": 25.8,
-   "tgt": 3.5
+   "rec": 0.5,
+   "rec_yd": 5.2,
+   "tgt": 0.6
   },
-  "jahmyr gibbs": {
-   "pts": 23.54,
+  "ray davis": {
+   "pts": 0.96,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 1.2,
+   "tgt": 0.1,
+   "rush_yd": 5.4,
+   "rush_att": 1.4
+  },
+  "jayden daniels": {
+   "pts": 20.77,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "QB",
+   "rush_yd": 40.1,
+   "rush_att": 6.3,
+   "pass_yd": 245.7
+  },
+  "bo nix": {
+   "pts": 17.04,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "QB",
+   "rush_yd": 20.8,
+   "rush_att": 4.4,
+   "pass_yd": 226.0
+  },
+  "spencer rattler": {
+   "pts": 12.75,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "QB",
+   "rush_yd": 17.5,
+   "rush_att": 3.7,
+   "pass_yd": 191.1
+  },
+  "tommy devito": {
+   "pts": 12.2,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "QB",
+   "rush_yd": 13.7,
+   "rush_att": 3.7,
+   "pass_yd": 188.5
+  },
+  "jacob saylors": {
+   "pts": 0.27,
    "team": "DET",
+   "opp": "ATL",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.5,
+   "tgt": 0.1,
+   "rush_yd": 1.2,
+   "rush_att": 0.3
+  },
+  "chris rodriguez jr": {
+   "pts": 6.96,
+   "team": "JAX",
    "opp": "CHI",
    "pos": "RB",
-   "rec": 5.1,
-   "rec_yd": 44.0,
-   "tgt": 6.4,
-   "rush_yd": 93.5,
-   "rush_att": 18.4
+   "rec": 1.0,
+   "rec_yd": 9.4,
+   "tgt": 1.3,
+   "rush_yd": 31.4,
+   "rush_att": 7.2
   },
-  "jashaun corbin": {
-   "pts": 2.76,
-   "team": "DAL",
+  "jordan addison": {
+   "pts": 7.1,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "WR",
+   "rec": 2.6,
+   "rec_yd": 41.9,
+   "tgt": 5.2,
+   "rush_yd": 2.1,
+   "rush_att": 0.3
+  },
+  "marvin mims jr": {
+   "pts": 3.45,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "WR",
+   "rec": 1.4,
+   "rec_yd": 18.5,
+   "tgt": 2.0,
+   "rush_yd": 2.8,
+   "rush_att": 0.5
+  },
+  "bryce young": {
+   "pts": 14.49,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "QB",
+   "rush_yd": 15.4,
+   "rush_att": 2.9,
+   "pass_yd": 224.2
+  },
+  "evan hull": {
+   "pts": 1.37,
+   "team": "ARI",
    "opp": "PHI",
    "pos": "RB",
-   "rec": 0.2,
-   "rec_yd": 2.2,
-   "tgt": 0.3,
-   "rush_yd": 16.9,
-   "rush_att": 3.6
+   "rec": 0.5,
+   "rec_yd": 3.9,
+   "tgt": 0.6,
+   "rush_yd": 3.7,
+   "rush_att": 1.1
   },
-  "noah gray": {
-   "pts": 2.42,
-   "team": "KC",
-   "opp": "BUF",
+  "teagan quitoriano": {
+   "pts": 0.96,
+   "team": "ARI",
+   "opp": "PHI",
    "pos": "TE",
-   "rec": 1.2,
-   "rec_yd": 12.8,
-   "tgt": 1.7
+   "rec": 0.5,
+   "rec_yd": 5.2,
+   "tgt": 0.8
   },
-  "javonte williams": {
-   "pts": 18.22,
-   "team": "DAL",
-   "opp": "PHI",
-   "pos": "RB",
-   "rec": 2.3,
-   "rec_yd": 13.3,
-   "tgt": 2.8,
-   "rush_yd": 81.5,
-   "rush_att": 18.3
+  "john metchie iii": {
+   "pts": 1.48,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "WR",
+   "rec": 0.8,
+   "rec_yd": 8.9,
+   "tgt": 1.4,
+   "rush_yd": 0.0,
+   "rush_att": 0.0
   },
-  "ceedee lamb": {
-   "pts": 16.95,
-   "team": "DAL",
+  "chris olave": {
+   "pts": 11.2,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "WR",
+   "rec": 5.3,
+   "rec_yd": 71.5,
+   "tgt": 8.9,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "trey mcbride": {
+   "pts": 12.44,
+   "team": "ARI",
    "opp": "PHI",
+   "pos": "TE",
+   "rec": 6.5,
+   "rec_yd": 61.2,
+   "tgt": 8.7,
+   "rush_yd": 0.5,
+   "rush_att": 0.1
+  },
+  "drake london": {
+   "pts": 15.26,
+   "team": "ATL",
+   "opp": "DET",
    "pos": "WR",
    "rec": 6.2,
-   "rec_yd": 98.8,
-   "tgt": 10.2,
-   "rush_yd": 1.0,
-   "rush_att": 0.2
+   "rec_yd": 100.2,
+   "tgt": 9.8,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
   },
-  "stephen carlson": {
-   "pts": 0.15,
-   "team": "CHI",
-   "opp": "DET",
+  "adam prentice": {
+   "pts": 0.86,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "FB",
+   "rec": 0.2,
+   "rec_yd": 2.6,
+   "tgt": 0.3,
+   "rush_yd": 2.8,
+   "rush_att": 0.6
+  },
+  "john bates": {
+   "pts": 1.71,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "TE",
+   "rec": 1.1,
+   "rec_yd": 9.3,
+   "tgt": 1.2
+  },
+  "pat freiermuth": {
+   "pts": 5.96,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "TE",
+   "rec": 2.6,
+   "rec_yd": 25.9,
+   "tgt": 3.6
+  },
+  "brevin jordan": {
+   "pts": 0.17,
+   "team": "HOU",
+   "opp": "PIT",
    "pos": "TE",
    "rec": 0.1,
-   "rec_yd": 0.8,
+   "rec_yd": 0.9,
    "tgt": 0.1
   },
-  "sam roush": {
-   "pts": 2.43,
-   "team": "CHI",
-   "opp": "DET",
-   "pos": "TE",
-   "rec": 1.3,
-   "rec_yd": 13.3,
-   "tgt": 1.7
+  "amon ra st brown": {
+   "pts": 17.41,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "WR",
+   "rec": 7.4,
+   "rec_yd": 90.4,
+   "tgt": 10.5,
+   "rush_yd": 1.5,
+   "rush_att": 0.3
   },
-  "keleki latu": {
-   "pts": 0.41,
-   "team": "BUF",
-   "opp": "KC",
+  "travis etienne jr": {
+   "pts": 9.68,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "RB",
+   "rec": 2.2,
+   "rec_yd": 11.6,
+   "tgt": 2.8,
+   "rush_yd": 50.4,
+   "rush_att": 13.9
+  },
+  "chris blair": {
+   "pts": 1.07,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "WR",
+   "rec": 0.5,
+   "rec_yd": 5.5,
+   "tgt": 0.8
+  },
+  "deejay dallas": {
+   "pts": 1.21,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "RB",
+   "rec": 0.6,
+   "rec_yd": 3.6,
+   "tgt": 0.7,
+   "rush_yd": 2.6,
+   "rush_att": 0.6
+  },
+  "justin herbert": {
+   "pts": 13.06,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "QB",
+   "rush_yd": 20.5,
+   "rush_att": 4.4,
+   "pass_yd": 206.7
+  },
+  "dandre swift": {
+   "pts": 13.88,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "RB",
+   "rec": 3.1,
+   "rec_yd": 21.8,
+   "tgt": 3.5,
+   "rush_yd": 47.2,
+   "rush_att": 13.0
+  },
+  "travis homer": {
+   "pts": 0.04,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "RB",
+   "rec": 0.0,
+   "rec_yd": 0.1,
+   "tgt": 0.0,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "drew sample": {
+   "pts": 3.08,
+   "team": "CIN",
+   "opp": "CLE",
    "pos": "TE",
+   "rec": 1.9,
+   "rec_yd": 13.2,
+   "tgt": 2.2
+  },
+  "josh jacobs": {
+   "pts": 11.67,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "RB",
+   "rec": 2.2,
+   "rec_yd": 16.7,
+   "tgt": 2.7,
+   "rush_yd": 52.7,
+   "rush_att": 16.5
+  },
+  "dk metcalf": {
+   "pts": 7.13,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "WR",
+   "rec": 2.8,
+   "rec_yd": 42.0,
+   "tgt": 6.0,
+   "rush_yd": 0.8,
+   "rush_att": 0.2
+  },
+  "dalton schultz": {
+   "pts": 6.19,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "TE",
+   "rec": 3.5,
+   "rec_yd": 36.7,
+   "tgt": 4.6
+  },
+  "calvin ridley": {
+   "pts": 3.18,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "WR",
+   "rec": 1.4,
+   "rec_yd": 17.7,
+   "tgt": 2.3,
+   "rush_yd": 0.0,
+   "rush_att": 0.0
+  },
+  "saquon barkley": {
+   "pts": 9.93,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "RB",
+   "rec": 1.3,
+   "rec_yd": 9.6,
+   "tgt": 1.8,
+   "rush_yd": 53.0,
+   "rush_att": 12.6
+  },
+  "austin ekeler": {
+   "pts": 6.77,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "RB",
+   "rec": 1.8,
+   "rec_yd": 14.4,
+   "tgt": 2.0,
+   "rush_yd": 27.7,
+   "rush_att": 6.8
+  },
+  "alvin kamara": {
+   "pts": 3.37,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "RB",
+   "rec": 1.1,
+   "rec_yd": 5.1,
+   "tgt": 1.4,
+   "rush_yd": 11.0,
+   "rush_att": 3.4
+  },
+  "deandre carter": {
+   "pts": 0.24,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "WR",
+   "rec": 0.1,
+   "rec_yd": 1.1,
+   "tgt": 0.1,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "ameer abdullah": {
+   "pts": 0.85,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "RB",
+   "rec": 0.3,
+   "rec_yd": 2.0,
+   "tgt": 0.3,
+   "rush_yd": 3.6,
+   "rush_att": 0.8
+  },
+  "dj herman": {
+   "pts": 0.62,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "RB",
+   "rec": 0.4,
+   "rec_yd": 3.0,
+   "tgt": 0.7,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "kyle juszczyk": {
+   "pts": 1.43,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "FB",
+   "rec": 0.7,
+   "rec_yd": 6.4,
+   "tgt": 0.9,
+   "rush_yd": 0.5,
+   "rush_att": 0.1
+  },
+  "cj williams": {
+   "pts": 0.85,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "WR",
+   "rec": 0.4,
+   "rec_yd": 5.2,
+   "tgt": 0.6
+  },
+  "robert henry jr": {
+   "pts": 0.45,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 1.3,
+   "tgt": 0.2,
+   "rush_yd": 1.2,
+   "rush_att": 0.3
+  },
+  "justin joly": {
+   "pts": 0.26,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "TE",
+   "rec": 0.2,
+   "rec_yd": 1.4,
+   "tgt": 0.3
+  },
+  "zachariah branch": {
+   "pts": 2.6,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "WR",
+   "rec": 1.4,
+   "rec_yd": 12.7,
+   "tgt": 1.9,
+   "rush_yd": 0.6,
+   "rush_att": 0.1
+  },
+  "oscar delp": {
+   "pts": 1.19,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "TE",
+   "rec": 0.8,
+   "rec_yd": 5.7,
+   "tgt": 1.1
+  },
+  "ted hurst iii": {
+   "pts": 5.0,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "WR",
+   "rec": 1.8,
+   "rec_yd": 27.7,
+   "tgt": 3.4,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "nicholas singleton": {
+   "pts": 1.56,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "RB",
+   "rec": 0.5,
+   "rec_yd": 3.7,
+   "tgt": 0.7,
+   "rush_yd": 5.0,
+   "rush_att": 1.6
+  },
+  "jack endries": {
+   "pts": 1.15,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "TE",
+   "rec": 0.6,
+   "rec_yd": 5.4,
+   "tgt": 0.8
+  },
+  "dohnte meyers": {
+   "pts": 1.77,
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "WR",
+   "rec": 0.8,
+   "rec_yd": 9.4,
+   "tgt": 1.3,
+   "rush_yd": 0.3,
+   "rush_att": 0.1
+  },
+  "jahdae walker": {
+   "pts": 0.52,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "WR",
    "rec": 0.2,
    "rec_yd": 2.4,
    "tgt": 0.3
   },
-  "will shipley": {
-   "pts": 5.08,
-   "team": "PHI",
-   "opp": "DAL",
+  "lan larison": {
+   "pts": 0.73,
+   "team": "NE",
+   "opp": "BUF",
    "pos": "RB",
-   "rec": 1.2,
-   "rec_yd": 9.3,
-   "tgt": 1.6,
-   "rush_yd": 21.5,
-   "rush_att": 5.3
+   "rec": 0.2,
+   "rec_yd": 1.3,
+   "tgt": 0.3,
+   "rush_yd": 3.4,
+   "rush_att": 0.8
   },
-  "dalton kincaid": {
-   "pts": 6.09,
-   "team": "BUF",
-   "opp": "KC",
-   "pos": "TE",
-   "rec": 2.9,
-   "rec_yd": 39.1,
-   "tgt": 3.9
-  },
-  "matthew stafford": {
-   "pts": 14.29,
-   "team": "LAR",
-   "opp": "GB",
-   "pos": "QB",
-   "rush_yd": 4.1,
-   "rush_att": 1.3,
-   "pass_yd": 229.0
-  },
-  "cj daniels": {
-   "pts": 4.36,
-   "team": "LAR",
-   "opp": "GB",
+  "beaux collins": {
+   "pts": 0.25,
+   "team": "ATL",
+   "opp": "DET",
    "pos": "WR",
-   "rec": 2.0,
-   "rec_yd": 24.2,
-   "tgt": 3.4
+   "rec": 0.1,
+   "rec_yd": 1.3,
+   "tgt": 0.2
   },
-  "jonnu smith": {
-   "pts": 1.64,
-   "team": "GB",
-   "opp": "LAR",
+  "keleki latu": {
+   "pts": 0.54,
+   "team": "BUF",
+   "opp": "NE",
    "pos": "TE",
-   "rec": 0.9,
-   "rec_yd": 9.3,
-   "tgt": 1.2
+   "rec": 0.3,
+   "rec_yd": 3.1,
+   "tgt": 0.4
+  },
+  "tetairoa mcmillan": {
+   "pts": 10.96,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "WR",
+   "rec": 4.8,
+   "rec_yd": 71.4,
+   "tgt": 8.6,
+   "rush_yd": 0.3,
+   "rush_att": 0.1
+  },
+  "cam ward": {
+   "pts": 15.91,
+   "team": "TEN",
+   "opp": "WAS",
+   "pos": "QB",
+   "rush_yd": 15.6,
+   "rush_att": 3.8,
+   "pass_yd": 208.5
+  },
+  "luther burden iii": {
+   "pts": 12.66,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "WR",
+   "rec": 5.4,
+   "rec_yd": 74.7,
+   "tgt": 7.2,
+   "rush_yd": 3.2,
+   "rush_att": 0.8
+  },
+  "quinshon judkins": {
+   "pts": 10.87,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "RB",
+   "rec": 1.8,
+   "rec_yd": 13.2,
+   "tgt": 2.1,
+   "rush_yd": 57.6,
+   "rush_att": 14.5
+  },
+  "tre harris": {
+   "pts": 5.86,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "WR",
+   "rec": 2.9,
+   "rec_yd": 38.3,
+   "tgt": 4.7,
+   "rush_yd": 0.5,
+   "rush_att": 0.1
   },
   "kaleb johnson": {
-   "pts": 5.98,
+   "pts": 1.74,
    "team": "GB",
-   "opp": "LAR",
+   "opp": "NO",
    "pos": "RB",
-   "rec": 0.6,
-   "rec_yd": 5.0,
-   "tgt": 1.0,
-   "rush_yd": 41.9,
-   "rush_att": 12.3
+   "rec": 0.2,
+   "rec_yd": 2.0,
+   "tgt": 0.3,
+   "rush_yd": 9.7,
+   "rush_att": 2.5
   },
-  "savion williams": {
-   "pts": 3.15,
-   "team": "GB",
-   "opp": "LAR",
+  "elic ayomanor": {
+   "pts": 5.12,
+   "team": "TEN",
+   "opp": "WAS",
    "pos": "WR",
-   "rec": 1.6,
-   "rec_yd": 15.0,
-   "tgt": 2.1,
-   "rush_yd": 2.3,
+   "rec": 1.9,
+   "rec_yd": 29.0,
+   "tgt": 3.6,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "jordan james": {
+   "pts": 0.44,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 2.8,
    "rush_att": 0.6
   },
-  "max klare": {
-   "pts": 0.43,
-   "team": "LAR",
-   "opp": "GB",
+  "cam grandy": {
+   "pts": 0.45,
+   "team": "CIN",
+   "opp": "CLE",
    "pos": "TE",
-   "rec": 0.2,
+   "rec": 0.3,
    "rec_yd": 2.3,
    "tgt": 0.3
   },
-  "ronnie rivers": {
-   "pts": 0.36,
-   "team": "LAR",
+  "kameron johnson": {
+   "pts": 0.39,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "WR",
+   "rec": 0.1,
+   "rec_yd": 1.9,
+   "tgt": 0.2,
+   "rush_yd": 0.3,
+   "rush_att": 0.1
+  },
+  "kirk cousins": {
+   "pts": 17.13,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "QB",
+   "rush_yd": 8.4,
+   "rush_att": 2.5,
+   "pass_yd": 228.4
+  },
+  "luke mccaffrey": {
+   "pts": 0.37,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "WR",
+   "rec": 0.2,
+   "rec_yd": 2.2,
+   "tgt": 0.2
+  },
+  "ladd mcconkey": {
+   "pts": 8.99,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "WR",
+   "rec": 3.4,
+   "rec_yd": 51.9,
+   "tgt": 5.6,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "xavier legette": {
+   "pts": 1.08,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "WR",
+   "rec": 0.4,
+   "rec_yd": 7.1,
+   "tgt": 1.0,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "jatavion sanders": {
+   "pts": 0.22,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "TE",
+   "rec": 0.1,
+   "rec_yd": 1.1,
+   "tgt": 0.2
+  },
+  "jonathon brooks": {
+   "pts": 4.42,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "RB",
+   "rec": 1.2,
+   "rec_yd": 10.2,
+   "tgt": 1.7,
+   "rush_yd": 18.9,
+   "rush_att": 4.9
+  },
+  "caleb williams": {
+   "pts": 18.23,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "QB",
+   "rush_yd": 26.3,
+   "rush_att": 5.7,
+   "pass_yd": 258.1
+  },
+  "michael penix jr": {
+   "pts": 17.25,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "QB",
+   "rush_yd": 12.1,
+   "rush_att": 2.7,
+   "pass_yd": 233.8
+  },
+  "blake whiteheart": {
+   "pts": 1.72,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "TE",
+   "rec": 0.7,
+   "rec_yd": 8.6,
+   "tgt": 1.2
+  },
+  "emari demercado": {
+   "pts": 1.23,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "RB",
+   "rec": 0.6,
+   "rec_yd": 3.9,
+   "tgt": 0.8,
+   "rush_yd": 2.7,
+   "rush_att": 0.6
+  },
+  "jared wayne": {
+   "pts": 0.6,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "rec": 0.4,
+   "rec_yd": 3.2,
+   "tgt": 0.7
+  },
+  "elijah higgins": {
+   "pts": 5.11,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "TE",
+   "rec": 2.7,
+   "rec_yd": 27.6,
+   "tgt": 3.4
+  },
+  "cameron latu": {
+   "pts": 0.29,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "TE",
+   "rec": 0.2,
+   "rec_yd": 1.5,
+   "tgt": 0.3
+  },
+  "tucker kraft": {
+   "pts": 9.3,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "TE",
+   "rec": 4.5,
+   "rec_yd": 49.8,
+   "tgt": 6.3
+  },
+  "jordan mason": {
+   "pts": 10.79,
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "RB",
+   "rec": 1.1,
+   "rec_yd": 6.6,
+   "tgt": 1.5,
+   "rush_yd": 63.6,
+   "rush_att": 12.1
+  },
+  "chig okonkwo": {
+   "pts": 8.47,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "TE",
+   "rec": 4.5,
+   "rec_yd": 45.3,
+   "tgt": 5.7
+  },
+  "tyler badie": {
+   "pts": 3.41,
+   "team": "DEN",
+   "opp": "MIA",
+   "pos": "RB",
+   "rec": 1.2,
+   "rec_yd": 12.0,
+   "tgt": 1.5,
+   "rush_yd": 9.1,
+   "rush_att": 1.8
+  },
+  "khalil shakir": {
+   "pts": 7.73,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "WR",
+   "rec": 3.5,
+   "rec_yd": 48.6,
+   "tgt": 5.0,
+   "rush_yd": 0.5,
+   "rush_att": 0.1
+  },
+  "brock wright": {
+   "pts": 1.43,
+   "team": "DET",
+   "opp": "ATL",
+   "pos": "TE",
+   "rec": 0.8,
+   "rec_yd": 7.3,
+   "tgt": 1.0
+  },
+  "rhamondre stevenson": {
+   "pts": 12.33,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "RB",
+   "rec": 3.0,
+   "rec_yd": 19.0,
+   "tgt": 3.8,
+   "rush_yd": 60.9,
+   "rush_att": 15.5
+  },
+  "elijah moore": {
+   "pts": 1.13,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "WR",
+   "rec": 0.5,
+   "rec_yd": 5.9,
+   "tgt": 0.9,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "kyle pitts sr": {
+   "pts": 8.22,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "TE",
+   "rec": 3.8,
+   "rec_yd": 36.4,
+   "tgt": 5.4
+  },
+  "feleipe franks": {
+   "pts": 0.06,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.2,
+   "tgt": 0.0,
+   "rush_yd": 0.2,
+   "rush_att": 0.0
+  },
+  "devonta smith": {
+   "pts": 12.9,
+   "team": "PHI",
+   "opp": "ARI",
+   "pos": "WR",
+   "rec": 4.8,
+   "rec_yd": 74.6,
+   "tgt": 8.3,
+   "rush_yd": 0.2,
+   "rush_att": 0.1
+  },
+  "charlie woerner": {
+   "pts": 0.64,
+   "team": "ATL",
+   "opp": "DET",
+   "pos": "TE",
+   "rec": 0.3,
+   "rec_yd": 2.8,
+   "tgt": 0.4
+  },
+  "juwan johnson": {
+   "pts": 6.0,
+   "team": "NO",
    "opp": "GB",
+   "pos": "TE",
+   "rec": 2.8,
+   "rec_yd": 27.6,
+   "tgt": 4.2
+  },
+  "jerry jeudy": {
+   "pts": 5.57,
+   "team": "CLE",
+   "opp": "CIN",
+   "pos": "WR",
+   "rec": 2.3,
+   "rec_yd": 38.2,
+   "tgt": 4.2,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "stephen carlson": {
+   "pts": 2.15,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "TE",
+   "rec": 1.1,
+   "rec_yd": 12.4,
+   "tgt": 1.6
+  },
+  "foster moreau": {
+   "pts": 1.81,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "TE",
+   "rec": 0.8,
+   "rec_yd": 7.9,
+   "tgt": 1.1
+  },
+  "noah fant": {
+   "pts": 2.89,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "TE",
+   "rec": 1.4,
+   "rec_yd": 11.9,
+   "tgt": 2.2
+  },
+  "robert tonyan": {
+   "pts": 0.06,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.3,
+   "tgt": 0.0
+  },
+  "patrick ricard": {
+   "pts": 0.28,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "FB",
+   "rec": 0.1,
+   "rec_yd": 1.2,
+   "tgt": 0.2,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "george kittle": {
+   "pts": 11.0,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "TE",
+   "rec": 4.5,
+   "rec_yd": 57.6,
+   "tgt": 6.5
+  },
+  "david njoku": {
+   "pts": 3.12,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "TE",
+   "rec": 1.7,
+   "rec_yd": 16.7,
+   "tgt": 2.5
+  },
+  "kalif raymond": {
+   "pts": 5.72,
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "WR",
+   "rec": 3.0,
+   "rec_yd": 33.2,
+   "tgt": 3.9,
+   "rush_yd": 1.2,
+   "rush_att": 0.2
+  },
+  "hunter henry": {
+   "pts": 6.24,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "TE",
+   "rec": 3.4,
+   "rec_yd": 34.2,
+   "tgt": 4.8
+  },
+  "darren waller": {
+   "pts": 6.12,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "TE",
+   "rec": 2.7,
+   "rec_yd": 33.0,
+   "tgt": 4.1
+  },
+  "stefon diggs": {
+   "pts": 11.62,
+   "team": "WAS",
+   "opp": "TEN",
+   "pos": "WR",
+   "rec": 4.9,
+   "rec_yd": 58.2,
+   "tgt": 6.9,
+   "rush_yd": 0.4,
+   "rush_att": 0.1
+  },
+  "mike evans": {
+   "pts": 13.26,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "WR",
+   "rec": 4.2,
+   "rec_yd": 80.1,
+   "tgt": 7.0
+  },
+  "harrison wallace iii": {
+   "pts": 4.33,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "WR",
+   "rec": 1.9,
+   "rec_yd": 24.3,
+   "tgt": 3.4
+  },
+  "barion brown": {
+   "pts": 0.53,
+   "team": "NO",
+   "opp": "GB",
+   "pos": "WR",
+   "rec": 0.2,
+   "rec_yd": 3.4,
+   "tgt": 0.3
+  },
+  "seydou traore": {
+   "pts": 0.05,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.2,
+   "tgt": 0.1
+  },
+  "brenen thompson": {
+   "pts": 0.35,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "WR",
+   "rec": 0.2,
+   "rec_yd": 1.9,
+   "tgt": 0.3
+  },
+  "kevin coleman jr": {
+   "pts": 2.6,
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "rec": 1.4,
+   "rec_yd": 12.1,
+   "tgt": 4.2
+  },
+  "reggie virgil": {
+   "pts": 1.97,
+   "team": "ARI",
+   "opp": "PHI",
+   "pos": "WR",
+   "rec": 0.9,
+   "rec_yd": 11.1,
+   "tgt": 1.6
+  },
+  "malachi fields": {
+   "pts": 6.49,
+   "team": "NYG",
+   "opp": "SF",
+   "pos": "WR",
+   "rec": 2.6,
+   "rec_yd": 41.1,
+   "tgt": 4.8,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "max hurleman": {
+   "pts": 0.23,
+   "team": "PIT",
+   "opp": "HOU",
+   "pos": "WR",
+   "rec": 0.1,
+   "rec_yd": 1.2,
+   "tgt": 0.2
+  },
+  "anthony tyus iii": {
+   "pts": 0.16,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 0.6,
+   "rush_att": 0.1
+  },
+  "lequint allen jr": {
+   "pts": 1.4,
+   "team": "JAX",
+   "opp": "CHI",
+   "pos": "RB",
+   "rec": 0.6,
+   "rec_yd": 4.8,
+   "tgt": 1.0,
+   "rush_yd": 3.5,
+   "rush_att": 0.8
+  },
+  "emeka egbuka": {
+   "pts": 8.26,
+   "team": "TB",
+   "opp": "LAC",
+   "pos": "WR",
+   "rec": 3.6,
+   "rec_yd": 43.5,
+   "tgt": 6.4,
+   "rush_yd": 1.2,
+   "rush_att": 0.3
+  },
+  "corey kiner": {
+   "pts": 4.67,
+   "team": "NE",
+   "opp": "BUF",
+   "pos": "RB",
+   "rec": 0.9,
+   "rec_yd": 6.6,
+   "tgt": 1.3,
+   "rush_yd": 28.2,
+   "rush_att": 6.4
+  },
+  "savion williams": {
+   "pts": 3.5,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "WR",
+   "rec": 1.6,
+   "rec_yd": 16.5,
+   "tgt": 2.0,
+   "rush_yd": 2.9,
+   "rush_att": 0.6
+  },
+  "jacob cowing": {
+   "pts": 0.02,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "WR",
+   "rec": 0.0,
+   "rec_yd": 0.1,
+   "tgt": 0.0
+  },
+  "tyrell shavers": {
+   "pts": 0.91,
+   "team": "BUF",
+   "opp": "NE",
+   "pos": "WR",
+   "rec": 0.3,
+   "rec_yd": 5.8,
+   "tgt": 0.6
+  },
+  "chris brooks": {
+   "pts": 2.7,
+   "team": "GB",
+   "opp": "NO",
+   "pos": "RB",
+   "rec": 0.8,
+   "rec_yd": 5.8,
+   "tgt": 1.0,
+   "rush_yd": 11.4,
+   "rush_att": 2.5
+  },
+  "nikko remigio": {
+   "pts": 0.13,
+   "team": "HOU",
+   "opp": "PIT",
+   "pos": "WR",
+   "rec": 0.1,
+   "rec_yd": 0.8,
+   "tgt": 0.1
+  },
+  "brycen tremayne": {
+   "pts": 0.41,
+   "team": "CAR",
+   "opp": "MIN",
+   "pos": "WR",
+   "rec": 0.2,
+   "rec_yd": 2.3,
+   "tgt": 0.3,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "derius davis": {
+   "pts": 0.45,
+   "team": "LAC",
+   "opp": "TB",
+   "pos": "WR",
+   "rec": 0.2,
+   "rec_yd": 1.8,
+   "tgt": 0.3,
+   "rush_yd": 0.5,
+   "rush_att": 0.1
+  },
+  "brayden willis": {
+   "pts": 0.08,
+   "team": "SF",
+   "opp": "NYG",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.4,
+   "tgt": 0.1
+  },
+  "kenneth walker iii": {
+   "pts": 15.97,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "RB",
+   "rec": 2.8,
+   "rec_yd": 17.0,
+   "tgt": 3.7,
+   "rush_yd": 77.0,
+   "rush_att": 16.1
+  },
+  "travis kelce": {
+   "pts": 9.72,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "TE",
+   "rec": 4.2,
+   "rec_yd": 57.7,
+   "tgt": 6.1
+  },
+  "brennan presley": {
+   "pts": 0.08,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "WR",
+   "rec": 0.0,
+   "rec_yd": 0.5,
+   "tgt": 0.1
+  },
+  "blake corum": {
+   "pts": 13.3,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "RB",
+   "rec": 1.5,
+   "rec_yd": 12.3,
+   "tgt": 2.3,
+   "rush_yd": 74.0,
+   "rush_att": 16.2
+  },
+  "kyren williams": {
+   "pts": 10.71,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "RB",
+   "rec": 3.1,
+   "rec_yd": 17.7,
+   "tgt": 4.0,
+   "rush_yd": 42.7,
+   "rush_att": 10.9
+  },
+  "patrick mahomes": {
+   "pts": 17.95,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "QB",
+   "rush_yd": 16.6,
+   "rush_att": 3.2,
+   "pass_yd": 248.2
+  },
+  "jaydn ott": {
+   "pts": 0.26,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "RB",
+   "rec": 0.1,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 1.3,
+   "rush_att": 0.4
+  },
+  "cj daniels": {
+   "pts": 4.78,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "WR",
+   "rec": 2.2,
+   "rec_yd": 27.7,
+   "tgt": 3.8
+  },
+  "josh downs": {
+   "pts": 6.58,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "WR",
+   "rec": 2.9,
+   "rec_yd": 40.4,
+   "tgt": 5.1
+  },
+  "noah gray": {
+   "pts": 2.94,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "TE",
+   "rec": 1.5,
+   "rec_yd": 16.2,
+   "tgt": 2.1
+  },
+  "matthew stafford": {
+   "pts": 12.9,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "QB",
+   "rush_yd": 3.9,
+   "rush_att": 1.4,
+   "pass_yd": 218.0
+  },
+  "emmett johnson": {
+   "pts": 6.75,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "RB",
+   "rec": 1.7,
+   "rec_yd": 19.9,
+   "tgt": 2.0,
+   "rush_yd": 24.4,
+   "rush_att": 6.1
+  },
+  "max klare": {
+   "pts": 0.08,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.4,
+   "tgt": 0.1
+  },
+  "jalen royals": {
+   "pts": 0.08,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "WR",
+   "rec": 0.0,
+   "rec_yd": 0.4,
+   "tgt": 0.1,
+   "rush_yd": 0.0,
+   "rush_att": 0.0
+  },
+  "xavier smith": {
+   "pts": 5.31,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "WR",
+   "rec": 2.5,
+   "rec_yd": 30.8,
+   "tgt": 3.5
+  },
+  "jake briningstool": {
+   "pts": 0.6,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "TE",
+   "rec": 0.3,
+   "rec_yd": 3.2,
+   "tgt": 0.4
+  },
+  "konata mumpfield": {
+   "pts": 7.19,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "WR",
+   "rec": 2.8,
+   "rec_yd": 44.8,
+   "tgt": 5.9
+  },
+  "ronnie rivers": {
+   "pts": 0.34,
+   "team": "LAR",
+   "opp": "KC",
    "pos": "RB",
    "rec": 0.1,
    "rec_yd": 0.6,
@@ -4608,169 +4004,85 @@
    "rush_yd": 1.6,
    "rush_att": 0.4
   },
-  "christian watson": {
-   "pts": 14.11,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "WR",
-   "rec": 4.3,
-   "rec_yd": 80.0,
-   "tgt": 7.5,
-   "rush_yd": 0.5,
-   "rush_att": 0.1
-  },
-  "tutu atwell": {
-   "pts": 4.2,
+  "jack stoll": {
+   "pts": 0.07,
    "team": "LAR",
-   "opp": "GB",
-   "pos": "WR",
-   "rec": 1.7,
-   "rec_yd": 26.6,
-   "tgt": 3.4,
-   "rush_yd": 0.0,
-   "rush_att": 0.0
+   "opp": "KC",
+   "pos": "TE",
+   "rec": 0.0,
+   "rec_yd": 0.4,
+   "tgt": 0.1
   },
   "colby parkinson": {
-   "pts": 5.38,
+   "pts": 3.67,
    "team": "LAR",
-   "opp": "GB",
+   "opp": "KC",
    "pos": "TE",
-   "rec": 3.4,
-   "rec_yd": 26.1,
-   "tgt": 4.4
+   "rec": 2.4,
+   "rec_yd": 18.6,
+   "tgt": 3.2
   },
-  "j michael sturdivant": {
-   "pts": 0.88,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "WR",
-   "rec": 0.4,
-   "rec_yd": 4.6,
-   "tgt": 0.7,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
-  },
-  "mark redman": {
-   "pts": 0.29,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "TE",
-   "rec": 0.2,
-   "rec_yd": 1.5,
-   "tgt": 0.2
-  },
-  "blake corum": {
-   "pts": 10.81,
-   "team": "LAR",
-   "opp": "GB",
-   "pos": "RB",
-   "rec": 1.3,
-   "rec_yd": 10.8,
-   "tgt": 2.0,
-   "rush_yd": 58.0,
-   "rush_att": 12.4
-  },
-  "chris brooks": {
-   "pts": 3.71,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "RB",
-   "rec": 1.5,
-   "rec_yd": 9.8,
-   "tgt": 2.1,
-   "rush_yd": 14.0,
-   "rush_att": 3.5
-  },
-  "tucker kraft": {
-   "pts": 8.58,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "TE",
-   "rec": 4.2,
-   "rec_yd": 44.8,
-   "tgt": 6.5
-  },
-  "bo melton": {
-   "pts": 0.19,
-   "team": "GB",
+  "andrew armstrong": {
+   "pts": 0.23,
+   "team": "KC",
    "opp": "LAR",
    "pos": "WR",
    "rec": 0.1,
-   "rec_yd": 0.9,
-   "tgt": 0.2,
-   "rush_yd": 0.2,
-   "rush_att": 0.1
+   "rec_yd": 1.3,
+   "tgt": 0.2
   },
-  "skyy moore": {
-   "pts": 0.36,
-   "team": "GB",
+  "rashee rice": {
+   "pts": 11.19,
+   "team": "KC",
    "opp": "LAR",
    "pos": "WR",
-   "rec": 0.2,
-   "rec_yd": 1.7,
-   "tgt": 0.3,
+   "rec": 5.0,
+   "rec_yd": 64.6,
+   "tgt": 7.1,
+   "rush_yd": 1.2,
+   "rush_att": 0.3
+  },
+  "tutu atwell": {
+   "pts": 4.17,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "WR",
+   "rec": 1.7,
+   "rec_yd": 27.7,
+   "tgt": 3.5,
+   "rush_yd": 0.0,
+   "rush_att": 0.0
+  },
+  "tyler higbee": {
+   "pts": 5.62,
+   "team": "LAR",
+   "opp": "KC",
+   "pos": "TE",
+   "rec": 3.1,
+   "rec_yd": 30.9,
+   "tgt": 4.4
+  },
+  "cyrus allen": {
+   "pts": 2.16,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "WR",
+   "rec": 0.8,
+   "rec_yd": 12.8,
+   "tgt": 1.7,
+   "rush_yd": 0.1,
+   "rush_att": 0.0
+  },
+  "xavier worthy": {
+   "pts": 4.5,
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "WR",
+   "rec": 2.3,
+   "rec_yd": 24.9,
+   "tgt": 4.1,
    "rush_yd": 0.6,
    "rush_att": 0.1
-  },
-  "kyren williams": {
-   "pts": 13.27,
-   "team": "LAR",
-   "opp": "GB",
-   "pos": "RB",
-   "rec": 2.9,
-   "rec_yd": 16.9,
-   "tgt": 3.7,
-   "rush_yd": 58.7,
-   "rush_att": 14.0
-  },
-  "jordan love": {
-   "pts": 17.25,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "QB",
-   "rush_yd": 11.9,
-   "rush_att": 2.9,
-   "pass_yd": 243.2
-  },
-  "konata mumpfield": {
-   "pts": 7.02,
-   "team": "LAR",
-   "opp": "GB",
-   "pos": "WR",
-   "rec": 2.7,
-   "rec_yd": 40.1,
-   "tgt": 5.7
-  },
-  "matthew golden": {
-   "pts": 12.96,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "WR",
-   "rec": 4.9,
-   "rec_yd": 77.6,
-   "tgt": 9.7,
-   "rush_yd": 0.8,
-   "rush_att": 0.2
-  },
-  "marshawn lloyd": {
-   "pts": 5.47,
-   "team": "GB",
-   "opp": "LAR",
-   "pos": "RB",
-   "rec": 1.7,
-   "rec_yd": 12.7,
-   "tgt": 2.4,
-   "rush_yd": 20.4,
-   "rush_att": 5.9
-  },
-  "xavier smith": {
-   "pts": 3.24,
-   "team": "LAR",
-   "opp": "GB",
-   "pos": "WR",
-   "rec": 1.6,
-   "rec_yd": 18.5,
-   "tgt": 2.1
   }
  }
 }

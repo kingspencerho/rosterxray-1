@@ -245,8 +245,10 @@ const selftest = () => {
      (() => { const s = A.scoreFreeAgent("jaxon smith-njigba", "WR", "SEA"); return s.measured >= 1; })());
   ok("a position mismatch never borrows another player's key", keyFor("Nobody Atall", "WR") === "nobody atall");
   const text = render([r, { ...r, label: "Second League" }]);
+  // ponytail: force the empty branch; whether JSN is "moving" depends on the week's data.
   ok("an empty role list says whether it is a sample-size gap",
-     /sample-size gap|could be measured|no current-season usage/.test(render([r])));
+     /sample-size gap|could be measured|no current-season usage/.test(render([{ ...r, moving: [] }])),
+     `moving in live data: ${r.moving.map(s => s.key).join() || "none"}`);
   const ctxLeague = { label: "Ctx League",
     context: { rec: 1, slots: { QB: 1, RB: 2, WR: 3, TE: 1, "Q/W/R/T": 1 }, short: ["TE"], thin: [],
                flex_short: [], superflex: true },
