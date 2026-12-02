@@ -4,7 +4,8 @@
 carries, why each one earns its place, and what is deliberately absent.
 
 This is the **analysis** document. `CLAUDE.md` is the **engineering** document —
-it records how things were built and what broke, in date order.
+its rules, one line each. How things were built and what broke, in date order, is in
+`archive/CLAUDE-archive-2026-12-02.md` (moved out of `CLAUDE.md` on Dec 2, 2026).
 `USER-PERSONAS.md` is the **product** document — who is on the other side of the
 screen. Read this one to understand the analysis, that one before changing code,
 and the personas before changing what the app shows, hides, orders or names.
@@ -30,7 +31,8 @@ covers in draft season, in season and in the offseason.
 
 > **This section is the contract. Read it before adding anything.**
 
-`CLAUDE.md` is 2,000+ lines in date order, and that is the correct shape for a
+The build log (`archive/CLAUDE-archive-2026-12-02.md`, moved out of `CLAUDE.md` on
+Dec 2, 2026) is 10,000 lines in date order, and that is the correct shape for a
 build log. It is the wrong shape for a reference: the thing you need is wherever
 it happened to be written, and volume buries it. This file is organised by
 **input**, not by date, so it stays findable as it grows.

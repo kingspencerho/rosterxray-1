@@ -3,7 +3,8 @@
 //
 // WHY A REFERENCE DOCUMENT NEEDS A GUARD AT ALL.
 //
-// CLAUDE.md is 2,000+ lines in date order. That is the right shape for a build
+// The build log (archive/CLAUDE-archive-2026-12-02.md, out of CLAUDE.md since
+// Dec 2, 2026) is 10,000 lines in date order. That is the right shape for a build
 // log and the wrong shape for a reference: the thing you need is wherever it
 // happened to be written, and volume buries it. ANALYST-REFERENCE.md is
 // organised by INPUT instead, which only stays true if four properties hold —
@@ -375,6 +376,10 @@ ok("the index legend links to §3 rather than re-defining rank",
 // The two documents must point at each other, or one of them gets forgotten.
 const claude = readFileSync(path.join(process.cwd(), "CLAUDE.md"), "utf8");
 ok("CLAUDE.md links here", claude.includes("ANALYST-REFERENCE.md"));
+// The size cap (Dec 2, 2026). CLAUDE.md loads into every session; appending history
+// to it grew it to 555 KB. Rules stay there, history goes to archive/ (its rule 5).
+const guideBytes = Buffer.byteLength(claude, "utf8");
+ok("CLAUDE.md stays under 70 KB (rules only; history goes to archive/)", guideBytes <= 71680, `${guideBytes} bytes`);
 ok("this file links back to CLAUDE.md", doc.includes("CLAUDE.md"));
 
 console.log(fail ? `\n${fail} FAILED` : `\nall passed — ${entries.length} entries, ${indexRows.length} index rows, ${ruleNums.length} rules`);
