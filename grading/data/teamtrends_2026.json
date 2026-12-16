@@ -13,14 +13,14 @@
    "pace_plays": 200,
    "proe_plays": 300
   },
-  "generated": "2026-12-02",
+  "generated": "2026-12-16",
   "league": {
-   "funnel_mean": 0.0253,
-   "funnel_sd": 0.0826,
-   "pace_mean": 32.135,
-   "pace_sd": 1.197,
-   "proe_mean": -0.783,
-   "proe_sd": 4.135
+   "funnel_mean": 0.033,
+   "funnel_sd": 0.0766,
+   "pace_mean": 32.168,
+   "pace_sd": 1.098,
+   "proe_mean": -0.873,
+   "proe_sd": 4.001
   },
   "neutral": {
    "margin": 7,
@@ -34,546 +34,592 @@
   "source": "nflverse play_by_play (nflfastR); pass_oe/xpass and epa as published",
   "teams_covered": 32,
   "threshold_source": "1 SD of this build's own league distribution",
-  "weeks_covered": 12
+  "weeks_covered": 14
  },
  "teams": {
   "ARI": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 33,
-     "n15": 14,
-     "n20": 4,
-     "rate10": 0.093,
-     "rate15": 0.0394,
-     "rate20": 0.0113,
-     "runs": 355
+     "n10": 37,
+     "n15": 16,
+     "n20": 5,
+     "rate10": 0.0979,
+     "rate15": 0.0423,
+     "rate20": 0.0132,
+     "runs": 378
     },
-    "funnel": 0.2235,
+    "funnel": 0.1897,
     "funnel_label": "pass funnel",
-    "funnel_rel": 0.1982,
-    "pass_epa": 0.2104,
-    "pass_plays": 378,
-    "rush_epa": -0.0131,
-    "rush_plays": 355
+    "funnel_rel": 0.1567,
+    "pass_epa": 0.1918,
+    "pass_plays": 407,
+    "rush_epa": 0.0021,
+    "rush_plays": 378
    },
-   "games": 12,
+   "games": 13,
    "off": {
-    "pace": 33.07,
+    "pace": 33.12,
     "pace_label": "average",
-    "pace_plays": 259,
-    "pace_rel": 0.94,
-    "proe": -1.41,
+    "pace_plays": 280,
+    "pace_rel": 0.96,
+    "proe": -2.49,
     "proe_label": "average",
-    "proe_plays": 783,
-    "proe_rel": -0.62
+    "proe_plays": 851,
+    "proe_rel": -1.62
    }
   },
   "ATL": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 39,
-     "n15": 14,
-     "n20": 7,
-     "rate10": 0.1368,
-     "rate15": 0.0491,
-     "rate20": 0.0246,
-     "runs": 285
+     "n10": 46,
+     "n15": 18,
+     "n20": 8,
+     "rate10": 0.1299,
+     "rate15": 0.0508,
+     "rate20": 0.0226,
+     "runs": 354
     },
-    "pass_plays": 404,
-    "rush_plays": 285
+    "funnel": 0.1063,
+    "funnel_label": "average",
+    "funnel_rel": 0.0733,
+    "pass_epa": 0.0878,
+    "pass_plays": 468,
+    "rush_epa": -0.0185,
+    "rush_plays": 354
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace_plays": 199,
-    "proe": -6.33,
+    "pace": 33.5,
+    "pace_label": "slow",
+    "pace_plays": 228,
+    "pace_rel": 1.33,
+    "proe": -5.09,
     "proe_label": "run-heavy",
-    "proe_plays": 681,
-    "proe_rel": -5.55
+    "proe_plays": 800,
+    "proe_rel": -4.22
    }
   },
   "BAL": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 27,
+     "n10": 29,
      "n15": 16,
      "n20": 7,
-     "rate10": 0.0794,
-     "rate15": 0.0471,
-     "rate20": 0.0206,
-     "runs": 340
+     "rate10": 0.0803,
+     "rate15": 0.0443,
+     "rate20": 0.0194,
+     "runs": 361
     },
-    "pass_plays": 409,
-    "rush_plays": 340
+    "funnel": 0.0939,
+    "funnel_label": "average",
+    "funnel_rel": 0.0609,
+    "pass_epa": 0.077,
+    "pass_plays": 461,
+    "rush_epa": -0.0169,
+    "rush_plays": 361
    },
-   "games": 12,
+   "games": 13,
    "off": {
-    "pace": 33.71,
+    "pace": 33.35,
     "pace_label": "slow",
-    "pace_plays": 224,
-    "pace_rel": 1.58,
-    "proe": -3.66,
+    "pace_plays": 250,
+    "pace_rel": 1.18,
+    "proe": -3.25,
     "proe_label": "average",
-    "proe_plays": 744,
-    "proe_rel": -2.88
+    "proe_plays": 799,
+    "proe_rel": -2.38
    }
   },
   "BUF": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 26,
-     "n15": 9,
-     "n20": 2,
-     "rate10": 0.1044,
-     "rate15": 0.0361,
-     "rate20": 0.008,
-     "runs": 249
+     "n10": 33,
+     "n15": 14,
+     "n20": 5,
+     "rate10": 0.11,
+     "rate15": 0.0467,
+     "rate20": 0.0167,
+     "runs": 300
     },
-    "pass_plays": 428,
-    "rush_plays": 249
+    "pass_plays": 494,
+    "rush_plays": 300
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.92,
+    "pace": 31.97,
     "pace_label": "average",
-    "pace_plays": 297,
-    "pace_rel": -0.22,
-    "proe": -1.47,
+    "pace_plays": 320,
+    "pace_rel": -0.2,
+    "proe": -0.93,
     "proe_label": "average",
-    "proe_plays": 732,
-    "proe_rel": -0.68
+    "proe_plays": 856,
+    "proe_rel": -0.05
    }
   },
   "CAR": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 35,
-     "n15": 19,
-     "n20": 10,
-     "rate10": 0.1215,
-     "rate15": 0.066,
-     "rate20": 0.0347,
-     "runs": 288
+     "n10": 40,
+     "n15": 22,
+     "n20": 12,
+     "rate10": 0.1194,
+     "rate15": 0.0657,
+     "rate20": 0.0358,
+     "runs": 335
     },
-    "pass_plays": 422,
-    "rush_plays": 288
+    "pass_plays": 503,
+    "rush_plays": 335
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 29.56,
+    "pace": 29.44,
     "pace_label": "fast",
-    "pace_plays": 277,
-    "pace_rel": -2.58,
-    "proe": 2.07,
+    "pace_plays": 309,
+    "pace_rel": -2.73,
+    "proe": 1.6,
     "proe_label": "average",
-    "proe_plays": 749,
-    "proe_rel": 2.85
+    "proe_plays": 878,
+    "proe_rel": 2.47
    }
   },
   "CHI": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 28,
-     "n15": 14,
-     "n20": 11,
-     "rate10": 0.1181,
-     "rate15": 0.0591,
-     "rate20": 0.0464,
-     "runs": 237
+     "n10": 34,
+     "n15": 16,
+     "n20": 12,
+     "rate10": 0.1168,
+     "rate15": 0.055,
+     "rate20": 0.0412,
+     "runs": 291
     },
-    "pass_plays": 374,
-    "rush_plays": 237
+    "pass_plays": 458,
+    "rush_plays": 291
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.23,
-    "pace_label": "average",
-    "pace_plays": 287,
-    "pace_rel": -0.9,
-    "proe": 0.54,
+    "pace": 30.57,
+    "pace_label": "fast",
+    "pace_plays": 327,
+    "pace_rel": -1.6,
+    "proe": 0.48,
     "proe_label": "average",
-    "proe_plays": 782,
-    "proe_rel": 1.32
+    "proe_plays": 901,
+    "proe_rel": 1.35
    }
   },
   "CIN": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 38,
-     "n15": 19,
-     "n20": 12,
-     "rate10": 0.1402,
-     "rate15": 0.0701,
-     "rate20": 0.0443,
-     "runs": 271
+     "n10": 45,
+     "n15": 23,
+     "n20": 14,
+     "rate10": 0.1385,
+     "rate15": 0.0708,
+     "rate20": 0.0431,
+     "runs": 325
     },
-    "pass_plays": 409,
-    "rush_plays": 271
+    "pass_plays": 468,
+    "rush_plays": 325
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 33.68,
-    "pace_label": "slow",
-    "pace_plays": 256,
-    "pace_rel": 1.55,
-    "proe": 10.51,
+    "pace": 33.0,
+    "pace_label": "average",
+    "pace_plays": 311,
+    "pace_rel": 0.83,
+    "proe": 10.12,
     "proe_label": "pass-heavy",
-    "proe_plays": 677,
-    "proe_rel": 11.29
+    "proe_plays": 824,
+    "proe_rel": 10.99
    }
   },
   "CLE": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 44,
+     "n10": 47,
      "n15": 15,
      "n20": 6,
-     "rate10": 0.1477,
-     "rate15": 0.0503,
-     "rate20": 0.0201,
-     "runs": 298
+     "rate10": 0.1455,
+     "rate15": 0.0464,
+     "rate20": 0.0186,
+     "runs": 323
     },
-    "pass_plays": 382,
-    "rush_plays": 298
+    "pass_plays": 476,
+    "rush_plays": 323
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.72,
+    "pace": 32.49,
     "pace_label": "average",
-    "pace_plays": 203,
-    "pace_rel": -0.42,
-    "proe": 1.1,
+    "pace_plays": 238,
+    "pace_rel": 0.32,
+    "proe": 1.31,
     "proe_label": "average",
-    "proe_plays": 710,
-    "proe_rel": 1.88
+    "proe_plays": 839,
+    "proe_rel": 2.18
    }
   },
   "DAL": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 37,
-     "n15": 20,
-     "n20": 13,
-     "rate10": 0.1111,
-     "rate15": 0.0601,
-     "rate20": 0.039,
-     "runs": 333
+     "n10": 40,
+     "n15": 22,
+     "n20": 15,
+     "rate10": 0.107,
+     "rate15": 0.0588,
+     "rate20": 0.0401,
+     "runs": 374
     },
-    "pass_plays": 414,
-    "rush_plays": 333
+    "funnel": 0.1186,
+    "funnel_label": "pass funnel",
+    "funnel_rel": 0.0856,
+    "pass_epa": 0.1741,
+    "pass_plays": 429,
+    "rush_epa": 0.0555,
+    "rush_plays": 374
    },
-   "games": 12,
+   "games": 13,
    "off": {
-    "pace": 30.21,
+    "pace": 30.33,
     "pace_label": "fast",
-    "pace_plays": 284,
-    "pace_rel": -1.92,
-    "proe": 1.96,
+    "pace_plays": 297,
+    "pace_rel": -1.84,
+    "proe": 1.32,
     "proe_label": "average",
-    "proe_plays": 838,
-    "proe_rel": 2.75
+    "proe_plays": 894,
+    "proe_rel": 2.19
    }
   },
   "DEN": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 35,
-     "n15": 16,
-     "n20": 11,
-     "rate10": 0.1174,
-     "rate15": 0.0537,
-     "rate20": 0.0369,
-     "runs": 298
+     "n10": 41,
+     "n15": 19,
+     "n20": 12,
+     "rate10": 0.1185,
+     "rate15": 0.0549,
+     "rate20": 0.0347,
+     "runs": 346
     },
-    "pass_plays": 423,
-    "rush_plays": 298
+    "pass_plays": 491,
+    "rush_plays": 346
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 32.5,
+    "pace": 32.18,
     "pace_label": "average",
-    "pace_plays": 218,
-    "pace_rel": 0.37,
-    "proe": -0.09,
+    "pace_plays": 265,
+    "pace_rel": 0.01,
+    "proe": 0.68,
     "proe_label": "average",
-    "proe_plays": 695,
-    "proe_rel": 0.7
+    "proe_plays": 827,
+    "proe_rel": 1.55
    }
   },
   "DET": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 30,
+     "n10": 33,
      "n15": 13,
      "n20": 9,
-     "rate10": 0.119,
-     "rate15": 0.0516,
-     "rate20": 0.0357,
-     "runs": 252
+     "rate10": 0.1115,
+     "rate15": 0.0439,
+     "rate20": 0.0304,
+     "runs": 296
     },
-    "pass_plays": 458,
-    "rush_plays": 252
+    "pass_plays": 544,
+    "rush_plays": 296
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.97,
+    "pace": 31.92,
     "pace_label": "average",
-    "pace_plays": 303,
-    "pace_rel": -0.17,
-    "proe": 0.24,
+    "pace_plays": 361,
+    "pace_rel": -0.25,
+    "proe": 0.62,
     "proe_label": "average",
-    "proe_plays": 731,
-    "proe_rel": 1.02
+    "proe_plays": 857,
+    "proe_rel": 1.49
    }
   },
   "GB": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 29,
-     "n15": 12,
-     "n20": 7,
-     "rate10": 0.0921,
-     "rate15": 0.0381,
-     "rate20": 0.0222,
-     "runs": 315
+     "n10": 41,
+     "n15": 21,
+     "n20": 12,
+     "rate10": 0.1068,
+     "rate15": 0.0547,
+     "rate20": 0.0312,
+     "runs": 384
     },
-    "pass_plays": 412,
-    "rush_plays": 315
+    "funnel": 0.0167,
+    "funnel_label": "average",
+    "funnel_rel": -0.0163,
+    "pass_epa": -0.002,
+    "pass_plays": 474,
+    "rush_epa": -0.0186,
+    "rush_plays": 384
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 30.73,
+    "pace": 30.88,
     "pace_label": "fast",
-    "pace_plays": 203,
-    "pace_rel": -1.4,
-    "proe": 4.55,
+    "pace_plays": 247,
+    "pace_rel": -1.29,
+    "proe": 4.63,
     "proe_label": "pass-heavy",
-    "proe_plays": 684,
-    "proe_rel": 5.34
+    "proe_plays": 806,
+    "proe_rel": 5.51
    }
   },
   "HOU": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 22,
-     "n15": 8,
-     "n20": 6,
-     "rate10": 0.0791,
-     "rate15": 0.0288,
-     "rate20": 0.0216,
-     "runs": 278
+     "n10": 30,
+     "n15": 12,
+     "n20": 8,
+     "rate10": 0.0888,
+     "rate15": 0.0355,
+     "rate20": 0.0237,
+     "runs": 338
     },
-    "pass_plays": 408,
-    "rush_plays": 278
+    "pass_plays": 457,
+    "rush_plays": 338
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.86,
+    "pace": 32.45,
     "pace_label": "average",
-    "pace_plays": 238,
-    "pace_rel": -0.28,
-    "proe": 1.86,
+    "pace_plays": 304,
+    "pace_rel": 0.29,
+    "proe": 2.99,
     "proe_label": "average",
-    "proe_plays": 728,
-    "proe_rel": 2.64
+    "proe_plays": 874,
+    "proe_rel": 3.86
    }
   },
   "IND": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 38,
-     "n15": 17,
-     "n20": 9,
-     "rate10": 0.1155,
-     "rate15": 0.0517,
-     "rate20": 0.0274,
-     "runs": 329
+     "n10": 40,
+     "n15": 19,
+     "n20": 10,
+     "rate10": 0.1163,
+     "rate15": 0.0552,
+     "rate20": 0.0291,
+     "runs": 344
     },
-    "pass_plays": 373,
-    "rush_plays": 329
+    "pass_plays": 403,
+    "rush_plays": 344
    },
-   "games": 12,
+   "games": 13,
    "off": {
-    "pace": 32.06,
+    "pace": 32.37,
     "pace_label": "average",
-    "pace_plays": 278,
-    "pace_rel": -0.07,
-    "proe": -3.83,
+    "pace_plays": 301,
+    "pace_rel": 0.2,
+    "proe": -4.11,
     "proe_label": "average",
-    "proe_plays": 762,
-    "proe_rel": -3.05
+    "proe_plays": 840,
+    "proe_rel": -3.24
    }
   },
   "JAX": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 21,
+     "n10": 22,
      "n15": 10,
      "n20": 4,
-     "rate10": 0.0817,
-     "rate15": 0.0389,
-     "rate20": 0.0156,
-     "runs": 257
+     "rate10": 0.0728,
+     "rate15": 0.0331,
+     "rate20": 0.0132,
+     "runs": 302
     },
-    "pass_plays": 396,
-    "rush_plays": 257
+    "pass_plays": 463,
+    "rush_plays": 302
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 32.48,
+    "pace": 32.41,
     "pace_label": "average",
-    "pace_plays": 240,
-    "pace_rel": 0.35,
-    "proe": -0.07,
+    "pace_plays": 284,
+    "pace_rel": 0.24,
+    "proe": -0.86,
     "proe_label": "average",
-    "proe_plays": 684,
-    "proe_rel": 0.71
+    "proe_plays": 812,
+    "proe_rel": 0.01
    }
   },
   "KC": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 27,
-     "n15": 8,
-     "n20": 2,
-     "rate10": 0.0909,
-     "rate15": 0.0269,
-     "rate20": 0.0067,
-     "runs": 297
+     "n10": 32,
+     "n15": 10,
+     "n20": 3,
+     "rate10": 0.0907,
+     "rate15": 0.0283,
+     "rate20": 0.0085,
+     "runs": 353
     },
-    "pass_plays": 392,
-    "rush_plays": 297
+    "funnel": -0.0861,
+    "funnel_label": "run funnel",
+    "funnel_rel": -0.1191,
+    "pass_epa": -0.1197,
+    "pass_plays": 450,
+    "rush_epa": -0.0336,
+    "rush_plays": 353
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.5,
+    "pace": 31.59,
     "pace_label": "average",
-    "pace_plays": 280,
-    "pace_rel": -0.63,
-    "proe": 5.62,
+    "pace_plays": 341,
+    "pace_rel": -0.58,
+    "proe": 5.01,
     "proe_label": "pass-heavy",
-    "proe_plays": 688,
-    "proe_rel": 6.41
+    "proe_plays": 822,
+    "proe_rel": 5.88
    }
   },
   "LA": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 24,
-     "n15": 12,
-     "n20": 4,
-     "rate10": 0.092,
-     "rate15": 0.046,
-     "rate20": 0.0153,
-     "runs": 261
+     "n10": 31,
+     "n15": 13,
+     "n20": 5,
+     "rate10": 0.0981,
+     "rate15": 0.0411,
+     "rate20": 0.0158,
+     "runs": 316
     },
-    "pass_plays": 365,
-    "rush_plays": 261
+    "pass_plays": 437,
+    "rush_plays": 316
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.4,
+    "pace": 31.89,
     "pace_label": "average",
-    "pace_plays": 267,
-    "pace_rel": -0.73,
-    "proe": -0.18,
+    "pace_plays": 312,
+    "pace_rel": -0.28,
+    "proe": -1.11,
     "proe_label": "average",
-    "proe_plays": 769,
-    "proe_rel": 0.6
+    "proe_plays": 880,
+    "proe_rel": -0.24
    }
   },
   "LAC": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 31,
-     "n15": 14,
-     "n20": 6,
-     "rate10": 0.1003,
-     "rate15": 0.0453,
-     "rate20": 0.0194,
-     "runs": 309
+     "n10": 39,
+     "n15": 17,
+     "n20": 7,
+     "rate10": 0.1051,
+     "rate15": 0.0458,
+     "rate20": 0.0189,
+     "runs": 371
     },
-    "pass_plays": 342,
-    "rush_plays": 309
+    "funnel": 0.0818,
+    "funnel_label": "average",
+    "funnel_rel": 0.0488,
+    "pass_epa": 0.0844,
+    "pass_plays": 424,
+    "rush_epa": 0.0026,
+    "rush_plays": 371
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 32.86,
-    "pace_label": "average",
-    "pace_plays": 253,
-    "pace_rel": 0.72,
-    "proe": -9.58,
+    "pace": 33.27,
+    "pace_label": "slow",
+    "pace_plays": 281,
+    "pace_rel": 1.1,
+    "proe": -8.34,
     "proe_label": "run-heavy",
-    "proe_plays": 716,
-    "proe_rel": -8.8
+    "proe_plays": 824,
+    "proe_rel": -7.47
    }
   },
   "LV": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 47,
-     "n15": 21,
-     "n20": 10,
-     "rate10": 0.1366,
-     "rate15": 0.061,
-     "rate20": 0.0291,
-     "runs": 344
+     "n10": 50,
+     "n15": 22,
+     "n20": 11,
+     "rate10": 0.1362,
+     "rate15": 0.0599,
+     "rate20": 0.03,
+     "runs": 367
     },
-    "pass_plays": 395,
-    "rush_plays": 344
+    "funnel": 0.1154,
+    "funnel_label": "pass funnel",
+    "funnel_rel": 0.0824,
+    "pass_epa": 0.1566,
+    "pass_plays": 425,
+    "rush_epa": 0.0412,
+    "rush_plays": 367
    },
-   "games": 12,
+   "games": 13,
    "off": {
-    "pace": 33.39,
-    "pace_label": "slow",
-    "pace_plays": 245,
-    "pace_rel": 1.26,
-    "proe": -2.22,
+    "pace": 33.26,
+    "pace_label": "average",
+    "pace_plays": 254,
+    "pace_rel": 1.09,
+    "proe": -2.47,
     "proe_label": "average",
-    "proe_plays": 753,
-    "proe_rel": -1.44
+    "proe_plays": 837,
+    "proe_rel": -1.6
    }
   },
   "MIA": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 33,
-     "n15": 15,
+     "n10": 40,
+     "n15": 16,
      "n20": 4,
-     "rate10": 0.1082,
-     "rate15": 0.0492,
-     "rate20": 0.0131,
-     "runs": 305
+     "rate10": 0.1078,
+     "rate15": 0.0431,
+     "rate20": 0.0108,
+     "runs": 371
     },
-    "pass_plays": 330,
-    "rush_plays": 305
+    "funnel": 0.1805,
+    "funnel_label": "pass funnel",
+    "funnel_rel": 0.1475,
+    "pass_epa": 0.1617,
+    "pass_plays": 386,
+    "rush_epa": -0.0188,
+    "rush_plays": 371
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace_plays": 194,
-    "proe": -8.65,
+    "pace": 32.14,
+    "pace_label": "average",
+    "pace_plays": 223,
+    "pace_rel": -0.03,
+    "proe": -8.73,
     "proe_label": "run-heavy",
-    "proe_plays": 672,
-    "proe_rel": -7.87
+    "proe_plays": 798,
+    "proe_rel": -7.86
    }
   },
   "MIN": {
@@ -583,317 +629,341 @@
      "n10": 36,
      "n15": 11,
      "n20": 5,
-     "rate10": 0.1216,
-     "rate15": 0.0372,
-     "rate20": 0.0169,
-     "runs": 296
+     "rate10": 0.1088,
+     "rate15": 0.0332,
+     "rate20": 0.0151,
+     "runs": 331
     },
-    "pass_plays": 351,
-    "rush_plays": 296
+    "pass_plays": 430,
+    "rush_plays": 331
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.1,
+    "pace": 31.88,
     "pace_label": "average",
-    "pace_plays": 231,
-    "pace_rel": -1.04,
-    "proe": 1.67,
+    "pace_plays": 274,
+    "pace_rel": -0.29,
+    "proe": 2.48,
     "proe_label": "average",
-    "proe_plays": 664,
-    "proe_rel": 2.45
+    "proe_plays": 803,
+    "proe_rel": 3.35
    }
   },
   "NE": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 32,
-     "n15": 9,
-     "n20": 4,
-     "rate10": 0.1115,
-     "rate15": 0.0314,
-     "rate20": 0.0139,
-     "runs": 287
+     "n10": 37,
+     "n15": 11,
+     "n20": 5,
+     "rate10": 0.1098,
+     "rate15": 0.0326,
+     "rate20": 0.0148,
+     "runs": 337
     },
-    "pass_plays": 381,
-    "rush_plays": 287
+    "pass_plays": 452,
+    "rush_plays": 337
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 32.62,
+    "pace": 32.9,
     "pace_label": "average",
-    "pace_plays": 234,
-    "pace_rel": 0.49,
-    "proe": 0.32,
+    "pace_plays": 286,
+    "pace_rel": 0.73,
+    "proe": 0.21,
     "proe_label": "average",
-    "proe_plays": 682,
-    "proe_rel": 1.11
+    "proe_plays": 804,
+    "proe_rel": 1.09
    }
   },
   "NO": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 36,
-     "n15": 17,
+     "n10": 43,
+     "n15": 21,
      "n20": 7,
-     "rate10": 0.1121,
-     "rate15": 0.053,
-     "rate20": 0.0218,
-     "runs": 321
+     "rate10": 0.1114,
+     "rate15": 0.0544,
+     "rate20": 0.0181,
+     "runs": 386
     },
-    "pass_plays": 361,
-    "rush_plays": 321
+    "funnel": 0.0547,
+    "funnel_label": "average",
+    "funnel_rel": 0.0217,
+    "pass_epa": 0.0891,
+    "pass_plays": 426,
+    "rush_epa": 0.0344,
+    "rush_plays": 386
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 30.34,
+    "pace": 30.94,
     "pace_label": "fast",
-    "pace_plays": 255,
-    "pace_rel": -1.8,
-    "proe": 1.86,
+    "pace_plays": 296,
+    "pace_rel": -1.23,
+    "proe": 0.15,
     "proe_label": "average",
-    "proe_plays": 752,
-    "proe_rel": 2.64
+    "proe_plays": 879,
+    "proe_rel": 1.03
    }
   },
   "NYG": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 35,
-     "n15": 23,
-     "n20": 13,
-     "rate10": 0.1211,
-     "rate15": 0.0796,
-     "rate20": 0.045,
-     "runs": 289
+     "n10": 41,
+     "n15": 26,
+     "n20": 15,
+     "rate10": 0.1192,
+     "rate15": 0.0756,
+     "rate20": 0.0436,
+     "runs": 344
     },
-    "pass_plays": 379,
-    "rush_plays": 289
+    "pass_plays": 437,
+    "rush_plays": 344
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 32.2,
+    "pace": 32.25,
     "pace_label": "average",
-    "pace_plays": 257,
-    "pace_rel": 0.07,
-    "proe": -2.58,
+    "pace_plays": 311,
+    "pace_rel": 0.08,
+    "proe": -2.04,
     "proe_label": "average",
-    "proe_plays": 726,
-    "proe_rel": -1.79
+    "proe_plays": 851,
+    "proe_rel": -1.17
    }
   },
   "NYJ": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 40,
+     "n10": 41,
      "n15": 11,
      "n20": 7,
-     "rate10": 0.114,
-     "rate15": 0.0313,
-     "rate20": 0.0199,
-     "runs": 351
+     "rate10": 0.1108,
+     "rate15": 0.0297,
+     "rate20": 0.0189,
+     "runs": 370
     },
-    "funnel": 0.0587,
+    "funnel": 0.0679,
     "funnel_label": "average",
-    "funnel_rel": 0.0334,
-    "pass_epa": 0.0745,
-    "pass_plays": 387,
-    "rush_epa": 0.0158,
-    "rush_plays": 351
+    "funnel_rel": 0.0349,
+    "pass_epa": 0.0744,
+    "pass_plays": 428,
+    "rush_epa": 0.0065,
+    "rush_plays": 370
    },
-   "games": 12,
+   "games": 13,
    "off": {
-    "pace": 33.29,
+    "pace": 32.93,
     "pace_label": "average",
-    "pace_plays": 300,
-    "pace_rel": 1.15,
-    "proe": -3.51,
+    "pace_plays": 332,
+    "pace_rel": 0.76,
+    "proe": -3.75,
     "proe_label": "average",
-    "proe_plays": 726,
-    "proe_rel": -2.73
+    "proe_plays": 799,
+    "proe_rel": -2.88
    }
   },
   "PHI": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 34,
-     "n15": 10,
+     "n10": 42,
+     "n15": 11,
      "n20": 4,
-     "rate10": 0.1033,
-     "rate15": 0.0304,
-     "rate20": 0.0122,
-     "runs": 329
+     "rate10": 0.1022,
+     "rate15": 0.0268,
+     "rate20": 0.0097,
+     "runs": 411
     },
-    "pass_plays": 398,
-    "rush_plays": 329
+    "funnel": 0.0361,
+    "funnel_label": "average",
+    "funnel_rel": 0.0031,
+    "pass_epa": 0.0923,
+    "pass_plays": 460,
+    "rush_epa": 0.0563,
+    "rush_plays": 411
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.31,
+    "pace": 31.21,
     "pace_label": "average",
-    "pace_plays": 276,
-    "pace_rel": -0.83,
-    "proe": -2.16,
+    "pace_plays": 302,
+    "pace_rel": -0.96,
+    "proe": -1.74,
     "proe_label": "average",
-    "proe_plays": 676,
-    "proe_rel": -1.37
+    "proe_plays": 774,
+    "proe_rel": -0.87
    }
   },
   "PIT": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 21,
-     "n15": 9,
+     "n10": 25,
+     "n15": 11,
      "n20": 7,
-     "rate10": 0.084,
-     "rate15": 0.036,
-     "rate20": 0.028,
-     "runs": 250
+     "rate10": 0.0828,
+     "rate15": 0.0364,
+     "rate20": 0.0232,
+     "runs": 302
     },
-    "pass_plays": 416,
-    "rush_plays": 250
+    "pass_plays": 484,
+    "rush_plays": 302
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace_plays": 187,
-    "proe": 0.65,
+    "pace": 32.24,
+    "pace_label": "average",
+    "pace_plays": 224,
+    "pace_rel": 0.07,
+    "proe": -0.83,
     "proe_label": "average",
-    "proe_plays": 695,
-    "proe_rel": 1.44
+    "proe_plays": 809,
+    "proe_rel": 0.04
    }
   },
   "SEA": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 20,
-     "n15": 10,
-     "n20": 3,
-     "rate10": 0.0722,
-     "rate15": 0.0361,
-     "rate20": 0.0108,
-     "runs": 277
+     "n10": 23,
+     "n15": 11,
+     "n20": 4,
+     "rate10": 0.0701,
+     "rate15": 0.0335,
+     "rate20": 0.0122,
+     "runs": 328
     },
-    "pass_plays": 370,
-    "rush_plays": 277
+    "pass_plays": 435,
+    "rush_plays": 328
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 33.25,
-    "pace_label": "average",
-    "pace_plays": 219,
-    "pace_rel": 1.11,
-    "proe": -4.87,
-    "proe_label": "average",
-    "proe_plays": 703,
-    "proe_rel": -4.08
+    "pace": 33.47,
+    "pace_label": "slow",
+    "pace_plays": 254,
+    "pace_rel": 1.3,
+    "proe": -6.28,
+    "proe_label": "run-heavy",
+    "proe_plays": 817,
+    "proe_rel": -5.4
    }
   },
   "SF": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 9,
-     "n15": 4,
-     "n20": 1,
-     "rate10": 0.0346,
-     "rate15": 0.0154,
-     "rate20": 0.0038,
-     "runs": 260
+     "n10": 12,
+     "n15": 6,
+     "n20": 2,
+     "rate10": 0.0403,
+     "rate15": 0.0201,
+     "rate20": 0.0067,
+     "runs": 298
     },
-    "pass_plays": 424,
-    "rush_plays": 260
+    "pass_plays": 497,
+    "rush_plays": 298
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 33.24,
-    "pace_label": "average",
-    "pace_plays": 245,
-    "pace_rel": 1.11,
-    "proe": 3.68,
+    "pace": 33.37,
+    "pace_label": "slow",
+    "pace_plays": 292,
+    "pace_rel": 1.2,
+    "proe": 4.12,
     "proe_label": "pass-heavy",
-    "proe_plays": 661,
-    "proe_rel": 4.46
+    "proe_plays": 788,
+    "proe_rel": 5.0
    }
   },
   "TB": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 24,
-     "n15": 11,
-     "n20": 7,
-     "rate10": 0.0976,
-     "rate15": 0.0447,
-     "rate20": 0.0285,
-     "runs": 246
+     "n10": 29,
+     "n15": 13,
+     "n20": 9,
+     "rate10": 0.1,
+     "rate15": 0.0448,
+     "rate20": 0.031,
+     "runs": 290
     },
-    "pass_plays": 383,
-    "rush_plays": 246
+    "pass_plays": 443,
+    "rush_plays": 290
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace_plays": 184,
-    "proe": -7.95,
+    "pace": 34.32,
+    "pace_label": "slow",
+    "pace_plays": 235,
+    "pace_rel": 2.15,
+    "proe": -7.26,
     "proe_label": "run-heavy",
-    "proe_plays": 721,
-    "proe_rel": -7.17
+    "proe_plays": 862,
+    "proe_rel": -6.39
    }
   },
   "TEN": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 31,
-     "n15": 15,
-     "n20": 4,
-     "rate10": 0.0972,
-     "rate15": 0.047,
-     "rate20": 0.0125,
-     "runs": 319
+     "n10": 36,
+     "n15": 17,
+     "n20": 5,
+     "rate10": 0.0976,
+     "rate15": 0.0461,
+     "rate20": 0.0136,
+     "runs": 369
     },
-    "pass_plays": 393,
-    "rush_plays": 319
+    "funnel": 0.172,
+    "funnel_label": "pass funnel",
+    "funnel_rel": 0.139,
+    "pass_epa": 0.1986,
+    "pass_plays": 459,
+    "rush_epa": 0.0266,
+    "rush_plays": 369
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace_plays": 187,
-    "proe": -3.91,
+    "pace": 30.23,
+    "pace_label": "fast",
+    "pace_plays": 225,
+    "pace_rel": -1.94,
+    "proe": -4.48,
     "proe_label": "average",
-    "proe_plays": 665,
-    "proe_rel": -3.12
+    "proe_plays": 801,
+    "proe_rel": -3.61
    }
   },
   "WAS": {
    "def": {
     "expl_run": {
      "computed_from_pbp": true,
-     "n10": 24,
-     "n15": 8,
+     "n10": 25,
+     "n15": 9,
      "n20": 3,
-     "rate10": 0.0866,
-     "rate15": 0.0289,
-     "rate20": 0.0108,
-     "runs": 277
+     "rate10": 0.0725,
+     "rate15": 0.0261,
+     "rate20": 0.0087,
+     "runs": 345
     },
-    "pass_plays": 420,
-    "rush_plays": 277
+    "pass_plays": 498,
+    "rush_plays": 345
    },
-   "games": 11,
+   "games": 13,
    "off": {
-    "pace": 31.39,
+    "pace": 31.53,
     "pace_label": "average",
-    "pace_plays": 234,
-    "pace_rel": -0.75,
-    "proe": 0.79,
+    "pace_plays": 267,
+    "pace_rel": -0.64,
+    "proe": 0.12,
     "proe_label": "average",
-    "proe_plays": 703,
-    "proe_rel": 1.57
+    "proe_plays": 812,
+    "proe_rel": 0.99
    }
   }
  }
