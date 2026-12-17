@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build-redzone.py -> grading/data/redzone_2025.json
+"""build-redzone.py -> grading/data/redzone_<season>.json
 
 RED-ZONE OPPORTUNITY SHARE, per player.
 
@@ -49,6 +49,16 @@ SEASON = int(sys.argv[4]) if len(sys.argv) > 4 else 2025
 MIN_RZ_OPP = 5     # to emit a red-zone share at all
 MIN_I10_OPP = 3    # to emit an inside-10 share
 MIN_TEAM_OPP = 20  # a team below this had no meaningful red-zone sample
+# Row 23 (Dec 16, 2026): the goal-line split is a share of the TEAM's inside-5
+# carries in the games where both backs touched the ball. Below this many team
+# carries the share is a ratio of two small numbers, so only counts are emitted.
+MIN_GL_TEAM = 8
+
+# Row 22 (Dec 16, 2026): a drive "reaches the red zone" when any snap of it is
+# run from the opponent's 20 or closer. These play types are not snaps of the
+# drive (a PAT sits at the 15 after every touchdown and would count every
+# scoring drive as a red-zone trip), so they never mark a drive.
+NOT_A_SNAP = {"kickoff", "punt", "extra_point", ""}
 
 SUFFIX = {"jr", "sr", "ii", "iii", "iv", "v"}
 
@@ -88,18 +98,36 @@ def main():
     team_tgt = defaultdict(int); team_i10_tgt = defaultdict(int)
     team_car = defaultdict(int); team_i10_car = defaultdict(int)
     teams = {}; dropped = 0
+    # Row 22: red-zone drives and games played, per offense.
+    team_games = defaultdict(set); rz_drives = defaultdict(set)
+    # Row 23: touches and inside-5 carries per (game, offense, player).
+    touch_g = defaultdict(int); i5_car_g = defaultdict(int)
+    team_i5_car_g = defaultdict(int); car_total = defaultdict(int)
 
     opener = gzip.open if PBP.endswith(".gz") else open
     with opener(PBP, "rt", newline="") as f:
         for row in csv.DictReader(f):
             if row.get("season_type") != "REG":
                 continue
+            gid = row.get("game_id") or ""
+            off = row.get("posteam") or ""
+            if gid and off:
+                team_games[off].add(gid)
+                # Every touch, any field position: row 23's "both backs had a
+                # touch" test runs on the whole game, not only the red zone.
+                if (row.get("rush_attempt") or "0") == "1" and row.get("rusher_player_id"):
+                    touch_g[(gid, off, row["rusher_player_id"])] += 1
+                    car_total[row["rusher_player_id"]] += 1
+                elif (row.get("complete_pass") or "0") == "1" and row.get("receiver_player_id"):
+                    touch_g[(gid, off, row["receiver_player_id"])] += 1
             try:
                 yl = float(row.get("yardline_100") or "")
             except ValueError:
                 continue
             if yl > 20:
                 continue
+            if gid and off and (row.get("play_type") or "") not in NOT_A_SNAP:
+                rz_drives[off].add((gid, row.get("fixed_drive") or row.get("drive") or ""))
             # Two-point plays are a separate game state with its own play-calling
             # and would inflate a goal-line share with plays that are not downs.
             if (row.get("two_point_attempt") or "0") == "1":
@@ -125,7 +153,10 @@ def main():
                 teams[rid] = pos
                 car[rid] += 1; team_car[pos] += 1
                 if yl <= 10: i10_car[rid] += 1; team_i10_car[pos] += 1
-                if yl <= 5:  i5_car[rid] += 1
+                if yl <= 5:
+                    i5_car[rid] += 1
+                    i5_car_g[(gid, pos, rid)] += 1
+                    team_i5_car_g[(gid, pos)] += 1
 
     def share(n, d):
         return round(n / d, 4) if d and d >= MIN_TEAM_OPP else None
@@ -163,6 +194,37 @@ def main():
         if rz_opp >= MIN_RZ_OPP:
             players[norm(disp)] = row
 
+    # Row 23: the goal-line split in games where BOTH backs touched the ball.
+    # The partner is the teammate running back with the most carries. For the
+    # lead back that is his No. 2 and for the No. 2 it is the lead, so both
+    # backs of a shared backfield are measured over the same set of games.
+    rb_by_team = defaultdict(list)
+    for pid, t in teams.items():
+        hit = id_names.get(pid)
+        if hit and hit[1] == "RB":
+            rb_by_team[t].append(pid)
+    for t, rbs in rb_by_team.items():
+        for pid in rbs:
+            key = norm(id_names[pid][0])
+            if key not in players:
+                continue
+            mates = sorted((m for m in rbs if m != pid), key=lambda m: -car_total[m])
+            if not mates:
+                continue
+            mate = mates[0]
+            games = sorted(g for g in team_games[t]
+                           if touch_g.get((g, t, pid), 0) > 0 and touch_g.get((g, t, mate), 0) > 0)
+            if not games:
+                continue
+            his = sum(i5_car_g.get((g, t, pid), 0) for g in games)
+            theirs = sum(i5_car_g.get((g, t, mate), 0) for g in games)
+            team_n = sum(team_i5_car_g.get((g, t), 0) for g in games)
+            gl = {"partner": id_names[mate][0], "games": len(games),
+                  "i5_car": his, "partner_i5_car": theirs, "team_i5_car": team_n}
+            if team_n >= MIN_GL_TEAM:
+                gl["i5_car_sh"] = round(his / team_n, 4)
+            players[key]["gl_split"] = gl
+
     out = {
         "_meta": {
             "season": SEASON,
@@ -173,20 +235,33 @@ def main():
                 "min_player_rz_opp": MIN_RZ_OPP,
                 "min_player_i10_opp": MIN_I10_OPP,
                 "min_team_opp": MIN_TEAM_OPP,
+                "min_gl_team_i5_car": MIN_GL_TEAM,
                 "note": "a share is emitted only when the player AND his team clear the gate. A count with no share means the sample is too thin to express as a rate — that absence is information, not a gap",
             },
             "hierarchy_rank": "1 — opportunity, and specifically the scoring-equity half of it that Lens 1 requires be tracked separately from snap share",
-            "not_a_projection": "Red-zone usage is among the most coaching-dependent things in football. A new OC can reassign a goal-line role in one week, so this describes 2025 deployment and is superseded by any dated role note.",
+            "not_a_projection": "Red-zone usage is among the most coaching-dependent things in football. A new OC can reassign a goal-line role in one week, so this describes the season's deployment to date and is superseded by any dated role note.",
             "counts": {},
+            "rz_drives": "a drive counts once when any snap of it (run, pass, field goal, kneel, spike or a penalty-wiped snap) starts at the opponent's 20 or closer; per game = drives / games played; rank 1 = most",
+            "gl_split": "running backs only: inside-5 carries in the games where he AND his team's other leading back each had a touch (a carry or a catch). The share prints only when the team had min_gl_team_i5_car inside-5 carries in those games",
         },
         "teams": {},
         "players": players,
     }
-    for t in sorted(team_tgt):
+    # Every offense that played, not only those with a red-zone target: a team
+    # that never threw inside the 20 still has a trips rank (it is the bottom).
+    for t in sorted(set(team_tgt) | set(team_car) | set(team_games)):
+        g = len(team_games[t])
         out["teams"][t] = {
             "rz_tgt": team_tgt[t], "rz_car": team_car[t],
             "i10_tgt": team_i10_tgt[t], "i10_car": team_i10_car[t],
+            "games": g, "rz_drives": len(rz_drives[t]),
+            "rz_drives_pg": round(len(rz_drives[t]) / g, 2) if g else None,
         }
+    # Rank 1 = reaches the red zone most often a game. Ties share a rank.
+    pg = sorted((v["rz_drives_pg"] for v in out["teams"].values() if v["rz_drives_pg"] is not None), reverse=True)
+    for v in out["teams"].values():
+        if v["rz_drives_pg"] is not None:
+            v["rz_drives_rank"] = pg.index(v["rz_drives_pg"]) + 1
     out["_meta"]["counts"] = {
         "players": len(players),
         "dropped_no_display_name": dropped,
@@ -194,7 +269,8 @@ def main():
         "with_rz_tgt_sh": sum(1 for p in players.values() if p.get("rz_tgt_sh") is not None),
         "with_rz_car_sh": sum(1 for p in players.values() if p.get("rz_car_sh") is not None),
     }
-    with open(OUT, "w") as f:
+    # newline="\n": LF on every machine, so a Windows rebuild is not a diff.
+    with open(OUT, "w", newline="\n") as f:
         json.dump(out, f, indent=1, sort_keys=True)
     print(f"wrote {OUT}: {len(players)} players, {len(out['teams'])} teams, {dropped} dropped without a resolvable name")
     top = sorted((p for p in players.items() if p[1].get("rz_tgt_sh")), key=lambda kv: -kv[1]["rz_tgt_sh"])[:8]

@@ -274,7 +274,8 @@ ok("the volume builder documents the games-played denominator",
     // that every nflverse SEASON-RELEASE builder sits inside the full-pass
     // branch and none of them runs on the live-only path.
     const NFLVERSE_BUILDERS = ["build-snap-trajectory.py", "build-qb-profile.py",
-      "build-gamelogs.py", "build-volume-current.py", "build-teamtrends.py"];
+      "build-gamelogs.py", "build-volume-current.py", "build-teamtrends.py",
+      "build-redzone.py"];
     // \u26a0\u26a0 EXTRACT THE BRANCH BODIES, NOT A SLICE UP TO A LATER STEP. A
     // slice bounded by the next step name measures POSITION IN THE FILE; a step
     // moved out of the if/else but still above that name passes it. Both

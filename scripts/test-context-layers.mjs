@@ -28,7 +28,7 @@ import path from "path";
 const repoRoot = process.cwd();
 const rd = f => JSON.parse(readFileSync(path.join(repoRoot, f), "utf8"));
 const NGS = rd("grading/data/ngs_receiving_2025.json");
-const RZ = rd("grading/data/redzone_2025.json");
+const RZ = rd("grading/data/redzone_2026.json");
 const AV = rd("grading/data/availability_2026.json");
 const ARC = rd("grading/data/career_arc_2026.json");
 const VAC = rd("grading/data/vacated_2026.json");

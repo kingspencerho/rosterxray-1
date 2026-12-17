@@ -185,11 +185,22 @@ else
   # three of which CLAUDE.md Section 4 has specified since July with no data
   # behind them. It sits INSIDE the full-pass branch because it is an nflverse
   # season release and does not change between Monday night and the weekend.
-  echo "6/9  team trends: pass rate, pace, defensive funnel"
+  echo "6/9  team trends and red zone: pass rate, pace, defensive funnel, red-zone trips"
   if fetch "$BASE/pbp/play_by_play_$SEASON.csv.gz" "$TMP/pbp.csv.gz"; then
     got_any=1
     python3 "$ROOT/scripts/build-teamtrends.py" --pbp "$TMP/pbp.csv.gz" \
       --season "$SEASON" --out "$ROOT/grading/data/teamtrends_$SEASON.json" || fail=1
+    # Red-zone shares, team red-zone trips a game (app list row 22) and the
+    # goal-line split in shared backfields (row 23), from the SAME pbp file.
+    # Added Dec 16 2026: until then this builder ran by hand for 2025 only, so
+    # the card's red-zone section showed last season in December. It needs the
+    # weekly stats file from step 3 for display names; without it, skip.
+    if [ -s "$TMP/week.csv" ]; then
+      python3 "$ROOT/scripts/build-redzone.py" "$TMP/pbp.csv.gz" "$TMP/week.csv" \
+        "$ROOT/grading/data/redzone_$SEASON.json" "$SEASON" || fail=1
+    else
+      echo "  red zone skipped - no weekly stats file"; fail=1
+    fi
   else
     echo "  skipped - placeholder left untouched"; fail=1
   fi
