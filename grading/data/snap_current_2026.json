@@ -9,7 +9,7 @@
 "hierarchy_rank": "2 - opportunity. Current season, so it OUTRANKS the 2025 layers.",
 "is_not": "NOT route share. Route share counts pass plays only; this counts every offensive snap. routes_2025 measures the two at r=0.957 - very close, not equal. Never quote this as a route number.",
 "keyed_by": "canonical display name from player_ids.json, resolved via pfr_player_id. The feed's own spelling never reaches the output.",
-"players": 639,
+"players": 648,
 "season": 2026,
 "source": "nflverse snap_counts",
 "unresolved_names": 4,
@@ -22,9 +22,10 @@
 9,
 12,
 14,
-15
+15,
+16
 ],
-"weeks_covered": 15,
+"weeks_covered": 16,
 "weeks_missing_teams": {
 "5": [
 "CAR",
@@ -88,12 +89,12 @@
 },
 "players": {
 "aaron jones": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033293",
-"last_pct": 0.61,
+"last_pct": 0.55,
 "pos": "RB",
-"snap_pct": 0.531,
-"snaps": 483,
+"snap_pct": 0.533,
+"snaps": 519,
 "team": "MIN",
 "weeks": [
 {
@@ -165,6 +166,11 @@
 "pct": 0.61,
 "snaps": 43,
 "week": 15
+},
+{
+"pct": 0.55,
+"snaps": 36,
+"week": 16
 }
 ]
 },
@@ -230,12 +236,12 @@
 ]
 },
 "adam prentice": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036727",
-"last_pct": 0.16,
+"last_pct": 0.1,
 "pos": "FB",
-"snap_pct": 0.148,
-"snaps": 137,
+"snap_pct": 0.145,
+"snaps": 144,
 "team": "DEN",
 "weeks": [
 {
@@ -307,16 +313,21 @@
 "pct": 0.16,
 "snaps": 10,
 "week": 15
+},
+{
+"pct": 0.1,
+"snaps": 7,
+"week": 16
 }
 ]
 },
 "adam trautman": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036422",
-"last_pct": 0.48,
+"last_pct": 0.49,
 "pos": "TE",
-"snap_pct": 0.532,
-"snaps": 488,
+"snap_pct": 0.529,
+"snaps": 523,
 "team": "DEN",
 "weeks": [
 {
@@ -388,16 +399,21 @@
 "pct": 0.48,
 "snaps": 30,
 "week": 15
+},
+{
+"pct": 0.49,
+"snaps": 35,
+"week": 16
 }
 ]
 },
 "adonai mitchell": {
-"gp": 10,
+"gp": 11,
 "id": "00-0039890",
-"last_pct": 0.54,
+"last_pct": 0.63,
 "pos": "WR",
-"snap_pct": 0.697,
-"snaps": 462,
+"snap_pct": 0.691,
+"snaps": 514,
 "team": "NYJ",
 "weeks": [
 {
@@ -449,6 +465,11 @@
 "pct": 0.54,
 "snaps": 38,
 "week": 15
+},
+{
+"pct": 0.63,
+"snaps": 52,
+"week": 16
 }
 ]
 },
@@ -469,12 +490,12 @@
 ]
 },
 "aj barner": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039793",
-"last_pct": 0.95,
+"last_pct": 0.89,
 "pos": "TE",
-"snap_pct": 0.877,
-"snaps": 784,
+"snap_pct": 0.878,
+"snaps": 839,
 "team": "SEA",
 "weeks": [
 {
@@ -546,6 +567,11 @@
 "pct": 0.95,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.89,
+"snaps": 55,
+"week": 16
 }
 ]
 },
@@ -581,12 +607,12 @@
 ]
 },
 "aj dillon": {
-"gp": 5,
+"gp": 6,
 "id": "00-0036265",
-"last_pct": 0.15,
+"last_pct": 0.63,
 "pos": "RB",
-"snap_pct": 0.124,
-"snaps": 42,
+"snap_pct": 0.208,
+"snaps": 79,
 "team": "PHI",
 "weeks": [
 {
@@ -613,6 +639,27 @@
 "pct": 0.15,
 "snaps": 8,
 "week": 13
+},
+{
+"pct": 0.63,
+"snaps": 37,
+"week": 16
+}
+]
+},
+"aj henning": {
+"gp": 1,
+"id": "00-0040302",
+"last_pct": 0.06,
+"pos": "WR",
+"snap_pct": 0.06,
+"snaps": 4,
+"team": "MIA",
+"weeks": [
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
@@ -710,12 +757,12 @@
 ]
 },
 "alvin kamara": {
-"gp": 13,
+"gp": 14,
 "id": "00-0033906",
-"last_pct": 0.22,
+"last_pct": 0.06,
 "pos": "RB",
-"snap_pct": 0.268,
-"snaps": 234,
+"snap_pct": 0.253,
+"snaps": 238,
 "team": "NO",
 "weeks": [
 {
@@ -782,6 +829,11 @@
 "pct": 0.22,
 "snaps": 15,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
@@ -807,12 +859,12 @@
 ]
 },
 "ameer abdullah": {
-"gp": 10,
+"gp": 11,
 "id": "00-0032104",
 "last_pct": 0.02,
 "pos": "RB",
-"snap_pct": 0.144,
-"snaps": 88,
+"snap_pct": 0.133,
+"snaps": 89,
 "team": "JAX",
 "weeks": [
 {
@@ -884,16 +936,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.02,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "amon ra st brown": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036963",
-"last_pct": 0.42,
+"last_pct": 0.76,
 "pos": "WR",
-"snap_pct": 0.794,
-"snaps": 743,
+"snap_pct": 0.791,
+"snaps": 795,
 "team": "DET",
 "weeks": [
 {
@@ -965,16 +1022,21 @@
 "pct": 0.42,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.76,
+"snaps": 52,
+"week": 16
 }
 ]
 },
 "andrei iosivas": {
-"gp": 6,
+"gp": 7,
 "id": "00-0038619",
-"last_pct": 0.38,
+"last_pct": 0.43,
 "pos": "WR",
-"snap_pct": 0.537,
-"snaps": 212,
+"snap_pct": 0.521,
+"snaps": 238,
 "team": "CIN",
 "weeks": [
 {
@@ -1006,16 +1068,21 @@
 "pct": 0.38,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.43,
+"snaps": 26,
+"week": 16
 }
 ]
 },
 "andrew armstrong": {
-"gp": 10,
+"gp": 11,
 "id": "00-0040298",
-"last_pct": 0.14,
+"last_pct": 0.12,
 "pos": "WR",
-"snap_pct": 0.305,
-"snaps": 193,
+"snap_pct": 0.288,
+"snaps": 201,
 "team": "KC",
 "weeks": [
 {
@@ -1067,16 +1134,21 @@
 "pct": 0.14,
 "snaps": 9,
 "week": 15
+},
+{
+"pct": 0.12,
+"snaps": 8,
+"week": 16
 }
 ]
 },
 "andrew beck": {
-"gp": 12,
+"gp": 13,
 "id": "00-0034959",
-"last_pct": 0.1,
+"last_pct": 0.06,
 "pos": "FB",
 "snap_pct": 0.06,
-"snaps": 47,
+"snaps": 52,
 "team": "NYJ",
 "weeks": [
 {
@@ -1148,16 +1220,21 @@
 "pct": 0.1,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 5,
+"week": 16
 }
 ]
 },
 "andrew ogletree": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037292",
-"last_pct": 0.33,
+"last_pct": 0.21,
 "pos": "TE",
-"snap_pct": 0.326,
-"snaps": 275,
+"snap_pct": 0.318,
+"snaps": 289,
 "team": "IND",
 "weeks": [
 {
@@ -1224,6 +1301,11 @@
 "pct": 0.33,
 "snaps": 26,
 "week": 14
+},
+{
+"pct": 0.21,
+"snaps": 14,
+"week": 16
 }
 ]
 },
@@ -1259,12 +1341,12 @@
 ]
 },
 "anthony gould": {
-"gp": 7,
+"gp": 8,
 "id": "00-0039816",
-"last_pct": 0.74,
+"last_pct": 0.69,
 "pos": "WR",
-"snap_pct": 0.444,
-"snaps": 194,
+"snap_pct": 0.475,
+"snaps": 241,
 "team": "IND",
 "weeks": [
 {
@@ -1321,16 +1403,21 @@
 "pct": 0.74,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.69,
+"snaps": 47,
+"week": 16
 }
 ]
 },
 "anthony richardson": {
-"gp": 5,
+"gp": 6,
 "id": "00-0039164",
-"last_pct": 1.0,
+"last_pct": 0.93,
 "pos": "QB",
-"snap_pct": 0.654,
-"snaps": 219,
+"snap_pct": 0.7,
+"snaps": 282,
 "team": "IND",
 "weeks": [
 {
@@ -1357,6 +1444,11 @@
 "pct": 1.0,
 "snaps": 61,
 "week": 15
+},
+{
+"pct": 0.93,
+"snaps": 63,
+"week": 16
 }
 ]
 },
@@ -1428,16 +1520,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "antonio williams": {
-"gp": 12,
+"gp": 13,
 "id": "00-0041040",
-"last_pct": 0.44,
+"last_pct": 0.79,
 "pos": "WR",
-"snap_pct": 0.652,
-"snaps": 504,
+"snap_pct": 0.662,
+"snaps": 550,
 "team": "WAS",
 "weeks": [
 {
@@ -1499,6 +1596,27 @@
 "pct": 0.44,
 "snaps": 23,
 "week": 15
+},
+{
+"pct": 0.79,
+"snaps": 46,
+"week": 16
+}
+]
+},
+"antwane wells": {
+"gp": 1,
+"id": "00-0040438",
+"last_pct": 0.12,
+"pos": "WR",
+"snap_pct": 0.12,
+"snaps": 6,
+"team": "ATL",
+"weeks": [
+{
+"pct": 0.12,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -1524,12 +1642,12 @@
 ]
 },
 "ashton dulin": {
-"gp": 10,
+"gp": 11,
 "id": "00-0035021",
-"last_pct": 0.49,
+"last_pct": 0.51,
 "pos": "WR",
-"snap_pct": 0.297,
-"snaps": 183,
+"snap_pct": 0.316,
+"snaps": 218,
 "team": "IND",
 "weeks": [
 {
@@ -1581,16 +1699,21 @@
 "pct": 0.49,
 "snaps": 30,
 "week": 15
+},
+{
+"pct": 0.51,
+"snaps": 35,
+"week": 16
 }
 ]
 },
 "ashton jeanty": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040122",
-"last_pct": 0.73,
+"last_pct": 0.76,
 "pos": "RB",
-"snap_pct": 0.676,
-"snaps": 626,
+"snap_pct": 0.681,
+"snaps": 680,
 "team": "LV",
 "weeks": [
 {
@@ -1662,6 +1785,11 @@
 "pct": 0.73,
 "snaps": 46,
 "week": 15
+},
+{
+"pct": 0.76,
+"snaps": 54,
+"week": 16
 }
 ]
 },
@@ -1682,12 +1810,12 @@
 ]
 },
 "audric estim\u00e9": {
-"gp": 7,
+"gp": 8,
 "id": "00-0039373",
-"last_pct": 0.35,
+"last_pct": 0.45,
 "pos": "RB",
-"snap_pct": 0.404,
-"snaps": 190,
+"snap_pct": 0.41,
+"snaps": 218,
 "team": "NO",
 "weeks": [
 {
@@ -1724,16 +1852,21 @@
 "pct": 0.35,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.45,
+"snaps": 28,
+"week": 16
 }
 ]
 },
 "austin ekeler": {
-"gp": 11,
+"gp": 12,
 "id": "00-0033699",
 "last_pct": 0.31,
 "pos": "RB",
-"snap_pct": 0.297,
-"snaps": 201,
+"snap_pct": 0.298,
+"snaps": 219,
 "team": "WAS",
 "weeks": [
 {
@@ -1790,6 +1923,11 @@
 "pct": 0.31,
 "snaps": 16,
 "week": 15
+},
+{
+"pct": 0.31,
+"snaps": 18,
+"week": 16
 }
 ]
 },
@@ -1896,12 +2034,12 @@
 ]
 },
 "baker mayfield": {
-"gp": 11,
+"gp": 12,
 "id": "00-0034855",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.985,
-"snaps": 728,
+"snap_pct": 0.987,
+"snaps": 800,
 "team": "TB",
 "weeks": [
 {
@@ -1958,6 +2096,11 @@
 "pct": 1.0,
 "snaps": 69,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 72,
+"week": 16
 }
 ]
 },
@@ -2029,6 +2172,11 @@
 "pct": 0.35,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -2099,12 +2247,12 @@
 ]
 },
 "bauer sharp": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041094",
-"last_pct": 0.16,
+"last_pct": 0.35,
 "pos": "TE",
-"snap_pct": 0.136,
-"snaps": 128,
+"snap_pct": 0.151,
+"snaps": 153,
 "team": "TB",
 "weeks": [
 {
@@ -2176,6 +2324,11 @@
 "pct": 0.16,
 "snaps": 11,
 "week": 15
+},
+{
+"pct": 0.35,
+"snaps": 25,
+"week": 16
 }
 ]
 },
@@ -2211,28 +2364,33 @@
 ]
 },
 "behren morton": {
-"gp": 1,
+"gp": 2,
 "id": "00-0041123",
-"last_pct": 0.05,
+"last_pct": 0.21,
 "pos": "QB",
-"snap_pct": 0.05,
-"snaps": 3,
+"snap_pct": 0.13,
+"snaps": 10,
 "team": "NE",
 "weeks": [
 {
 "pct": 0.05,
 "snaps": 3,
 "week": 12
+},
+{
+"pct": 0.21,
+"snaps": 7,
+"week": 16
 }
 ]
 },
 "ben sinnott": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039912",
-"last_pct": 0.46,
+"last_pct": 0.64,
 "pos": "TE",
-"snap_pct": 0.4,
-"snaps": 353,
+"snap_pct": 0.416,
+"snaps": 390,
 "team": "WAS",
 "weeks": [
 {
@@ -2304,6 +2462,11 @@
 "pct": 0.46,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.64,
+"snaps": 37,
+"week": 16
 }
 ]
 },
@@ -2395,12 +2558,12 @@
 ]
 },
 "ben yurosek": {
-"gp": 10,
+"gp": 11,
 "id": "00-0040509",
-"last_pct": 0.34,
+"last_pct": 0.52,
 "pos": "TE",
-"snap_pct": 0.455,
-"snaps": 298,
+"snap_pct": 0.461,
+"snaps": 332,
 "team": "MIN",
 "weeks": [
 {
@@ -2452,16 +2615,21 @@
 "pct": 0.34,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.52,
+"snaps": 34,
+"week": 16
 }
 ]
 },
 "bhayshul tuten": {
-"gp": 12,
+"gp": 13,
 "id": "00-0040719",
-"last_pct": 0.49,
+"last_pct": 0.4,
 "pos": "RB",
-"snap_pct": 0.533,
-"snaps": 414,
+"snap_pct": 0.522,
+"snaps": 439,
 "team": "JAX",
 "weeks": [
 {
@@ -2523,6 +2691,11 @@
 "pct": 0.49,
 "snaps": 34,
 "week": 15
+},
+{
+"pct": 0.4,
+"snaps": 25,
+"week": 16
 }
 ]
 },
@@ -2608,12 +2781,12 @@
 ]
 },
 "blake corum": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039738",
-"last_pct": 0.81,
+"last_pct": 0.53,
 "pos": "RB",
-"snap_pct": 0.428,
-"snaps": 408,
+"snap_pct": 0.435,
+"snaps": 441,
 "team": "LA",
 "weeks": [
 {
@@ -2685,16 +2858,21 @@
 "pct": 0.81,
 "snaps": 54,
 "week": 15
+},
+{
+"pct": 0.53,
+"snaps": 33,
+"week": 16
 }
 ]
 },
 "blake whiteheart": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038710",
-"last_pct": 0.52,
+"last_pct": 0.31,
 "pos": "TE",
-"snap_pct": 0.382,
-"snaps": 346,
+"snap_pct": 0.377,
+"snaps": 367,
 "team": "CLE",
 "weeks": [
 {
@@ -2766,16 +2944,21 @@
 "pct": 0.52,
 "snaps": 31,
 "week": 15
+},
+{
+"pct": 0.31,
+"snaps": 21,
+"week": 16
 }
 ]
 },
 "bo melton": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037091",
-"last_pct": 0.3,
+"last_pct": 0.16,
 "pos": "WR",
-"snap_pct": 0.275,
-"snaps": 227,
+"snap_pct": 0.266,
+"snaps": 237,
 "team": "GB",
 "weeks": [
 {
@@ -2847,16 +3030,21 @@
 "pct": 0.3,
 "snaps": 22,
 "week": 15
+},
+{
+"pct": 0.16,
+"snaps": 10,
+"week": 16
 }
 ]
 },
 "bo nix": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039732",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.987,
-"snaps": 898,
+"snap_pct": 0.988,
+"snaps": 969,
 "team": "DEN",
 "weeks": [
 {
@@ -2928,16 +3116,21 @@
 "pct": 1.0,
 "snaps": 63,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 71,
+"week": 16
 }
 ]
 },
 "brady russell": {
-"gp": 13,
+"gp": 14,
 "id": "00-0038488",
 "last_pct": 0.02,
 "pos": "FB",
-"snap_pct": 0.177,
-"snaps": 144,
+"snap_pct": 0.166,
+"snaps": 145,
 "team": "SEA",
 "weeks": [
 {
@@ -3009,16 +3202,21 @@
 "pct": 0.02,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.02,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "braelon allen": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039794",
-"last_pct": 0.61,
+"last_pct": 0.39,
 "pos": "RB",
-"snap_pct": 0.623,
-"snaps": 537,
+"snap_pct": 0.607,
+"snaps": 569,
 "team": "NYJ",
 "weeks": [
 {
@@ -3090,16 +3288,21 @@
 "pct": 0.61,
 "snaps": 43,
 "week": 15
+},
+{
+"pct": 0.39,
+"snaps": 32,
+"week": 16
 }
 ]
 },
 "brandin cooks": {
-"gp": 5,
+"gp": 6,
 "id": "00-0031236",
-"last_pct": 0.44,
+"last_pct": 0.25,
 "pos": "WR",
-"snap_pct": 0.432,
-"snaps": 141,
+"snap_pct": 0.402,
+"snaps": 155,
 "team": "SF",
 "weeks": [
 {
@@ -3126,6 +3329,11 @@
 "pct": 0.44,
 "snaps": 32,
 "week": 9
+},
+{
+"pct": 0.25,
+"snaps": 14,
+"week": 16
 }
 ]
 },
@@ -3331,16 +3539,21 @@
 "pct": 0.08,
 "snaps": 6,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "breece hall": {
-"gp": 9,
+"gp": 10,
 "id": "00-0038120",
-"last_pct": 0.39,
+"last_pct": 0.6,
 "pos": "RB",
-"snap_pct": 0.504,
-"snaps": 305,
+"snap_pct": 0.514,
+"snaps": 354,
 "team": "NYJ",
 "weeks": [
 {
@@ -3387,6 +3600,11 @@
 "pct": 0.39,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 49,
+"week": 16
 }
 ]
 },
@@ -3438,12 +3656,12 @@
 ]
 },
 "brenton strange": {
-"gp": 13,
+"gp": 14,
 "id": "00-0038935",
-"last_pct": 0.78,
+"last_pct": 0.68,
 "pos": "TE",
-"snap_pct": 0.743,
-"snaps": 620,
+"snap_pct": 0.739,
+"snaps": 663,
 "team": "JAX",
 "weeks": [
 {
@@ -3510,16 +3728,21 @@
 "pct": 0.78,
 "snaps": 54,
 "week": 15
+},
+{
+"pct": 0.68,
+"snaps": 43,
+"week": 16
 }
 ]
 },
 "brevin jordan": {
-"gp": 6,
+"gp": 7,
 "id": "00-0036556",
-"last_pct": 0.08,
+"last_pct": 0.12,
 "pos": "TE",
-"snap_pct": 0.088,
-"snaps": 34,
+"snap_pct": 0.093,
+"snaps": 42,
 "team": "HOU",
 "weeks": [
 {
@@ -3556,16 +3779,21 @@
 "pct": 0.08,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.12,
+"snaps": 8,
+"week": 16
 }
 ]
 },
 "brevyn spann ford": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039530",
-"last_pct": 0.83,
+"last_pct": 0.9,
 "pos": "TE",
-"snap_pct": 0.569,
-"snaps": 549,
+"snap_pct": 0.591,
+"snaps": 611,
 "team": "DAL",
 "weeks": [
 {
@@ -3637,16 +3865,21 @@
 "pct": 0.83,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 62,
+"week": 16
 }
 ]
 },
 "brian robinson": {
-"gp": 7,
+"gp": 8,
 "id": "00-0037746",
-"last_pct": 0.27,
+"last_pct": 0.45,
 "pos": "RB",
-"snap_pct": 0.299,
-"snaps": 136,
+"snap_pct": 0.318,
+"snaps": 158,
 "team": "ATL",
 "weeks": [
 {
@@ -3683,16 +3916,21 @@
 "pct": 0.27,
 "snaps": 21,
 "week": 15
+},
+{
+"pct": 0.45,
+"snaps": 22,
+"week": 16
 }
 ]
 },
 "brian thomas": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039893",
-"last_pct": 0.42,
+"last_pct": 0.59,
 "pos": "WR",
-"snap_pct": 0.481,
-"snaps": 430,
+"snap_pct": 0.488,
+"snaps": 467,
 "team": "JAX",
 "weeks": [
 {
@@ -3764,16 +4002,21 @@
 "pct": 0.42,
 "snaps": 29,
 "week": 15
+},
+{
+"pct": 0.59,
+"snaps": 37,
+"week": 16
 }
 ]
 },
 "britain covey": {
-"gp": 5,
+"gp": 6,
 "id": "00-0037132",
-"last_pct": 0.08,
+"last_pct": 0.05,
 "pos": "WR",
-"snap_pct": 0.088,
-"snaps": 22,
+"snap_pct": 0.082,
+"snaps": 25,
 "team": "PHI",
 "weeks": [
 {
@@ -3835,6 +4078,11 @@
 "pct": 0.08,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.05,
+"snaps": 3,
+"week": 16
 }
 ]
 },
@@ -3865,12 +4113,12 @@
 ]
 },
 "brock bowers": {
-"gp": 10,
+"gp": 11,
 "id": "00-0039338",
-"last_pct": 0.83,
+"last_pct": 0.87,
 "pos": "TE",
-"snap_pct": 0.753,
-"snaps": 499,
+"snap_pct": 0.764,
+"snaps": 561,
 "team": "LV",
 "weeks": [
 {
@@ -3922,16 +4170,21 @@
 "pct": 0.83,
 "snaps": 52,
 "week": 15
+},
+{
+"pct": 0.87,
+"snaps": 62,
+"week": 16
 }
 ]
 },
 "brock purdy": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037834",
-"last_pct": 0.92,
+"last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.968,
-"snaps": 793,
+"snap_pct": 0.97,
+"snaps": 849,
 "team": "SF",
 "weeks": [
 {
@@ -3998,16 +4251,21 @@
 "pct": 0.92,
 "snaps": 66,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 56,
+"week": 16
 }
 ]
 },
 "brock wright": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036754",
-"last_pct": 0.79,
+"last_pct": 0.44,
 "pos": "TE",
-"snap_pct": 0.564,
-"snaps": 520,
+"snap_pct": 0.555,
+"snaps": 550,
 "team": "DET",
 "weeks": [
 {
@@ -4079,6 +4337,11 @@
 "pct": 0.79,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.44,
+"snaps": 30,
+"week": 16
 }
 ]
 },
@@ -4154,12 +4417,12 @@
 ]
 },
 "bryce young": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039150",
-"last_pct": 0.89,
+"last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.964,
-"snaps": 936,
+"snap_pct": 0.967,
+"snaps": 1014,
 "team": "CAR",
 "weeks": [
 {
@@ -4231,16 +4494,21 @@
 "pct": 0.89,
 "snaps": 64,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 78,
+"week": 16
 }
 ]
 },
 "brycen tremayne": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038840",
 "last_pct": 0.32,
 "pos": "WR",
-"snap_pct": 0.339,
-"snaps": 338,
+"snap_pct": 0.338,
+"snaps": 363,
 "team": "CAR",
 "weeks": [
 {
@@ -4312,6 +4580,11 @@
 "pct": 0.32,
 "snaps": 23,
 "week": 15
+},
+{
+"pct": 0.32,
+"snaps": 25,
+"week": 16
 }
 ]
 },
@@ -4392,12 +4665,12 @@
 ]
 },
 "cade klubnik": {
-"gp": 2,
+"gp": 3,
 "id": "00-0041056",
-"last_pct": 0.06,
+"last_pct": 0.88,
 "pos": "QB",
-"snap_pct": 0.29,
-"snaps": 41,
+"snap_pct": 0.487,
+"snaps": 113,
 "team": "NYJ",
 "weeks": [
 {
@@ -4409,16 +4682,21 @@
 "pct": 0.06,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.88,
+"snaps": 72,
+"week": 16
 }
 ]
 },
 "cade otton": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038129",
 "last_pct": 0.97,
 "pos": "TE",
-"snap_pct": 0.936,
-"snaps": 886,
+"snap_pct": 0.938,
+"snaps": 956,
 "team": "TB",
 "weeks": [
 {
@@ -4490,16 +4768,21 @@
 "pct": 0.97,
 "snaps": 67,
 "week": 15
+},
+{
+"pct": 0.97,
+"snaps": 70,
+"week": 16
 }
 ]
 },
 "cade stover": {
-"gp": 9,
+"gp": 10,
 "id": "00-0039359",
-"last_pct": 0.1,
+"last_pct": 0.18,
 "pos": "TE",
-"snap_pct": 0.219,
-"snaps": 124,
+"snap_pct": 0.215,
+"snaps": 136,
 "team": "HOU",
 "weeks": [
 {
@@ -4566,16 +4849,21 @@
 "pct": 0.1,
 "snaps": 6,
 "week": 15
+},
+{
+"pct": 0.18,
+"snaps": 12,
+"week": 16
 }
 ]
 },
 "caleb douglas": {
-"gp": 11,
+"gp": 12,
 "id": "00-0041523",
-"last_pct": 0.78,
+"last_pct": 0.83,
 "pos": "WR",
-"snap_pct": 0.774,
-"snaps": 516,
+"snap_pct": 0.778,
+"snaps": 568,
 "team": "MIA",
 "weeks": [
 {
@@ -4632,16 +4920,21 @@
 "pct": 0.78,
 "snaps": 32,
 "week": 15
+},
+{
+"pct": 0.83,
+"snaps": 52,
+"week": 16
 }
 ]
 },
 "caleb williams": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039918",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.987,
-"snaps": 747,
+"snap_pct": 0.988,
+"snaps": 817,
 "team": "CHI",
 "weeks": [
 {
@@ -4698,16 +4991,21 @@
 "pct": 1.0,
 "snaps": 71,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 70,
+"week": 16
 }
 ]
 },
 "calvin ridley": {
-"gp": 13,
+"gp": 14,
 "id": "00-0034837",
-"last_pct": 0.69,
+"last_pct": 0.87,
 "pos": "WR",
-"snap_pct": 0.444,
-"snaps": 359,
+"snap_pct": 0.474,
+"snaps": 412,
 "team": "TEN",
 "weeks": [
 {
@@ -4774,16 +5072,21 @@
 "pct": 0.69,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.87,
+"snaps": 53,
+"week": 16
 }
 ]
 },
 "cam grandy": {
-"gp": 7,
+"gp": 8,
 "id": "00-0039631",
-"last_pct": 0.11,
+"last_pct": 0.16,
 "pos": "TE",
-"snap_pct": 0.08,
-"snaps": 36,
+"snap_pct": 0.09,
+"snaps": 46,
 "team": "CIN",
 "weeks": [
 {
@@ -4820,16 +5123,21 @@
 "pct": 0.11,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.16,
+"snaps": 10,
+"week": 16
 }
 ]
 },
 "cam skattebo": {
-"gp": 12,
+"gp": 13,
 "id": "00-0040715",
-"last_pct": 0.59,
+"last_pct": 0.35,
 "pos": "RB",
-"snap_pct": 0.602,
-"snaps": 481,
+"snap_pct": 0.582,
+"snaps": 501,
 "team": "NYG",
 "weeks": [
 {
@@ -4891,16 +5199,21 @@
 "pct": 0.59,
 "snaps": 35,
 "week": 15
+},
+{
+"pct": 0.35,
+"snaps": 20,
+"week": 16
 }
 ]
 },
 "cam ward": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040676",
 "last_pct": 1.0,
 "pos": "QB",
 "snap_pct": 1.0,
-"snaps": 883,
+"snaps": 944,
 "team": "TEN",
 "weeks": [
 {
@@ -4972,6 +5285,11 @@
 "pct": 1.0,
 "snaps": 72,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 61,
+"week": 16
 }
 ]
 },
@@ -5022,12 +5340,12 @@
 ]
 },
 "cameron latu": {
-"gp": 12,
+"gp": 13,
 "id": "00-0038564",
-"last_pct": 0.03,
+"last_pct": 0.24,
 "pos": "TE",
-"snap_pct": 0.092,
-"snaps": 69,
+"snap_pct": 0.103,
+"snaps": 77,
 "team": "NE",
 "weeks": [
 {
@@ -5099,6 +5417,11 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 15
+},
+{
+"pct": 0.24,
+"snaps": 8,
+"week": 16
 }
 ]
 },
@@ -5205,12 +5528,12 @@
 ]
 },
 "carsen ryan": {
-"gp": 7,
+"gp": 8,
 "id": "00-0041131",
-"last_pct": 0.25,
+"last_pct": 0.15,
 "pos": "TE",
-"snap_pct": 0.11,
-"snaps": 49,
+"snap_pct": 0.115,
+"snaps": 59,
 "team": "CLE",
 "weeks": [
 {
@@ -5277,16 +5600,21 @@
 "pct": 0.25,
 "snaps": 15,
 "week": 15
+},
+{
+"pct": 0.15,
+"snaps": 10,
+"week": 16
 }
 ]
 },
 "carson beck": {
-"gp": 2,
+"gp": 3,
 "id": "00-0041561",
-"last_pct": 0.46,
+"last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.73,
-"snaps": 67,
+"snap_pct": 0.82,
+"snaps": 129,
 "team": "ARI",
 "weeks": [
 {
@@ -5298,6 +5626,11 @@
 "pct": 0.46,
 "snaps": 32,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 62,
+"week": 16
 }
 ]
 },
@@ -5319,6 +5652,11 @@
 "pct": 0.05,
 "snaps": 3,
 "week": 6
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -5354,12 +5692,12 @@
 ]
 },
 "carter runyon": {
-"gp": 2,
+"gp": 3,
 "id": "00-0040488",
-"last_pct": 0.11,
+"last_pct": 0.41,
 "pos": "TE",
-"snap_pct": 0.07,
-"snaps": 8,
+"snap_pct": 0.183,
+"snaps": 37,
 "team": "LV",
 "weeks": [
 {
@@ -5376,6 +5714,11 @@
 "pct": 0.11,
 "snaps": 6,
 "week": 12
+},
+{
+"pct": 0.41,
+"snaps": 29,
+"week": 16
 }
 ]
 },
@@ -5406,12 +5749,12 @@
 ]
 },
 "cedric tillman": {
-"gp": 5,
+"gp": 6,
 "id": "00-0038979",
-"last_pct": 0.07,
+"last_pct": 0.06,
 "pos": "WR",
-"snap_pct": 0.048,
-"snaps": 15,
+"snap_pct": 0.05,
+"snaps": 19,
 "team": "NO",
 "weeks": [
 {
@@ -5438,32 +5781,42 @@
 "pct": 0.07,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
 "cedrick wilson": {
-"gp": 1,
+"gp": 2,
 "id": "00-0034418",
-"last_pct": 0.07,
+"last_pct": 0.62,
 "pos": "WR",
-"snap_pct": 0.07,
-"snaps": 4,
+"snap_pct": 0.345,
+"snaps": 46,
 "team": "DET",
 "weeks": [
 {
 "pct": 0.07,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.62,
+"snaps": 42,
+"week": 16
 }
 ]
 },
 "ceedee lamb": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036358",
-"last_pct": 0.93,
+"last_pct": 0.83,
 "pos": "WR",
-"snap_pct": 0.822,
-"snaps": 793,
+"snap_pct": 0.823,
+"snaps": 850,
 "team": "DAL",
 "weeks": [
 {
@@ -5535,6 +5888,11 @@
 "pct": 0.93,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.83,
+"snaps": 57,
+"week": 16
 }
 ]
 },
@@ -5580,12 +5938,12 @@
 ]
 },
 "charlie kolar": {
-"gp": 12,
+"gp": 13,
 "id": "00-0038046",
-"last_pct": 0.55,
+"last_pct": 0.59,
 "pos": "TE",
-"snap_pct": 0.617,
-"snaps": 474,
+"snap_pct": 0.615,
+"snaps": 516,
 "team": "LAC",
 "weeks": [
 {
@@ -5647,16 +6005,21 @@
 "pct": 0.55,
 "snaps": 39,
 "week": 15
+},
+{
+"pct": 0.59,
+"snaps": 42,
+"week": 16
 }
 ]
 },
 "charlie woerner": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036429",
-"last_pct": 0.64,
+"last_pct": 0.29,
 "pos": "TE",
-"snap_pct": 0.545,
-"snaps": 491,
+"snap_pct": 0.528,
+"snaps": 505,
 "team": "ATL",
 "weeks": [
 {
@@ -5728,16 +6091,21 @@
 "pct": 0.64,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.29,
+"snaps": 14,
+"week": 16
 }
 ]
 },
 "chig okonkwo": {
-"gp": 12,
+"gp": 13,
 "id": "00-0037809",
-"last_pct": 0.65,
+"last_pct": 0.6,
 "pos": "TE",
-"snap_pct": 0.683,
-"snaps": 508,
+"snap_pct": 0.677,
+"snaps": 543,
 "team": "WAS",
 "weeks": [
 {
@@ -5799,6 +6167,11 @@
 "pct": 0.65,
 "snaps": 34,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 35,
+"week": 16
 }
 ]
 },
@@ -5869,12 +6242,12 @@
 ]
 },
 "chris bell": {
-"gp": 13,
+"gp": 14,
 "id": "00-0041525",
-"last_pct": 0.83,
+"last_pct": 0.9,
 "pos": "WR",
-"snap_pct": 0.672,
-"snaps": 521,
+"snap_pct": 0.688,
+"snaps": 578,
 "team": "MIA",
 "weeks": [
 {
@@ -5941,16 +6314,21 @@
 "pct": 0.83,
 "snaps": 34,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 57,
+"week": 16
 }
 ]
 },
 "chris blair": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036463",
-"last_pct": 0.63,
+"last_pct": 0.61,
 "pos": "WR",
-"snap_pct": 0.293,
-"snaps": 271,
+"snap_pct": 0.314,
+"snaps": 301,
 "team": "ATL",
 "weeks": [
 {
@@ -6022,16 +6400,21 @@
 "pct": 0.63,
 "snaps": 49,
 "week": 15
+},
+{
+"pct": 0.61,
+"snaps": 30,
+"week": 16
 }
 ]
 },
 "chris brooks": {
-"gp": 9,
+"gp": 10,
 "id": "00-0038685",
-"last_pct": 0.33,
+"last_pct": 0.3,
 "pos": "RB",
-"snap_pct": 0.397,
-"snaps": 218,
+"snap_pct": 0.387,
+"snaps": 237,
 "team": "GB",
 "weeks": [
 {
@@ -6078,16 +6461,21 @@
 "pct": 0.33,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.3,
+"snaps": 19,
+"week": 16
 }
 ]
 },
 "chris godwin": {
-"gp": 13,
+"gp": 14,
 "id": "00-0033921",
-"last_pct": 0.16,
+"last_pct": 0.56,
 "pos": "WR",
-"snap_pct": 0.762,
-"snaps": 661,
+"snap_pct": 0.748,
+"snaps": 701,
 "team": "TB",
 "weeks": [
 {
@@ -6154,16 +6542,21 @@
 "pct": 0.16,
 "snaps": 11,
 "week": 15
+},
+{
+"pct": 0.56,
+"snaps": 40,
+"week": 16
 }
 ]
 },
 "chris manhertz": {
-"gp": 14,
+"gp": 15,
 "id": "00-0031484",
-"last_pct": 0.34,
+"last_pct": 0.28,
 "pos": "TE",
-"snap_pct": 0.327,
-"snaps": 298,
+"snap_pct": 0.324,
+"snaps": 314,
 "team": "NYG",
 "weeks": [
 {
@@ -6235,6 +6628,11 @@
 "pct": 0.34,
 "snaps": 20,
 "week": 15
+},
+{
+"pct": 0.28,
+"snaps": 16,
+"week": 16
 }
 ]
 },
@@ -6296,12 +6694,12 @@
 ]
 },
 "chris olave": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037239",
-"last_pct": 0.91,
+"last_pct": 0.9,
 "pos": "WR",
-"snap_pct": 0.839,
-"snaps": 801,
+"snap_pct": 0.843,
+"snaps": 857,
 "team": "NO",
 "weeks": [
 {
@@ -6373,16 +6771,21 @@
 "pct": 0.91,
 "snaps": 62,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 56,
+"week": 16
 }
 ]
 },
 "chris rodriguez": {
-"gp": 13,
+"gp": 14,
 "id": "00-0038611",
-"last_pct": 0.14,
+"last_pct": 0.25,
 "pos": "RB",
-"snap_pct": 0.272,
-"snaps": 222,
+"snap_pct": 0.271,
+"snaps": 238,
 "team": "JAX",
 "weeks": [
 {
@@ -6449,6 +6852,11 @@
 "pct": 0.14,
 "snaps": 10,
 "week": 15
+},
+{
+"pct": 0.25,
+"snaps": 16,
+"week": 16
 }
 ]
 },
@@ -6469,12 +6877,12 @@
 ]
 },
 "christian mccaffrey": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033280",
-"last_pct": 0.65,
+"last_pct": 0.88,
 "pos": "RB",
-"snap_pct": 0.7,
-"snaps": 619,
+"snap_pct": 0.712,
+"snaps": 668,
 "team": "SF",
 "weeks": [
 {
@@ -6546,16 +6954,21 @@
 "pct": 0.65,
 "snaps": 47,
 "week": 15
+},
+{
+"pct": 0.88,
+"snaps": 49,
+"week": 16
 }
 ]
 },
 "christian watson": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038124",
-"last_pct": 0.81,
+"last_pct": 0.92,
 "pos": "WR",
-"snap_pct": 0.769,
-"snaps": 687,
+"snap_pct": 0.779,
+"snaps": 745,
 "team": "GB",
 "weeks": [
 {
@@ -6627,16 +7040,21 @@
 "pct": 0.81,
 "snaps": 59,
 "week": 15
+},
+{
+"pct": 0.92,
+"snaps": 58,
+"week": 16
 }
 ]
 },
 "chuba hubbard": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036555",
-"last_pct": 0.71,
+"last_pct": 0.82,
 "pos": "RB",
-"snap_pct": 0.805,
-"snaps": 783,
+"snap_pct": 0.806,
+"snaps": 847,
 "team": "CAR",
 "weeks": [
 {
@@ -6708,16 +7126,21 @@
 "pct": 0.71,
 "snaps": 51,
 "week": 15
+},
+{
+"pct": 0.82,
+"snaps": 64,
+"week": 16
 }
 ]
 },
 "cj daniels": {
-"gp": 8,
+"gp": 9,
 "id": "00-0041399",
-"last_pct": 0.33,
+"last_pct": 0.5,
 "pos": "WR",
-"snap_pct": 0.22,
-"snaps": 120,
+"snap_pct": 0.251,
+"snaps": 151,
 "team": "LA",
 "weeks": [
 {
@@ -6759,6 +7182,11 @@
 "pct": 0.33,
 "snaps": 22,
 "week": 15
+},
+{
+"pct": 0.5,
+"snaps": 31,
+"week": 16
 }
 ]
 },
@@ -6819,12 +7247,12 @@
 ]
 },
 "cj stroud": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039163",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.992,
-"snaps": 937,
+"snap_pct": 0.993,
+"snaps": 1005,
 "team": "HOU",
 "weeks": [
 {
@@ -6896,16 +7324,21 @@
 "pct": 1.0,
 "snaps": 61,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 68,
+"week": 16
 }
 ]
 },
 "cj williams": {
-"gp": 3,
+"gp": 4,
 "id": "00-0041106",
-"last_pct": 0.06,
+"last_pct": 0.17,
 "pos": "WR",
-"snap_pct": 0.097,
-"snaps": 17,
+"snap_pct": 0.115,
+"snaps": 28,
 "team": "JAX",
 "weeks": [
 {
@@ -6922,6 +7355,11 @@
 "pct": 0.06,
 "snaps": 4,
 "week": 13
+},
+{
+"pct": 0.17,
+"snaps": 11,
+"week": 16
 }
 ]
 },
@@ -6957,12 +7395,12 @@
 ]
 },
 "cody white": {
-"gp": 14,
+"gp": 15,
 "id": "00-0035891",
-"last_pct": 0.27,
+"last_pct": 0.33,
 "pos": "WR",
-"snap_pct": 0.273,
-"snaps": 269,
+"snap_pct": 0.277,
+"snaps": 291,
 "team": "MIN",
 "weeks": [
 {
@@ -7034,6 +7472,11 @@
 "pct": 0.27,
 "snaps": 19,
 "week": 15
+},
+{
+"pct": 0.33,
+"snaps": 22,
+"week": 16
 }
 ]
 },
@@ -7109,12 +7552,12 @@
 ]
 },
 "colby parkinson": {
-"gp": 12,
+"gp": 13,
 "id": "00-0036244",
-"last_pct": 0.87,
+"last_pct": 0.79,
 "pos": "TE",
-"snap_pct": 0.702,
-"snaps": 577,
+"snap_pct": 0.708,
+"snaps": 626,
 "team": "LA",
 "weeks": [
 {
@@ -7176,6 +7619,11 @@
 "pct": 0.87,
 "snaps": 58,
 "week": 15
+},
+{
+"pct": 0.79,
+"snaps": 49,
+"week": 16
 }
 ]
 },
@@ -7283,12 +7731,12 @@
 ]
 },
 "colson yankoff": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039686",
-"last_pct": 0.02,
+"last_pct": 0.07,
 "pos": "TE",
-"snap_pct": 0.116,
-"snaps": 85,
+"snap_pct": 0.113,
+"snaps": 89,
 "team": "WAS",
 "weeks": [
 {
@@ -7355,16 +7803,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.07,
+"snaps": 4,
+"week": 16
 }
 ]
 },
 "colston loveland": {
-"gp": 11,
+"gp": 12,
 "id": "00-0040126",
-"last_pct": 0.09,
+"last_pct": 0.63,
 "pos": "TE",
-"snap_pct": 0.798,
-"snaps": 635,
+"snap_pct": 0.784,
+"snaps": 679,
 "team": "CHI",
 "weeks": [
 {
@@ -7421,16 +7874,21 @@
 "pct": 0.09,
 "snaps": 7,
 "week": 12
+},
+{
+"pct": 0.63,
+"snaps": 44,
+"week": 16
 }
 ]
 },
 "connor heyward": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037304",
-"last_pct": 0.22,
+"last_pct": 0.28,
 "pos": "FB",
-"snap_pct": 0.243,
-"snaps": 223,
+"snap_pct": 0.245,
+"snaps": 243,
 "team": "LV",
 "weeks": [
 {
@@ -7502,16 +7960,21 @@
 "pct": 0.22,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.28,
+"snaps": 20,
+"week": 16
 }
 ]
 },
 "cooper kupp": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033908",
-"last_pct": 0.53,
+"last_pct": 0.4,
 "pos": "WR",
-"snap_pct": 0.657,
-"snaps": 591,
+"snap_pct": 0.64,
+"snaps": 616,
 "team": "SEA",
 "weeks": [
 {
@@ -7583,6 +8046,11 @@
 "pct": 0.53,
 "snaps": 32,
 "week": 15
+},
+{
+"pct": 0.4,
+"snaps": 25,
+"week": 16
 }
 ]
 },
@@ -7608,12 +8076,12 @@
 ]
 },
 "corey kiner": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040556",
-"last_pct": 0.09,
+"last_pct": 0.35,
 "pos": "RB",
-"snap_pct": 0.158,
-"snaps": 140,
+"snap_pct": 0.171,
+"snaps": 152,
 "team": "NE",
 "weeks": [
 {
@@ -7685,16 +8153,21 @@
 "pct": 0.09,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.35,
+"snaps": 12,
+"week": 16
 }
 ]
 },
 "courtland sutton": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034348",
-"last_pct": 0.57,
+"last_pct": 0.54,
 "pos": "WR",
-"snap_pct": 0.73,
-"snaps": 663,
+"snap_pct": 0.717,
+"snaps": 701,
 "team": "DEN",
 "weeks": [
 {
@@ -7766,6 +8239,11 @@
 "pct": 0.57,
 "snaps": 36,
 "week": 15
+},
+{
+"pct": 0.54,
+"snaps": 38,
+"week": 16
 }
 ]
 },
@@ -7776,22 +8254,27 @@
 "pos": "RB",
 "snap_pct": 0.09,
 "snaps": 6,
-"team": "WAS",
+"team": "TB",
 "weeks": [
 {
 "pct": 0.09,
 "snaps": 6,
 "week": 4
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "cyrus allen": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040890",
-"last_pct": 0.42,
+"last_pct": 0.46,
 "pos": "WR",
-"snap_pct": 0.257,
-"snaps": 231,
+"snap_pct": 0.271,
+"snaps": 262,
 "team": "KC",
 "weeks": [
 {
@@ -7863,16 +8346,21 @@
 "pct": 0.42,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.46,
+"snaps": 31,
+"week": 16
 }
 ]
 },
 "dak prescott": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033077",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.99,
-"snaps": 951,
+"snap_pct": 0.991,
+"snaps": 1020,
 "team": "DAL",
 "weeks": [
 {
@@ -7944,6 +8432,11 @@
 "pct": 1.0,
 "snaps": 54,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 69,
+"week": 16
 }
 ]
 },
@@ -7964,12 +8457,12 @@
 ]
 },
 "dallas goedert": {
-"gp": 9,
+"gp": 10,
 "id": "00-0034351",
-"last_pct": 0.15,
+"last_pct": 0.85,
 "pos": "TE",
-"snap_pct": 0.676,
-"snaps": 382,
+"snap_pct": 0.693,
+"snaps": 432,
 "team": "PHI",
 "weeks": [
 {
@@ -8016,16 +8509,21 @@
 "pct": 0.15,
 "snaps": 9,
 "week": 12
+},
+{
+"pct": 0.85,
+"snaps": 50,
+"week": 16
 }
 ]
 },
 "dalton kincaid": {
-"gp": 13,
+"gp": 14,
 "id": "00-0038933",
-"last_pct": 0.57,
+"last_pct": 0.6,
 "pos": "TE",
 "snap_pct": 0.598,
-"snaps": 515,
+"snaps": 555,
 "team": "BUF",
 "weeks": [
 {
@@ -8092,16 +8590,21 @@
 "pct": 0.57,
 "snaps": 35,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 40,
+"week": 16
 }
 ]
 },
 "dalton schultz": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034383",
-"last_pct": 0.67,
+"last_pct": 0.62,
 "pos": "TE",
-"snap_pct": 0.583,
-"snaps": 552,
+"snap_pct": 0.585,
+"snaps": 594,
 "team": "HOU",
 "weeks": [
 {
@@ -8173,6 +8676,11 @@
 "pct": 0.67,
 "snaps": 41,
 "week": 15
+},
+{
+"pct": 0.62,
+"snaps": 42,
+"week": 16
 }
 ]
 },
@@ -8203,12 +8711,12 @@
 ]
 },
 "dandre swift": {
-"gp": 13,
+"gp": 14,
 "id": "00-0036275",
-"last_pct": 0.62,
+"last_pct": 0.57,
 "pos": "RB",
-"snap_pct": 0.603,
-"snaps": 557,
+"snap_pct": 0.601,
+"snaps": 597,
 "team": "CHI",
 "weeks": [
 {
@@ -8275,16 +8783,21 @@
 "pct": 0.62,
 "snaps": 44,
 "week": 15
+},
+{
+"pct": 0.57,
+"snaps": 40,
+"week": 16
 }
 ]
 },
 "daniel bellinger": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038115",
-"last_pct": 0.39,
+"last_pct": 0.46,
 "pos": "TE",
-"snap_pct": 0.452,
-"snaps": 401,
+"snap_pct": 0.453,
+"snaps": 429,
 "team": "TEN",
 "weeks": [
 {
@@ -8356,17 +8869,22 @@
 "pct": 0.39,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.46,
+"snaps": 28,
+"week": 16
 }
 ]
 },
 "daniel jones": {
-"gp": 11,
+"gp": 12,
 "id": "00-0035710",
-"last_pct": 0.94,
+"last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.975,
-"snaps": 689,
-"team": "IND",
+"snap_pct": 0.977,
+"snaps": 738,
+"team": "ATL",
 "weeks": [
 {
 "pct": 1.0,
@@ -8422,6 +8940,11 @@
 "pct": 0.94,
 "snaps": 47,
 "week": 11
+},
+{
+"pct": 1.0,
+"snaps": 49,
+"week": 16
 }
 ]
 },
@@ -8467,12 +8990,12 @@
 ]
 },
 "dareke young": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037093",
-"last_pct": 0.33,
+"last_pct": 0.14,
 "pos": "WR",
 "snap_pct": 0.139,
-"snaps": 133,
+"snaps": 143,
 "team": "LV",
 "weeks": [
 {
@@ -8544,6 +9067,11 @@
 "pct": 0.33,
 "snaps": 21,
 "week": 15
+},
+{
+"pct": 0.14,
+"snaps": 10,
+"week": 16
 }
 ]
 },
@@ -8700,12 +9228,12 @@
 ]
 },
 "darnell washington": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038558",
-"last_pct": 0.64,
+"last_pct": 0.7,
 "pos": "TE",
-"snap_pct": 0.632,
-"snaps": 576,
+"snap_pct": 0.637,
+"snaps": 618,
 "team": "PIT",
 "weeks": [
 {
@@ -8777,6 +9305,11 @@
 "pct": 0.64,
 "snaps": 52,
 "week": 15
+},
+{
+"pct": 0.7,
+"snaps": 42,
+"week": 16
 }
 ]
 },
@@ -8893,12 +9426,12 @@
 ]
 },
 "david martin robinson": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039648",
-"last_pct": 0.01,
+"last_pct": 0.03,
 "pos": "TE",
-"snap_pct": 0.066,
-"snaps": 47,
+"snap_pct": 0.063,
+"snaps": 49,
 "team": "TEN",
 "weeks": [
 {
@@ -8965,6 +9498,11 @@
 "pct": 0.01,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.03,
+"snaps": 2,
+"week": 16
 }
 ]
 },
@@ -9020,12 +9558,12 @@
 ]
 },
 "david moore": {
-"gp": 5,
+"gp": 6,
 "id": "00-0033589",
-"last_pct": 0.1,
+"last_pct": 0.01,
 "pos": "WR",
-"snap_pct": 0.086,
-"snaps": 28,
+"snap_pct": 0.073,
+"snaps": 29,
 "team": "CAR",
 "weeks": [
 {
@@ -9062,16 +9600,21 @@
 "pct": 0.1,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.01,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "david njoku": {
-"gp": 8,
+"gp": 9,
 "id": "00-0033885",
-"last_pct": 0.54,
+"last_pct": 0.41,
 "pos": "TE",
-"snap_pct": 0.425,
-"snaps": 208,
+"snap_pct": 0.423,
+"snaps": 237,
 "team": "LAC",
 "weeks": [
 {
@@ -9113,6 +9656,11 @@
 "pct": 0.54,
 "snaps": 38,
 "week": 15
+},
+{
+"pct": 0.41,
+"snaps": 29,
+"week": 16
 }
 ]
 },
@@ -9241,12 +9789,12 @@
 ]
 },
 "dawson knox": {
-"gp": 14,
+"gp": 15,
 "id": "00-0035689",
-"last_pct": 0.62,
+"last_pct": 0.58,
 "pos": "TE",
-"snap_pct": 0.668,
-"snaps": 631,
+"snap_pct": 0.662,
+"snaps": 670,
 "team": "BUF",
 "weeks": [
 {
@@ -9318,6 +9866,11 @@
 "pct": 0.62,
 "snaps": 38,
 "week": 15
+},
+{
+"pct": 0.58,
+"snaps": 39,
+"week": 16
 }
 ]
 },
@@ -9470,12 +10023,12 @@
 ]
 },
 "deejay dallas": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036425",
 "last_pct": 0.14,
 "pos": "RB",
 "snap_pct": 0.133,
-"snaps": 117,
+"snaps": 126,
 "team": "MIN",
 "weeks": [
 {
@@ -9547,16 +10100,21 @@
 "pct": 0.14,
 "snaps": 10,
 "week": 15
+},
+{
+"pct": 0.14,
+"snaps": 9,
+"week": 16
 }
 ]
 },
 "deion burks": {
-"gp": 13,
+"gp": 14,
 "id": "00-0041132",
-"last_pct": 0.46,
+"last_pct": 0.5,
 "pos": "WR",
-"snap_pct": 0.327,
-"snaps": 270,
+"snap_pct": 0.339,
+"snaps": 304,
 "team": "IND",
 "weeks": [
 {
@@ -9628,16 +10186,21 @@
 "pct": 0.46,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.5,
+"snaps": 34,
+"week": 16
 }
 ]
 },
 "demarcus robinson": {
-"gp": 8,
+"gp": 9,
 "id": "00-0032775",
-"last_pct": 0.39,
+"last_pct": 0.73,
 "pos": "WR",
-"snap_pct": 0.375,
-"snaps": 197,
+"snap_pct": 0.414,
+"snaps": 238,
 "team": "SF",
 "weeks": [
 {
@@ -9679,16 +10242,21 @@
 "pct": 0.39,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.73,
+"snaps": 41,
+"week": 16
 }
 ]
 },
 "demario douglas": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038621",
 "last_pct": 0.5,
 "pos": "WR",
-"snap_pct": 0.563,
-"snaps": 506,
+"snap_pct": 0.559,
+"snaps": 523,
 "team": "NE",
 "weeks": [
 {
@@ -9760,6 +10328,11 @@
 "pct": 0.5,
 "snaps": 38,
 "week": 15
+},
+{
+"pct": 0.5,
+"snaps": 17,
+"week": 16
 }
 ]
 },
@@ -9795,12 +10368,12 @@
 ]
 },
 "denzel boston": {
-"gp": 13,
+"gp": 14,
 "id": "00-0041037",
-"last_pct": 0.85,
+"last_pct": 0.88,
 "pos": "WR",
-"snap_pct": 0.811,
-"snaps": 683,
+"snap_pct": 0.816,
+"snaps": 742,
 "team": "CLE",
 "weeks": [
 {
@@ -9867,16 +10440,21 @@
 "pct": 0.85,
 "snaps": 51,
 "week": 15
+},
+{
+"pct": 0.88,
+"snaps": 59,
+"week": 16
 }
 ]
 },
 "derius davis": {
-"gp": 13,
+"gp": 14,
 "id": "00-0038573",
-"last_pct": 0.54,
+"last_pct": 0.41,
 "pos": "WR",
-"snap_pct": 0.171,
-"snaps": 142,
+"snap_pct": 0.188,
+"snaps": 171,
 "team": "LAC",
 "weeks": [
 {
@@ -9943,16 +10521,21 @@
 "pct": 0.54,
 "snaps": 38,
 "week": 15
+},
+{
+"pct": 0.41,
+"snaps": 29,
+"week": 16
 }
 ]
 },
 "derrick henry": {
-"gp": 14,
+"gp": 15,
 "id": "00-0032764",
-"last_pct": 0.52,
+"last_pct": 0.46,
 "pos": "RB",
-"snap_pct": 0.546,
-"snaps": 482,
+"snap_pct": 0.541,
+"snaps": 519,
 "team": "BAL",
 "weeks": [
 {
@@ -10024,6 +10607,11 @@
 "pct": 0.52,
 "snaps": 33,
 "week": 15
+},
+{
+"pct": 0.46,
+"snaps": 37,
+"week": 16
 }
 ]
 },
@@ -10089,12 +10677,12 @@
 ]
 },
 "devaughn vele": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039424",
-"last_pct": 0.91,
+"last_pct": 0.81,
 "pos": "WR",
-"snap_pct": 0.907,
-"snaps": 868,
+"snap_pct": 0.901,
+"snaps": 918,
 "team": "NO",
 "weeks": [
 {
@@ -10166,6 +10754,11 @@
 "pct": 0.91,
 "snaps": 62,
 "week": 15
+},
+{
+"pct": 0.81,
+"snaps": 50,
+"week": 16
 }
 ]
 },
@@ -10196,12 +10789,12 @@
 ]
 },
 "devin culp": {
-"gp": 1,
+"gp": 2,
 "id": "00-0039754",
-"last_pct": 0.07,
+"last_pct": 0.05,
 "pos": "TE",
-"snap_pct": 0.07,
-"snaps": 5,
+"snap_pct": 0.06,
+"snaps": 8,
 "team": "MIN",
 "weeks": [
 {
@@ -10213,6 +10806,11 @@
 "pct": 0.07,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.05,
+"snaps": 3,
+"week": 16
 }
 ]
 },
@@ -10289,16 +10887,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "devin singletary": {
-"gp": 10,
+"gp": 11,
 "id": "00-0035250",
-"last_pct": 0.06,
+"last_pct": 0.04,
 "pos": "RB",
-"snap_pct": 0.378,
-"snaps": 247,
+"snap_pct": 0.347,
+"snaps": 249,
 "team": "NYG",
 "weeks": [
 {
@@ -10355,6 +10958,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.04,
+"snaps": 2,
+"week": 16
 }
 ]
 },
@@ -10385,12 +10993,12 @@
 ]
 },
 "devonta smith": {
-"gp": 9,
+"gp": 10,
 "id": "00-0036912",
-"last_pct": 0.95,
+"last_pct": 0.97,
 "pos": "WR",
-"snap_pct": 0.846,
-"snaps": 438,
+"snap_pct": 0.858,
+"snaps": 495,
 "team": "PHI",
 "weeks": [
 {
@@ -10437,6 +11045,11 @@
 "pct": 0.95,
 "snaps": 59,
 "week": 15
+},
+{
+"pct": 0.97,
+"snaps": 57,
+"week": 16
 }
 ]
 },
@@ -10528,12 +11141,12 @@
 ]
 },
 "dillon bell": {
-"gp": 1,
+"gp": 2,
 "id": "00-0041342",
-"last_pct": 0.03,
+"last_pct": 0.09,
 "pos": "WR",
-"snap_pct": 0.03,
-"snaps": 2,
+"snap_pct": 0.06,
+"snaps": 8,
 "team": "CLE",
 "weeks": [
 {
@@ -10550,6 +11163,11 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 15
+},
+{
+"pct": 0.09,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -10590,12 +11208,12 @@
 ]
 },
 "dj herman": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041436",
-"last_pct": 0.46,
+"last_pct": 0.33,
 "pos": "FB",
-"snap_pct": 0.384,
-"snaps": 322,
+"snap_pct": 0.381,
+"snaps": 343,
 "team": "MIA",
 "weeks": [
 {
@@ -10667,16 +11285,21 @@
 "pct": 0.46,
 "snaps": 19,
 "week": 15
+},
+{
+"pct": 0.33,
+"snaps": 21,
+"week": 16
 }
 ]
 },
 "dj moore": {
-"gp": 12,
+"gp": 13,
 "id": "00-0034827",
-"last_pct": 0.56,
+"last_pct": 0.73,
 "pos": "WR",
-"snap_pct": 0.612,
-"snaps": 495,
+"snap_pct": 0.621,
+"snaps": 544,
 "team": "BUF",
 "weeks": [
 {
@@ -10738,6 +11361,11 @@
 "pct": 0.56,
 "snaps": 34,
 "week": 15
+},
+{
+"pct": 0.73,
+"snaps": 49,
+"week": 16
 }
 ]
 },
@@ -10763,12 +11391,12 @@
 ]
 },
 "dk metcalf": {
-"gp": 14,
+"gp": 15,
 "id": "00-0035640",
-"last_pct": 0.9,
+"last_pct": 0.93,
 "pos": "WR",
-"snap_pct": 0.897,
-"snaps": 819,
+"snap_pct": 0.899,
+"snaps": 875,
 "team": "PIT",
 "weeks": [
 {
@@ -10840,16 +11468,21 @@
 "pct": 0.9,
 "snaps": 73,
 "week": 15
+},
+{
+"pct": 0.93,
+"snaps": 56,
+"week": 16
 }
 ]
 },
 "dohnte meyers": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040785",
-"last_pct": 0.27,
+"last_pct": 0.31,
 "pos": "WR",
-"snap_pct": 0.387,
-"snaps": 356,
+"snap_pct": 0.382,
+"snaps": 375,
 "team": "CIN",
 "weeks": [
 {
@@ -10921,6 +11554,11 @@
 "pct": 0.27,
 "snaps": 17,
 "week": 15
+},
+{
+"pct": 0.31,
+"snaps": 19,
+"week": 16
 }
 ]
 },
@@ -11149,6 +11787,22 @@
 }
 ]
 },
+"drew allar": {
+"gp": 1,
+"id": "00-0041565",
+"last_pct": 0.17,
+"pos": "QB",
+"snap_pct": 0.17,
+"snaps": 10,
+"team": "PIT",
+"weeks": [
+{
+"pct": 0.17,
+"snaps": 10,
+"week": 16
+}
+]
+},
 "drew lock": {
 "gp": 4,
 "id": "00-0035704",
@@ -11181,12 +11835,12 @@
 ]
 },
 "drew sample": {
-"gp": 14,
+"gp": 15,
 "id": "00-0035631",
-"last_pct": 0.46,
+"last_pct": 0.52,
 "pos": "TE",
-"snap_pct": 0.532,
-"snaps": 474,
+"snap_pct": 0.531,
+"snaps": 506,
 "team": "CIN",
 "weeks": [
 {
@@ -11258,6 +11912,11 @@
 "pct": 0.46,
 "snaps": 29,
 "week": 15
+},
+{
+"pct": 0.52,
+"snaps": 32,
+"week": 16
 }
 ]
 },
@@ -11349,12 +12008,12 @@
 ]
 },
 "dylan laube": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039407",
-"last_pct": 0.06,
+"last_pct": 0.1,
 "pos": "RB",
-"snap_pct": 0.117,
-"snaps": 86,
+"snap_pct": 0.116,
+"snaps": 93,
 "team": "LV",
 "weeks": [
 {
@@ -11426,16 +12085,21 @@
 "pct": 0.06,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.1,
+"snaps": 7,
+"week": 16
 }
 ]
 },
 "dylan sampson": {
-"gp": 8,
+"gp": 9,
 "id": "00-0040162",
-"last_pct": 0.55,
+"last_pct": 0.69,
 "pos": "RB",
-"snap_pct": 0.514,
-"snaps": 279,
+"snap_pct": 0.533,
+"snaps": 325,
 "team": "CLE",
 "weeks": [
 {
@@ -11482,16 +12146,21 @@
 "pct": 0.55,
 "snaps": 33,
 "week": 15
+},
+{
+"pct": 0.69,
+"snaps": 46,
+"week": 16
 }
 ]
 },
 "efton chism": {
-"gp": 13,
+"gp": 14,
 "id": "00-0040563",
 "last_pct": 0.18,
 "pos": "WR",
-"snap_pct": 0.427,
-"snaps": 358,
+"snap_pct": 0.409,
+"snaps": 364,
 "team": "NE",
 "weeks": [
 {
@@ -11558,6 +12227,11 @@
 "pct": 0.18,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.18,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -11624,12 +12298,12 @@
 ]
 },
 "eli raridon": {
-"gp": 13,
+"gp": 14,
 "id": "00-0041395",
-"last_pct": 0.61,
+"last_pct": 0.62,
 "pos": "TE",
-"snap_pct": 0.575,
-"snaps": 485,
+"snap_pct": 0.579,
+"snaps": 506,
 "team": "NE",
 "weeks": [
 {
@@ -11696,16 +12370,21 @@
 "pct": 0.61,
 "snaps": 46,
 "week": 15
+},
+{
+"pct": 0.62,
+"snaps": 21,
+"week": 16
 }
 ]
 },
 "eli stowers": {
-"gp": 7,
+"gp": 8,
 "id": "00-0041483",
-"last_pct": 0.82,
+"last_pct": 0.46,
 "pos": "TE",
-"snap_pct": 0.32,
-"snaps": 133,
+"snap_pct": 0.337,
+"snaps": 160,
 "team": "PHI",
 "weeks": [
 {
@@ -11747,16 +12426,21 @@
 "pct": 0.82,
 "snaps": 51,
 "week": 15
+},
+{
+"pct": 0.46,
+"snaps": 27,
+"week": 16
 }
 ]
 },
 "elic ayomanor": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040170",
-"last_pct": 0.99,
+"last_pct": 0.98,
 "pos": "WR",
-"snap_pct": 0.676,
-"snaps": 600,
+"snap_pct": 0.697,
+"snaps": 660,
 "team": "TEN",
 "weeks": [
 {
@@ -11828,6 +12512,11 @@
 "pct": 0.99,
 "snaps": 71,
 "week": 15
+},
+{
+"pct": 0.98,
+"snaps": 60,
+"week": 16
 }
 ]
 },
@@ -11873,12 +12562,12 @@
 ]
 },
 "elijah higgins": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039041",
-"last_pct": 0.36,
+"last_pct": 0.26,
 "pos": "TE",
-"snap_pct": 0.459,
-"snaps": 416,
+"snap_pct": 0.446,
+"snaps": 432,
 "team": "ARI",
 "weeks": [
 {
@@ -11950,6 +12639,11 @@
 "pct": 0.36,
 "snaps": 25,
 "week": 15
+},
+{
+"pct": 0.26,
+"snaps": 16,
+"week": 16
 }
 ]
 },
@@ -11980,12 +12674,12 @@
 ]
 },
 "elijah moore": {
-"gp": 12,
+"gp": 13,
 "id": "00-0036980",
-"last_pct": 0.6,
+"last_pct": 0.47,
 "pos": "WR",
-"snap_pct": 0.265,
-"snaps": 193,
+"snap_pct": 0.281,
+"snaps": 221,
 "team": "PHI",
 "weeks": [
 {
@@ -12047,16 +12741,21 @@
 "pct": 0.6,
 "snaps": 37,
 "week": 15
+},
+{
+"pct": 0.47,
+"snaps": 28,
+"week": 16
 }
 ]
 },
 "elijah sarratt": {
-"gp": 3,
+"gp": 4,
 "id": "00-0040876",
-"last_pct": 0.2,
+"last_pct": 0.24,
 "pos": "WR",
-"snap_pct": 0.257,
-"snaps": 48,
+"snap_pct": 0.253,
+"snaps": 67,
 "team": "BAL",
 "weeks": [
 {
@@ -12073,16 +12772,21 @@
 "pct": 0.2,
 "snaps": 13,
 "week": 15
+},
+{
+"pct": 0.24,
+"snaps": 19,
+"week": 16
 }
 ]
 },
 "emanuel wilson": {
-"gp": 10,
+"gp": 11,
 "id": "00-0038797",
-"last_pct": 0.45,
+"last_pct": 0.69,
 "pos": "RB",
-"snap_pct": 0.386,
-"snaps": 250,
+"snap_pct": 0.414,
+"snaps": 293,
 "team": "SEA",
 "weeks": [
 {
@@ -12139,16 +12843,21 @@
 "pct": 0.45,
 "snaps": 27,
 "week": 15
+},
+{
+"pct": 0.69,
+"snaps": 43,
+"week": 16
 }
 ]
 },
 "emari demercado": {
-"gp": 6,
+"gp": 7,
 "id": "00-0038705",
-"last_pct": 0.02,
+"last_pct": 0.49,
 "pos": "RB",
-"snap_pct": 0.182,
-"snaps": 70,
+"snap_pct": 0.226,
+"snaps": 103,
 "team": "HOU",
 "weeks": [
 {
@@ -12195,16 +12904,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.49,
+"snaps": 33,
+"week": 16
 }
 ]
 },
 "emeka egbuka": {
-"gp": 12,
+"gp": 13,
 "id": "00-0040129",
-"last_pct": 0.84,
+"last_pct": 0.78,
 "pos": "WR",
-"snap_pct": 0.836,
-"snaps": 690,
+"snap_pct": 0.832,
+"snaps": 746,
 "team": "TB",
 "weeks": [
 {
@@ -12266,16 +12980,21 @@
 "pct": 0.84,
 "snaps": 58,
 "week": 15
+},
+{
+"pct": 0.78,
+"snaps": 56,
+"week": 16
 }
 ]
 },
 "emmett johnson": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041013",
-"last_pct": 0.21,
+"last_pct": 0.34,
 "pos": "RB",
-"snap_pct": 0.401,
-"snaps": 359,
+"snap_pct": 0.397,
+"snaps": 382,
 "team": "KC",
 "weeks": [
 {
@@ -12347,16 +13066,21 @@
 "pct": 0.21,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.34,
+"snaps": 23,
+"week": 16
 }
 ]
 },
 "eric saubert": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033576",
-"last_pct": 0.42,
+"last_pct": 0.71,
 "pos": "TE",
-"snap_pct": 0.339,
-"snaps": 296,
+"snap_pct": 0.364,
+"snaps": 340,
 "team": "SEA",
 "weeks": [
 {
@@ -12428,6 +13152,11 @@
 "pct": 0.42,
 "snaps": 25,
 "week": 15
+},
+{
+"pct": 0.71,
+"snaps": 44,
+"week": 16
 }
 ]
 },
@@ -12473,28 +13202,33 @@
 ]
 },
 "erik ezukanma": {
-"gp": 1,
+"gp": 2,
 "id": "00-0038092",
-"last_pct": 0.1,
+"last_pct": 0.14,
 "pos": "WR",
-"snap_pct": 0.1,
-"snaps": 6,
+"snap_pct": 0.12,
+"snaps": 14,
 "team": "PHI",
 "weeks": [
 {
 "pct": 0.1,
 "snaps": 6,
 "week": 15
+},
+{
+"pct": 0.14,
+"snaps": 8,
+"week": 16
 }
 ]
 },
 "evan engram": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033881",
-"last_pct": 0.59,
+"last_pct": 0.58,
 "pos": "TE",
-"snap_pct": 0.513,
-"snaps": 464,
+"snap_pct": 0.517,
+"snaps": 505,
 "team": "DEN",
 "weeks": [
 {
@@ -12566,6 +13300,11 @@
 "pct": 0.59,
 "snaps": 37,
 "week": 15
+},
+{
+"pct": 0.58,
+"snaps": 41,
+"week": 16
 }
 ]
 },
@@ -12697,12 +13436,12 @@
 ]
 },
 "fernando mendoza": {
-"gp": 6,
+"gp": 7,
 "id": "00-0041562",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.827,
-"snaps": 324,
+"snap_pct": 0.851,
+"snaps": 395,
 "team": "LV",
 "weeks": [
 {
@@ -12734,16 +13473,21 @@
 "pct": 1.0,
 "snaps": 63,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 71,
+"week": 16
 }
 ]
 },
 "foster moreau": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034981",
-"last_pct": 0.31,
+"last_pct": 0.49,
 "pos": "TE",
-"snap_pct": 0.379,
-"snaps": 355,
+"snap_pct": 0.387,
+"snaps": 388,
 "team": "HOU",
 "weeks": [
 {
@@ -12815,6 +13559,11 @@
 "pct": 0.31,
 "snaps": 19,
 "week": 15
+},
+{
+"pct": 0.49,
+"snaps": 33,
+"week": 16
 }
 ]
 },
@@ -12840,12 +13589,12 @@
 ]
 },
 "gage larvadain": {
-"gp": 1,
+"gp": 2,
 "id": "00-0040259",
-"last_pct": 0.05,
+"last_pct": 0.35,
 "pos": "WR",
-"snap_pct": 0.05,
-"snaps": 3,
+"snap_pct": 0.2,
+"snaps": 31,
 "team": "BAL",
 "weeks": [
 {
@@ -12857,6 +13606,11 @@
 "pct": 0.05,
 "snaps": 3,
 "week": 14
+},
+{
+"pct": 0.35,
+"snaps": 28,
+"week": 16
 }
 ]
 },
@@ -12882,12 +13636,12 @@
 ]
 },
 "garrett wilson": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037740",
-"last_pct": 0.77,
+"last_pct": 0.76,
 "pos": "WR",
-"snap_pct": 0.88,
-"snaps": 723,
+"snap_pct": 0.871,
+"snaps": 785,
 "team": "NYJ",
 "weeks": [
 {
@@ -12954,6 +13708,11 @@
 "pct": 0.77,
 "snaps": 55,
 "week": 15
+},
+{
+"pct": 0.76,
+"snaps": 62,
+"week": 16
 }
 ]
 },
@@ -13050,12 +13809,12 @@
 ]
 },
 "geno smith": {
-"gp": 14,
+"gp": 15,
 "id": "00-0030565",
-"last_pct": 0.94,
+"last_pct": 0.12,
 "pos": "QB",
-"snap_pct": 0.959,
-"snaps": 846,
+"snap_pct": 0.903,
+"snaps": 856,
 "team": "NYJ",
 "weeks": [
 {
@@ -13127,6 +13886,11 @@
 "pct": 0.94,
 "snaps": 67,
 "week": 15
+},
+{
+"pct": 0.12,
+"snaps": 10,
+"week": 16
 }
 ]
 },
@@ -13192,12 +13956,12 @@
 ]
 },
 "george kittle": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033288",
-"last_pct": 0.83,
+"last_pct": 0.93,
 "pos": "TE",
-"snap_pct": 0.813,
-"snaps": 722,
+"snap_pct": 0.821,
+"snaps": 774,
 "team": "SF",
 "weeks": [
 {
@@ -13269,16 +14033,21 @@
 "pct": 0.83,
 "snaps": 60,
 "week": 15
+},
+{
+"pct": 0.93,
+"snaps": 52,
+"week": 16
 }
 ]
 },
 "george pickens": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037247",
-"last_pct": 0.74,
+"last_pct": 0.87,
 "pos": "WR",
-"snap_pct": 0.778,
-"snaps": 689,
+"snap_pct": 0.785,
+"snaps": 749,
 "team": "DAL",
 "weeks": [
 {
@@ -13345,16 +14114,21 @@
 "pct": 0.74,
 "snaps": 40,
 "week": 15
+},
+{
+"pct": 0.87,
+"snaps": 60,
+"week": 16
 }
 ]
 },
 "germie bernard": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041489",
-"last_pct": 0.84,
+"last_pct": 0.9,
 "pos": "WR",
-"snap_pct": 0.731,
-"snaps": 666,
+"snap_pct": 0.742,
+"snaps": 720,
 "team": "PIT",
 "weeks": [
 {
@@ -13426,6 +14200,11 @@
 "pct": 0.84,
 "snaps": 68,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 54,
+"week": 16
 }
 ]
 },
@@ -13476,12 +14255,12 @@
 ]
 },
 "greg dortch": {
-"gp": 11,
+"gp": 12,
 "id": "00-0035500",
-"last_pct": 0.11,
+"last_pct": 0.06,
 "pos": "WR",
-"snap_pct": 0.069,
-"snaps": 52,
+"snap_pct": 0.068,
+"snaps": 56,
 "team": "BUF",
 "weeks": [
 {
@@ -13553,16 +14332,21 @@
 "pct": 0.11,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
 "greg dulcich": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037252",
-"last_pct": 0.68,
+"last_pct": 0.67,
 "pos": "TE",
-"snap_pct": 0.648,
-"snaps": 552,
+"snap_pct": 0.649,
+"snaps": 594,
 "team": "MIA",
 "weeks": [
 {
@@ -13634,6 +14418,11 @@
 "pct": 0.68,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.67,
+"snaps": 42,
+"week": 16
 }
 ]
 },
@@ -13669,12 +14458,12 @@
 ]
 },
 "gunnar helm": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040584",
-"last_pct": 0.76,
+"last_pct": 0.79,
 "pos": "TE",
-"snap_pct": 0.786,
-"snaps": 694,
+"snap_pct": 0.787,
+"snaps": 742,
 "team": "TEN",
 "weeks": [
 {
@@ -13746,16 +14535,21 @@
 "pct": 0.76,
 "snaps": 55,
 "week": 15
+},
+{
+"pct": 0.79,
+"snaps": 48,
+"week": 16
 }
 ]
 },
 "harold fannin": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040663",
-"last_pct": 0.83,
+"last_pct": 0.85,
 "pos": "TE",
 "snap_pct": 0.856,
-"snaps": 781,
+"snaps": 838,
 "team": "CLE",
 "weeks": [
 {
@@ -13827,16 +14621,21 @@
 "pct": 0.83,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.85,
+"snaps": 57,
+"week": 16
 }
 ]
 },
 "harrison bryant": {
-"gp": 2,
+"gp": 3,
 "id": "00-0036232",
-"last_pct": 0.23,
+"last_pct": 0.04,
 "pos": "TE",
-"snap_pct": 0.13,
-"snaps": 16,
+"snap_pct": 0.1,
+"snaps": 19,
 "team": "IND",
 "weeks": [
 {
@@ -13848,16 +14647,21 @@
 "pct": 0.23,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.04,
+"snaps": 3,
+"week": 16
 }
 ]
 },
 "harrison wallace": {
-"gp": 6,
+"gp": 7,
 "id": "00-0041368",
-"last_pct": 0.8,
+"last_pct": 0.92,
 "pos": "WR",
-"snap_pct": 0.447,
-"snaps": 170,
+"snap_pct": 0.514,
+"snaps": 227,
 "team": "ARI",
 "weeks": [
 {
@@ -13889,6 +14693,11 @@
 "pct": 0.8,
 "snaps": 55,
 "week": 15
+},
+{
+"pct": 0.92,
+"snaps": 57,
+"week": 16
 }
 ]
 },
@@ -13926,6 +14735,11 @@
 "pct": 0.07,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -13971,12 +14785,12 @@
 ]
 },
 "hunter henry": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033090",
-"last_pct": 0.68,
+"last_pct": 0.62,
 "pos": "TE",
-"snap_pct": 0.649,
-"snaps": 587,
+"snap_pct": 0.647,
+"snaps": 608,
 "team": "NE",
 "weeks": [
 {
@@ -14048,16 +14862,21 @@
 "pct": 0.68,
 "snaps": 52,
 "week": 15
+},
+{
+"pct": 0.62,
+"snaps": 21,
+"week": 16
 }
 ]
 },
 "hunter long": {
-"gp": 9,
+"gp": 10,
 "id": "00-0037004",
-"last_pct": 0.29,
+"last_pct": 0.31,
 "pos": "TE",
-"snap_pct": 0.396,
-"snaps": 220,
+"snap_pct": 0.387,
+"snaps": 239,
 "team": "ARI",
 "weeks": [
 {
@@ -14104,16 +14923,21 @@
 "pct": 0.29,
 "snaps": 20,
 "week": 15
+},
+{
+"pct": 0.31,
+"snaps": 19,
+"week": 16
 }
 ]
 },
 "hunter luepke": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038738",
-"last_pct": 0.17,
+"last_pct": 0.14,
 "pos": "FB",
-"snap_pct": 0.199,
-"snaps": 187,
+"snap_pct": 0.195,
+"snaps": 197,
 "team": "DAL",
 "weeks": [
 {
@@ -14185,16 +15009,21 @@
 "pct": 0.17,
 "snaps": 9,
 "week": 15
+},
+{
+"pct": 0.14,
+"snaps": 10,
+"week": 16
 }
 ]
 },
 "ian thomas": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034365",
-"last_pct": 0.38,
+"last_pct": 0.55,
 "pos": "TE",
-"snap_pct": 0.369,
-"snaps": 339,
+"snap_pct": 0.381,
+"snaps": 378,
 "team": "LV",
 "weeks": [
 {
@@ -14266,6 +15095,11 @@
 "pct": 0.38,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.55,
+"snaps": 39,
+"week": 16
 }
 ]
 },
@@ -14555,16 +15389,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "isaiah likely": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037838",
-"last_pct": 0.85,
+"last_pct": 0.91,
 "pos": "TE",
-"snap_pct": 0.778,
-"snaps": 728,
+"snap_pct": 0.787,
+"snaps": 780,
 "team": "NYG",
 "weeks": [
 {
@@ -14636,16 +15475,21 @@
 "pct": 0.85,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.91,
+"snaps": 52,
+"week": 16
 }
 ]
 },
 "isaiah williams": {
-"gp": 13,
+"gp": 14,
 "id": "00-0039451",
-"last_pct": 0.34,
+"last_pct": 0.3,
 "pos": "WR",
-"snap_pct": 0.498,
-"snaps": 402,
+"snap_pct": 0.484,
+"snaps": 427,
 "team": "NYJ",
 "weeks": [
 {
@@ -14712,6 +15556,11 @@
 "pct": 0.34,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.3,
+"snaps": 25,
+"week": 16
 }
 ]
 },
@@ -14748,12 +15597,12 @@
 ]
 },
 "j michael sturdivant": {
-"gp": 13,
+"gp": 14,
 "id": "00-0040948",
-"last_pct": 0.08,
+"last_pct": 0.06,
 "pos": "WR",
-"snap_pct": 0.148,
-"snaps": 123,
+"snap_pct": 0.142,
+"snaps": 127,
 "team": "GB",
 "weeks": [
 {
@@ -14820,6 +15669,11 @@
 "pct": 0.08,
 "snaps": 6,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
@@ -14845,12 +15699,12 @@
 ]
 },
 "jack bech": {
-"gp": 9,
+"gp": 10,
 "id": "00-0040729",
-"last_pct": 0.27,
+"last_pct": 0.37,
 "pos": "WR",
-"snap_pct": 0.446,
-"snaps": 255,
+"snap_pct": 0.438,
+"snaps": 281,
 "team": "LV",
 "weeks": [
 {
@@ -14897,16 +15751,21 @@
 "pct": 0.27,
 "snaps": 23,
 "week": 14
+},
+{
+"pct": 0.37,
+"snaps": 26,
+"week": 16
 }
 ]
 },
 "jack endries": {
-"gp": 10,
+"gp": 11,
 "id": "00-0041116",
-"last_pct": 0.24,
+"last_pct": 0.39,
 "pos": "TE",
-"snap_pct": 0.247,
-"snaps": 158,
+"snap_pct": 0.26,
+"snaps": 182,
 "team": "CIN",
 "weeks": [
 {
@@ -14963,6 +15822,11 @@
 "pct": 0.24,
 "snaps": 15,
 "week": 15
+},
+{
+"pct": 0.39,
+"snaps": 24,
+"week": 16
 }
 ]
 },
@@ -14994,6 +15858,11 @@
 "pct": 0.01,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -15013,13 +15882,29 @@
 }
 ]
 },
-"jackson hawes": {
-"gp": 14,
-"id": "00-0040194",
-"last_pct": 0.41,
+"jack westover": {
+"gp": 0,
+"id": "00-0039305",
+"last_pct": 0.0,
 "pos": "TE",
-"snap_pct": 0.381,
-"snaps": 361,
+"snap_pct": 0.0,
+"snaps": 0,
+"team": "NE",
+"weeks": [
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
+}
+]
+},
+"jackson hawes": {
+"gp": 15,
+"id": "00-0040194",
+"last_pct": 0.36,
+"pos": "TE",
+"snap_pct": 0.38,
+"snaps": 385,
 "team": "BUF",
 "weeks": [
 {
@@ -15091,6 +15976,11 @@
 "pct": 0.41,
 "snaps": 25,
 "week": 15
+},
+{
+"pct": 0.36,
+"snaps": 24,
+"week": 16
 }
 ]
 },
@@ -15126,12 +16016,12 @@
 ]
 },
 "jacob cowing": {
-"gp": 12,
+"gp": 13,
 "id": "00-0039365",
-"last_pct": 0.03,
+"last_pct": 0.14,
 "pos": "WR",
-"snap_pct": 0.245,
-"snaps": 181,
+"snap_pct": 0.237,
+"snaps": 189,
 "team": "SF",
 "weeks": [
 {
@@ -15193,6 +16083,11 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 13
+},
+{
+"pct": 0.14,
+"snaps": 8,
+"week": 16
 }
 ]
 },
@@ -15213,12 +16108,12 @@
 ]
 },
 "jacob saylors": {
-"gp": 6,
+"gp": 7,
 "id": "00-0038896",
-"last_pct": 0.14,
+"last_pct": 0.03,
 "pos": "RB",
-"snap_pct": 0.077,
-"snaps": 30,
+"snap_pct": 0.07,
+"snaps": 32,
 "team": "DET",
 "weeks": [
 {
@@ -15285,16 +16180,21 @@
 "pct": 0.14,
 "snaps": 8,
 "week": 15
+},
+{
+"pct": 0.03,
+"snaps": 2,
+"week": 16
 }
 ]
 },
 "jacoby brissett": {
-"gp": 13,
+"gp": 14,
 "id": "00-0033119",
-"last_pct": 1.0,
+"last_pct": 0.99,
 "pos": "QB",
-"snap_pct": 0.968,
-"snaps": 868,
+"snap_pct": 0.969,
+"snaps": 947,
 "team": "BAL",
 "weeks": [
 {
@@ -15361,16 +16261,21 @@
 "pct": 1.0,
 "snaps": 64,
 "week": 15
+},
+{
+"pct": 0.99,
+"snaps": 79,
+"week": 16
 }
 ]
 },
 "jacory croskey merritt": {
-"gp": 10,
+"gp": 11,
 "id": "00-0040242",
-"last_pct": 0.42,
+"last_pct": 0.6,
 "pos": "RB",
-"snap_pct": 0.459,
-"snaps": 286,
+"snap_pct": 0.472,
+"snaps": 321,
 "team": "WAS",
 "weeks": [
 {
@@ -15422,6 +16327,11 @@
 "pct": 0.42,
 "snaps": 22,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 35,
+"week": 16
 }
 ]
 },
@@ -15472,12 +16382,12 @@
 ]
 },
 "jaden bradley": {
-"gp": 3,
+"gp": 4,
 "id": "00-0041176",
-"last_pct": 0.38,
+"last_pct": 0.05,
 "pos": "WR",
-"snap_pct": 0.287,
-"snaps": 49,
+"snap_pct": 0.228,
+"snaps": 52,
 "team": "WAS",
 "weeks": [
 {
@@ -15494,16 +16404,21 @@
 "pct": 0.38,
 "snaps": 20,
 "week": 15
+},
+{
+"pct": 0.05,
+"snaps": 3,
+"week": 16
 }
 ]
 },
 "jahan dotson": {
-"gp": 12,
+"gp": 13,
 "id": "00-0037741",
-"last_pct": 0.94,
+"last_pct": 0.98,
 "pos": "WR",
-"snap_pct": 0.741,
-"snaps": 565,
+"snap_pct": 0.759,
+"snaps": 613,
 "team": "ATL",
 "weeks": [
 {
@@ -15565,16 +16480,21 @@
 "pct": 0.94,
 "snaps": 73,
 "week": 15
+},
+{
+"pct": 0.98,
+"snaps": 48,
+"week": 16
 }
 ]
 },
 "jahdae walker": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040277",
-"last_pct": 0.17,
+"last_pct": 0.06,
 "pos": "WR",
-"snap_pct": 0.124,
-"snaps": 123,
+"snap_pct": 0.12,
+"snaps": 127,
 "team": "CHI",
 "weeks": [
 {
@@ -15646,16 +16566,21 @@
 "pct": 0.17,
 "snaps": 12,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
 "jahmyr gibbs": {
-"gp": 13,
+"gp": 14,
 "id": "00-0039139",
-"last_pct": 0.86,
+"last_pct": 0.69,
 "pos": "RB",
-"snap_pct": 0.754,
-"snaps": 652,
+"snap_pct": 0.749,
+"snaps": 699,
 "team": "DET",
 "weeks": [
 {
@@ -15722,16 +16647,21 @@
 "pct": 0.86,
 "snaps": 49,
 "week": 15
+},
+{
+"pct": 0.69,
+"snaps": 47,
+"week": 16
 }
 ]
 },
 "jake briningstool": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040081",
-"last_pct": 0.18,
+"last_pct": 0.22,
 "pos": "TE",
-"snap_pct": 0.171,
-"snaps": 158,
+"snap_pct": 0.174,
+"snaps": 173,
 "team": "KC",
 "weeks": [
 {
@@ -15803,6 +16733,11 @@
 "pct": 0.18,
 "snaps": 12,
 "week": 15
+},
+{
+"pct": 0.22,
+"snaps": 15,
+"week": 16
 }
 ]
 },
@@ -15879,12 +16814,12 @@
 ]
 },
 "jakobi lane": {
-"gp": 10,
+"gp": 11,
 "id": "00-0040870",
-"last_pct": 0.88,
+"last_pct": 0.9,
 "pos": "WR",
-"snap_pct": 0.583,
-"snaps": 358,
+"snap_pct": 0.612,
+"snaps": 430,
 "team": "BAL",
 "weeks": [
 {
@@ -15936,16 +16871,21 @@
 "pct": 0.88,
 "snaps": 56,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 72,
+"week": 16
 }
 ]
 },
 "jakobi meyers": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034960",
-"last_pct": 0.84,
+"last_pct": 0.68,
 "pos": "WR",
-"snap_pct": 0.79,
-"snaps": 711,
+"snap_pct": 0.783,
+"snaps": 754,
 "team": "JAX",
 "weeks": [
 {
@@ -16017,6 +16957,11 @@
 "pct": 0.84,
 "snaps": 58,
 "week": 15
+},
+{
+"pct": 0.68,
+"snaps": 43,
+"week": 16
 }
 ]
 },
@@ -16118,12 +17063,12 @@
 ]
 },
 "jalen coker": {
-"gp": 13,
+"gp": 14,
 "id": "00-0039491",
 "last_pct": 0.86,
 "pos": "WR",
-"snap_pct": 0.772,
-"snaps": 685,
+"snap_pct": 0.778,
+"snaps": 752,
 "team": "CAR",
 "weeks": [
 {
@@ -16190,6 +17135,11 @@
 "pct": 0.86,
 "snaps": 62,
 "week": 15
+},
+{
+"pct": 0.86,
+"snaps": 67,
+"week": 16
 }
 ]
 },
@@ -16230,12 +17180,12 @@
 ]
 },
 "jalen mcmillan": {
-"gp": 5,
+"gp": 6,
 "id": "00-0039855",
-"last_pct": 0.57,
+"last_pct": 0.12,
 "pos": "WR",
-"snap_pct": 0.282,
-"snaps": 100,
+"snap_pct": 0.255,
+"snaps": 109,
 "team": "TB",
 "weeks": [
 {
@@ -16262,6 +17212,11 @@
 "pct": 0.57,
 "snaps": 39,
 "week": 15
+},
+{
+"pct": 0.12,
+"snaps": 9,
+"week": 16
 }
 ]
 },
@@ -16304,16 +17259,21 @@
 "pct": 0.01,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "jalen nailor": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037291",
-"last_pct": 0.57,
+"last_pct": 0.62,
 "pos": "WR",
-"snap_pct": 0.631,
-"snaps": 535,
+"snap_pct": 0.63,
+"snaps": 579,
 "team": "LV",
 "weeks": [
 {
@@ -16380,6 +17340,11 @@
 "pct": 0.57,
 "snaps": 36,
 "week": 15
+},
+{
+"pct": 0.62,
+"snaps": 44,
+"week": 16
 }
 ]
 },
@@ -16481,12 +17446,12 @@
 ]
 },
 "jalen tolbert": {
-"gp": 10,
+"gp": 11,
 "id": "00-0037666",
-"last_pct": 0.17,
+"last_pct": 0.24,
 "pos": "WR",
-"snap_pct": 0.205,
-"snaps": 129,
+"snap_pct": 0.208,
+"snaps": 144,
 "team": "MIA",
 "weeks": [
 {
@@ -16538,16 +17503,21 @@
 "pct": 0.17,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.24,
+"snaps": 15,
+"week": 16
 }
 ]
 },
 "jalin hyatt": {
-"gp": 7,
+"gp": 8,
 "id": "00-0038938",
-"last_pct": 0.41,
+"last_pct": 0.51,
 "pos": "WR",
-"snap_pct": 0.133,
-"snaps": 58,
+"snap_pct": 0.18,
+"snaps": 87,
 "team": "NYG",
 "weeks": [
 {
@@ -16589,6 +17559,11 @@
 "pct": 0.41,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.51,
+"snaps": 29,
+"week": 16
 }
 ]
 },
@@ -16629,12 +17604,12 @@
 ]
 },
 "jam miller": {
-"gp": 2,
+"gp": 3,
 "id": null,
-"last_pct": 0.03,
+"last_pct": 0.06,
 "pos": "RB",
-"snap_pct": 0.065,
-"snaps": 8,
+"snap_pct": 0.063,
+"snaps": 11,
 "team": "ATL",
 "weeks": [
 {
@@ -16646,6 +17621,11 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 13
+},
+{
+"pct": 0.06,
+"snaps": 3,
+"week": 16
 }
 ]
 },
@@ -16666,12 +17646,12 @@
 ]
 },
 "jamarr chase": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036900",
-"last_pct": 0.89,
+"last_pct": 0.82,
 "pos": "WR",
-"snap_pct": 0.851,
-"snaps": 758,
+"snap_pct": 0.849,
+"snaps": 808,
 "team": "CIN",
 "weeks": [
 {
@@ -16743,16 +17723,21 @@
 "pct": 0.89,
 "snaps": 56,
 "week": 15
+},
+{
+"pct": 0.82,
+"snaps": 50,
+"week": 16
 }
 ]
 },
 "jameis winston": {
-"gp": 13,
+"gp": 14,
 "id": "00-0031503",
-"last_pct": 0.03,
+"last_pct": 0.07,
 "pos": "QB",
-"snap_pct": 0.386,
-"snaps": 351,
+"snap_pct": 0.364,
+"snaps": 355,
 "team": "NYG",
 "weeks": [
 {
@@ -16819,16 +17804,21 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 15
+},
+{
+"pct": 0.07,
+"snaps": 4,
+"week": 16
 }
 ]
 },
 "james cook": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037248",
-"last_pct": 0.64,
+"last_pct": 0.54,
 "pos": "RB",
-"snap_pct": 0.631,
-"snaps": 593,
+"snap_pct": 0.625,
+"snaps": 629,
 "team": "BUF",
 "weeks": [
 {
@@ -16900,16 +17890,21 @@
 "pct": 0.64,
 "snaps": 39,
 "week": 15
+},
+{
+"pct": 0.54,
+"snaps": 36,
+"week": 16
 }
 ]
 },
 "james mitchell": {
-"gp": 7,
+"gp": 8,
 "id": "00-0037282",
-"last_pct": 0.17,
+"last_pct": 0.19,
 "pos": "TE",
-"snap_pct": 0.183,
-"snaps": 88,
+"snap_pct": 0.184,
+"snaps": 101,
 "team": "DAL",
 "weeks": [
 {
@@ -16946,16 +17941,21 @@
 "pct": 0.17,
 "snaps": 9,
 "week": 15
+},
+{
+"pct": 0.19,
+"snaps": 13,
+"week": 16
 }
 ]
 },
 "jameson williams": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037240",
-"last_pct": 0.79,
+"last_pct": 0.88,
 "pos": "WR",
-"snap_pct": 0.851,
-"snaps": 793,
+"snap_pct": 0.853,
+"snaps": 853,
 "team": "DET",
 "weeks": [
 {
@@ -17027,16 +18027,21 @@
 "pct": 0.79,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.88,
+"snaps": 60,
+"week": 16
 }
 ]
 },
 "jared goff": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033106",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.986,
-"snaps": 917,
+"snap_pct": 0.987,
+"snaps": 985,
 "team": "DET",
 "weeks": [
 {
@@ -17108,6 +18113,11 @@
 "pct": 1.0,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 68,
+"week": 16
 }
 ]
 },
@@ -17247,12 +18257,12 @@
 ]
 },
 "jatavion sanders": {
-"gp": 2,
+"gp": 3,
 "id": "00-0039356",
-"last_pct": 0.1,
+"last_pct": 0.08,
 "pos": "TE",
-"snap_pct": 0.155,
-"snaps": 23,
+"snap_pct": 0.13,
+"snaps": 29,
 "team": "CAR",
 "weeks": [
 {
@@ -17274,6 +18284,11 @@
 "pct": 0.1,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.08,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -17329,12 +18344,12 @@
 ]
 },
 "javonte williams": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036997",
-"last_pct": 0.91,
+"last_pct": 0.8,
 "pos": "RB",
-"snap_pct": 0.744,
-"snaps": 712,
+"snap_pct": 0.748,
+"snaps": 767,
 "team": "DAL",
 "weeks": [
 {
@@ -17406,6 +18421,11 @@
 "pct": 0.91,
 "snaps": 49,
 "week": 15
+},
+{
+"pct": 0.8,
+"snaps": 55,
+"week": 16
 }
 ]
 },
@@ -17436,12 +18456,12 @@
 ]
 },
 "jaxon smith njigba": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038543",
-"last_pct": 0.83,
+"last_pct": 0.77,
 "pos": "WR",
-"snap_pct": 0.821,
-"snaps": 734,
+"snap_pct": 0.818,
+"snaps": 782,
 "team": "SEA",
 "weeks": [
 {
@@ -17513,6 +18533,11 @@
 "pct": 0.83,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.77,
+"snaps": 48,
+"week": 16
 }
 ]
 },
@@ -17538,12 +18563,12 @@
 ]
 },
 "jayden daniels": {
-"gp": 12,
+"gp": 13,
 "id": "00-0039910",
-"last_pct": 0.94,
+"last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.884,
-"snaps": 670,
+"snap_pct": 0.893,
+"snaps": 728,
 "team": "WAS",
 "weeks": [
 {
@@ -17605,6 +18630,11 @@
 "pct": 0.94,
 "snaps": 49,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 58,
+"week": 16
 }
 ]
 },
@@ -17677,6 +18707,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -17712,12 +18747,12 @@
 ]
 },
 "jaylen waddle": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036613",
-"last_pct": 0.59,
+"last_pct": 0.61,
 "pos": "WR",
-"snap_pct": 0.583,
-"snaps": 523,
+"snap_pct": 0.585,
+"snaps": 566,
 "team": "DEN",
 "weeks": [
 {
@@ -17789,16 +18824,21 @@
 "pct": 0.59,
 "snaps": 37,
 "week": 15
+},
+{
+"pct": 0.61,
+"snaps": 43,
+"week": 16
 }
 ]
 },
 "jaylen warren": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037228",
-"last_pct": 0.57,
+"last_pct": 0.5,
 "pos": "RB",
-"snap_pct": 0.671,
-"snaps": 614,
+"snap_pct": 0.66,
+"snaps": 644,
 "team": "PIT",
 "weeks": [
 {
@@ -17870,16 +18910,21 @@
 "pct": 0.57,
 "snaps": 46,
 "week": 15
+},
+{
+"pct": 0.5,
+"snaps": 30,
+"week": 16
 }
 ]
 },
 "jaylen wright": {
-"gp": 12,
+"gp": 13,
 "id": "00-0039874",
-"last_pct": 0.41,
+"last_pct": 0.06,
 "pos": "RB",
-"snap_pct": 0.203,
-"snaps": 140,
+"snap_pct": 0.192,
+"snaps": 144,
 "team": "MIA",
 "weeks": [
 {
@@ -17941,6 +18986,11 @@
 "pct": 0.41,
 "snaps": 17,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
@@ -18078,12 +19128,12 @@
 ]
 },
 "jeremiyah love": {
-"gp": 6,
+"gp": 7,
 "id": "00-0041027",
-"last_pct": 0.19,
+"last_pct": 0.48,
 "pos": "RB",
-"snap_pct": 0.433,
-"snaps": 189,
+"snap_pct": 0.44,
+"snaps": 219,
 "team": "ARI",
 "weeks": [
 {
@@ -18115,6 +19165,11 @@
 "pct": 0.19,
 "snaps": 15,
 "week": 8
+},
+{
+"pct": 0.48,
+"snaps": 30,
+"week": 16
 }
 ]
 },
@@ -18140,12 +19195,12 @@
 ]
 },
 "jeremy ruckert": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037805",
-"last_pct": 0.46,
+"last_pct": 0.38,
 "pos": "TE",
-"snap_pct": 0.337,
-"snaps": 293,
+"snap_pct": 0.34,
+"snaps": 324,
 "team": "NYJ",
 "weeks": [
 {
@@ -18217,6 +19272,11 @@
 "pct": 0.46,
 "snaps": 33,
 "week": 15
+},
+{
+"pct": 0.38,
+"snaps": 31,
+"week": 16
 }
 ]
 },
@@ -18237,12 +19297,12 @@
 ]
 },
 "jerry jeudy": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036407",
-"last_pct": 0.52,
+"last_pct": 0.6,
 "pos": "WR",
-"snap_pct": 0.584,
-"snaps": 532,
+"snap_pct": 0.585,
+"snaps": 572,
 "team": "CLE",
 "weeks": [
 {
@@ -18314,6 +19374,11 @@
 "pct": 0.52,
 "snaps": 31,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 40,
+"week": 16
 }
 ]
 },
@@ -18380,12 +19445,12 @@
 ]
 },
 "jj mccarthy": {
-"gp": 10,
+"gp": 11,
 "id": "00-0039923",
-"last_pct": 0.97,
+"last_pct": 0.93,
 "pos": "QB",
-"snap_pct": 0.786,
-"snaps": 509,
+"snap_pct": 0.799,
+"snaps": 562,
 "team": "NYG",
 "weeks": [
 {
@@ -18437,16 +19502,21 @@
 "pct": 0.97,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.93,
+"snaps": 53,
+"week": 16
 }
 ]
 },
 "jk dobbins": {
-"gp": 12,
+"gp": 13,
 "id": "00-0036158",
-"last_pct": 0.32,
+"last_pct": 0.33,
 "pos": "RB",
-"snap_pct": 0.312,
-"snaps": 234,
+"snap_pct": 0.313,
+"snaps": 255,
 "team": "JAX",
 "weeks": [
 {
@@ -18508,16 +19578,21 @@
 "pct": 0.32,
 "snaps": 22,
 "week": 15
+},
+{
+"pct": 0.33,
+"snaps": 21,
+"week": 16
 }
 ]
 },
 "joe burrow": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036442",
-"last_pct": 0.9,
+"last_pct": 0.89,
 "pos": "QB",
-"snap_pct": 0.979,
-"snaps": 882,
+"snap_pct": 0.973,
+"snaps": 936,
 "team": "CIN",
 "weeks": [
 {
@@ -18589,32 +19664,42 @@
 "pct": 0.9,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.89,
+"snaps": 54,
+"week": 16
 }
 ]
 },
 "joe fagnano": {
-"gp": 1,
+"gp": 2,
 "id": "00-0040981",
-"last_pct": 1.0,
+"last_pct": 0.01,
 "pos": "QB",
-"snap_pct": 1.0,
-"snaps": 56,
+"snap_pct": 0.505,
+"snaps": 57,
 "team": "BAL",
 "weeks": [
 {
 "pct": 1.0,
 "snaps": 56,
 "week": 9
+},
+{
+"pct": 0.01,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "joe flacco": {
-"gp": 4,
+"gp": 5,
 "id": "00-0026158",
-"last_pct": 0.1,
+"last_pct": 0.11,
 "pos": "QB",
-"snap_pct": 0.073,
-"snaps": 18,
+"snap_pct": 0.08,
+"snaps": 25,
 "team": "CIN",
 "weeks": [
 {
@@ -18641,6 +19726,11 @@
 "pct": 0.1,
 "snaps": 6,
 "week": 15
+},
+{
+"pct": 0.11,
+"snaps": 7,
+"week": 16
 }
 ]
 },
@@ -18685,13 +19775,29 @@
 }
 ]
 },
+"joe mixon": {
+"gp": 1,
+"id": "00-0033897",
+"last_pct": 0.16,
+"pos": "RB",
+"snap_pct": 0.16,
+"snaps": 10,
+"team": "SEA",
+"weeks": [
+{
+"pct": 0.16,
+"snaps": 10,
+"week": 16
+}
+]
+},
 "john bates": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036628",
-"last_pct": 0.38,
+"last_pct": 0.83,
 "pos": "TE",
-"snap_pct": 0.403,
-"snaps": 356,
+"snap_pct": 0.431,
+"snaps": 404,
 "team": "WAS",
 "weeks": [
 {
@@ -18763,6 +19869,11 @@
 "pct": 0.38,
 "snaps": 20,
 "week": 15
+},
+{
+"pct": 0.83,
+"snaps": 48,
+"week": 16
 }
 ]
 },
@@ -18788,12 +19899,12 @@
 ]
 },
 "john metchie": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037614",
-"last_pct": 0.44,
+"last_pct": 0.36,
 "pos": "WR",
-"snap_pct": 0.335,
-"snaps": 304,
+"snap_pct": 0.337,
+"snaps": 332,
 "team": "CAR",
 "weeks": [
 {
@@ -18860,16 +19971,21 @@
 "pct": 0.44,
 "snaps": 32,
 "week": 15
+},
+{
+"pct": 0.36,
+"snaps": 28,
+"week": 16
 }
 ]
 },
 "johnny mundt": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033246",
-"last_pct": 0.27,
+"last_pct": 0.05,
 "pos": "TE",
-"snap_pct": 0.339,
-"snaps": 290,
+"snap_pct": 0.319,
+"snaps": 293,
 "team": "PHI",
 "weeks": [
 {
@@ -18941,16 +20057,21 @@
 "pct": 0.27,
 "snaps": 17,
 "week": 15
+},
+{
+"pct": 0.05,
+"snaps": 3,
+"week": 16
 }
 ]
 },
 "jonah coleman": {
-"gp": 10,
+"gp": 11,
 "id": "00-0041496",
-"last_pct": 0.46,
+"last_pct": 0.41,
 "pos": "RB",
-"snap_pct": 0.536,
-"snaps": 365,
+"snap_pct": 0.525,
+"snaps": 394,
 "team": "DEN",
 "weeks": [
 {
@@ -19002,16 +20123,21 @@
 "pct": 0.46,
 "snaps": 29,
 "week": 15
+},
+{
+"pct": 0.41,
+"snaps": 29,
+"week": 16
 }
 ]
 },
 "jonathan mingo": {
-"gp": 10,
+"gp": 11,
 "id": "00-0039062",
-"last_pct": 0.09,
+"last_pct": 0.07,
 "pos": "WR",
-"snap_pct": 0.215,
-"snaps": 149,
+"snap_pct": 0.202,
+"snaps": 154,
 "team": "DAL",
 "weeks": [
 {
@@ -19063,16 +20189,21 @@
 "pct": 0.09,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.07,
+"snaps": 5,
+"week": 16
 }
 ]
 },
 "jonathan taylor": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036223",
-"last_pct": 0.82,
+"last_pct": 0.68,
 "pos": "RB",
-"snap_pct": 0.774,
-"snaps": 706,
+"snap_pct": 0.767,
+"snaps": 752,
 "team": "IND",
 "weeks": [
 {
@@ -19144,16 +20275,21 @@
 "pct": 0.82,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.68,
+"snaps": 46,
+"week": 16
 }
 ]
 },
 "jonathon brooks": {
-"gp": 5,
+"gp": 6,
 "id": "00-0039344",
-"last_pct": 0.28,
+"last_pct": 0.23,
 "pos": "RB",
-"snap_pct": 0.238,
-"snaps": 82,
+"snap_pct": 0.237,
+"snaps": 100,
 "team": "CAR",
 "weeks": [
 {
@@ -19180,16 +20316,21 @@
 "pct": 0.28,
 "snaps": 20,
 "week": 15
+},
+{
+"pct": 0.23,
+"snaps": 18,
+"week": 16
 }
 ]
 },
 "jonnu smith": {
-"gp": 13,
+"gp": 14,
 "id": "00-0033858",
-"last_pct": 0.59,
+"last_pct": 0.81,
 "pos": "TE",
-"snap_pct": 0.306,
-"snaps": 256,
+"snap_pct": 0.342,
+"snaps": 307,
 "team": "GB",
 "weeks": [
 {
@@ -19256,16 +20397,21 @@
 "pct": 0.59,
 "snaps": 43,
 "week": 15
+},
+{
+"pct": 0.81,
+"snaps": 51,
+"week": 16
 }
 ]
 },
 "jordan addison": {
-"gp": 10,
+"gp": 11,
 "id": "00-0038994",
-"last_pct": 0.89,
+"last_pct": 0.92,
 "pos": "WR",
-"snap_pct": 0.843,
-"snaps": 522,
+"snap_pct": 0.85,
+"snaps": 583,
 "team": "MIN",
 "weeks": [
 {
@@ -19317,6 +20463,11 @@
 "pct": 0.89,
 "snaps": 63,
 "week": 15
+},
+{
+"pct": 0.92,
+"snaps": 61,
+"week": 16
 }
 ]
 },
@@ -19404,16 +20555,21 @@
 "pct": 0.1,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "jordan love": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036264",
-"last_pct": 0.92,
+"last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.98,
-"snaps": 869,
+"snap_pct": 0.981,
+"snaps": 932,
 "team": "GB",
 "weeks": [
 {
@@ -19485,16 +20641,21 @@
 "pct": 0.92,
 "snaps": 67,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 63,
+"week": 16
 }
 ]
 },
 "jordan mason": {
-"gp": 10,
+"gp": 11,
 "id": "00-0037525",
-"last_pct": 0.25,
+"last_pct": 0.32,
 "pos": "RB",
-"snap_pct": 0.442,
-"snaps": 282,
+"snap_pct": 0.431,
+"snaps": 303,
 "team": "MIN",
 "weeks": [
 {
@@ -19546,16 +20707,21 @@
 "pct": 0.25,
 "snaps": 18,
 "week": 15
+},
+{
+"pct": 0.32,
+"snaps": 21,
+"week": 16
 }
 ]
 },
 "jordan watkins": {
-"gp": 11,
+"gp": 12,
 "id": "00-0040172",
-"last_pct": 0.31,
+"last_pct": 0.59,
 "pos": "WR",
-"snap_pct": 0.512,
-"snaps": 362,
+"snap_pct": 0.518,
+"snaps": 395,
 "team": "SF",
 "weeks": [
 {
@@ -19612,6 +20778,11 @@
 "pct": 0.31,
 "snaps": 22,
 "week": 15
+},
+{
+"pct": 0.59,
+"snaps": 33,
+"week": 16
 }
 ]
 },
@@ -19667,12 +20838,12 @@
 ]
 },
 "jordyn tyson": {
-"gp": 7,
+"gp": 8,
 "id": "00-0041029",
-"last_pct": 0.69,
+"last_pct": 0.73,
 "pos": "WR",
-"snap_pct": 0.61,
-"snaps": 287,
+"snap_pct": 0.625,
+"snaps": 332,
 "team": "NO",
 "weeks": [
 {
@@ -19709,16 +20880,21 @@
 "pct": 0.69,
 "snaps": 47,
 "week": 15
+},
+{
+"pct": 0.73,
+"snaps": 45,
+"week": 16
 }
 ]
 },
 "josh allen": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034857",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.989,
-"snaps": 931,
+"snap_pct": 0.99,
+"snaps": 998,
 "team": "BUF",
 "weeks": [
 {
@@ -19790,16 +20966,21 @@
 "pct": 1.0,
 "snaps": 61,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 67,
+"week": 16
 }
 ]
 },
 "josh cameron": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041100",
-"last_pct": 0.38,
+"last_pct": 0.11,
 "pos": "WR",
-"snap_pct": 0.476,
-"snaps": 424,
+"snap_pct": 0.451,
+"snaps": 431,
 "team": "JAX",
 "weeks": [
 {
@@ -19871,16 +21052,21 @@
 "pct": 0.38,
 "snaps": 26,
 "week": 15
+},
+{
+"pct": 0.11,
+"snaps": 7,
+"week": 16
 }
 ]
 },
 "josh cuevas": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040887",
-"last_pct": 0.19,
+"last_pct": 0.25,
 "pos": "TE",
-"snap_pct": 0.219,
-"snaps": 191,
+"snap_pct": 0.221,
+"snaps": 211,
 "team": "BAL",
 "weeks": [
 {
@@ -19952,16 +21138,21 @@
 "pct": 0.19,
 "snaps": 12,
 "week": 15
+},
+{
+"pct": 0.25,
+"snaps": 20,
+"week": 16
 }
 ]
 },
 "josh downs": {
-"gp": 15,
+"gp": 16,
 "id": "00-0038997",
-"last_pct": 0.38,
+"last_pct": 0.34,
 "pos": "WR",
-"snap_pct": 0.625,
-"snaps": 618,
+"snap_pct": 0.607,
+"snaps": 641,
 "team": "KC",
 "weeks": [
 {
@@ -20038,16 +21229,21 @@
 "pct": 0.38,
 "snaps": 25,
 "week": 15
+},
+{
+"pct": 0.34,
+"snaps": 23,
+"week": 16
 }
 ]
 },
 "josh jacobs": {
-"gp": 6,
+"gp": 7,
 "id": "00-0035700",
-"last_pct": 0.6,
+"last_pct": 0.75,
 "pos": "RB",
-"snap_pct": 0.533,
-"snaps": 213,
+"snap_pct": 0.564,
+"snaps": 260,
 "team": "GB",
 "weeks": [
 {
@@ -20079,6 +21275,11 @@
 "pct": 0.6,
 "snaps": 44,
 "week": 15
+},
+{
+"pct": 0.75,
+"snaps": 47,
+"week": 16
 }
 ]
 },
@@ -20243,12 +21444,12 @@
 ]
 },
 "josh williams": {
-"gp": 3,
+"gp": 4,
 "id": "00-0040429",
-"last_pct": 0.38,
+"last_pct": 0.29,
 "pos": "RB",
 "snap_pct": 0.29,
-"snaps": 61,
+"snaps": 82,
 "team": "TB",
 "weeks": [
 {
@@ -20270,6 +21471,11 @@
 "pct": 0.38,
 "snaps": 26,
 "week": 15
+},
+{
+"pct": 0.29,
+"snaps": 21,
+"week": 16
 }
 ]
 },
@@ -20311,12 +21517,12 @@
 ]
 },
 "julius chestnut": {
-"gp": 3,
+"gp": 4,
 "id": "00-0037594",
-"last_pct": 0.01,
+"last_pct": 0.02,
 "pos": "RB",
-"snap_pct": 0.023,
-"snaps": 5,
+"snap_pct": 0.022,
+"snaps": 6,
 "team": "TEN",
 "weeks": [
 {
@@ -20388,16 +21594,21 @@
 "pct": 0.01,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.02,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "justice hill": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034975",
-"last_pct": 0.47,
+"last_pct": 0.54,
 "pos": "RB",
-"snap_pct": 0.452,
-"snaps": 396,
+"snap_pct": 0.458,
+"snaps": 439,
 "team": "BAL",
 "weeks": [
 {
@@ -20469,6 +21680,11 @@
 "pct": 0.47,
 "snaps": 30,
 "week": 15
+},
+{
+"pct": 0.54,
+"snaps": 43,
+"week": 16
 }
 ]
 },
@@ -20504,12 +21720,12 @@
 ]
 },
 "justin herbert": {
-"gp": 13,
+"gp": 14,
 "id": "00-0036355",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.984,
-"snaps": 816,
+"snap_pct": 0.985,
+"snaps": 887,
 "team": "LAC",
 "weeks": [
 {
@@ -20576,16 +21792,21 @@
 "pct": 1.0,
 "snaps": 71,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 71,
+"week": 16
 }
 ]
 },
 "justin jefferson": {
-"gp": 13,
+"gp": 14,
 "id": "00-0036322",
-"last_pct": 0.99,
+"last_pct": 0.97,
 "pos": "WR",
-"snap_pct": 0.862,
-"snaps": 709,
+"snap_pct": 0.87,
+"snaps": 773,
 "team": "MIN",
 "weeks": [
 {
@@ -20652,6 +21873,11 @@
 "pct": 0.99,
 "snaps": 70,
 "week": 15
+},
+{
+"pct": 0.97,
+"snaps": 64,
+"week": 16
 }
 ]
 },
@@ -20678,6 +21904,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -20703,12 +21934,12 @@
 ]
 },
 "juwan johnson": {
-"gp": 13,
+"gp": 14,
 "id": "00-0036040",
-"last_pct": 0.62,
+"last_pct": 0.34,
 "pos": "TE",
-"snap_pct": 0.593,
-"snaps": 530,
+"snap_pct": 0.575,
+"snaps": 551,
 "team": "NO",
 "weeks": [
 {
@@ -20775,6 +22006,11 @@
 "pct": 0.62,
 "snaps": 42,
 "week": 15
+},
+{
+"pct": 0.34,
+"snaps": 21,
+"week": 16
 }
 ]
 },
@@ -20851,12 +22087,12 @@
 ]
 },
 "kaelon black": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041052",
-"last_pct": 0.25,
+"last_pct": 0.14,
 "pos": "RB",
-"snap_pct": 0.274,
-"snaps": 242,
+"snap_pct": 0.265,
+"snaps": 250,
 "team": "SF",
 "weeks": [
 {
@@ -20928,6 +22164,11 @@
 "pct": 0.25,
 "snaps": 18,
 "week": 15
+},
+{
+"pct": 0.14,
+"snaps": 8,
+"week": 16
 }
 ]
 },
@@ -21020,16 +22261,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 7
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "kalif raymond": {
-"gp": 14,
+"gp": 15,
 "id": "00-0032464",
-"last_pct": 0.62,
+"last_pct": 0.43,
 "pos": "WR",
-"snap_pct": 0.609,
-"snaps": 600,
+"snap_pct": 0.597,
+"snaps": 630,
 "team": "CHI",
 "weeks": [
 {
@@ -21101,6 +22347,11 @@
 "pct": 0.62,
 "snaps": 44,
 "week": 15
+},
+{
+"pct": 0.43,
+"snaps": 30,
+"week": 16
 }
 ]
 },
@@ -21186,12 +22437,12 @@
 ]
 },
 "kavontae turpin": {
-"gp": 9,
+"gp": 10,
 "id": "00-0037801",
-"last_pct": 0.11,
+"last_pct": 0.2,
 "pos": "WR",
-"snap_pct": 0.162,
-"snaps": 98,
+"snap_pct": 0.166,
+"snaps": 112,
 "team": "DAL",
 "weeks": [
 {
@@ -21243,16 +22494,21 @@
 "pct": 0.11,
 "snaps": 6,
 "week": 15
+},
+{
+"pct": 0.2,
+"snaps": 14,
+"week": 16
 }
 ]
 },
 "kayshon boutte": {
-"gp": 10,
+"gp": 11,
 "id": "00-0038608",
-"last_pct": 0.52,
+"last_pct": 0.31,
 "pos": "WR",
-"snap_pct": 0.535,
-"snaps": 353,
+"snap_pct": 0.515,
+"snaps": 374,
 "team": "HOU",
 "weeks": [
 {
@@ -21304,16 +22560,21 @@
 "pct": 0.52,
 "snaps": 34,
 "week": 11
+},
+{
+"pct": 0.31,
+"snaps": 21,
+"week": 16
 }
 ]
 },
 "kaytron allen": {
-"gp": 8,
+"gp": 9,
 "id": "00-0041096",
-"last_pct": 0.44,
+"last_pct": 0.16,
 "pos": "RB",
-"snap_pct": 0.205,
-"snaps": 97,
+"snap_pct": 0.2,
+"snaps": 107,
 "team": "MIA",
 "weeks": [
 {
@@ -21380,16 +22641,21 @@
 "pct": 0.44,
 "snaps": 18,
 "week": 15
+},
+{
+"pct": 0.16,
+"snaps": 10,
+"week": 16
 }
 ]
 },
 "kc concepcion": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041547",
-"last_pct": 0.75,
+"last_pct": 0.81,
 "pos": "WR",
-"snap_pct": 0.756,
-"snaps": 689,
+"snap_pct": 0.759,
+"snaps": 743,
 "team": "CLE",
 "weeks": [
 {
@@ -21461,16 +22727,21 @@
 "pct": 0.75,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.81,
+"snaps": 54,
+"week": 16
 }
 ]
 },
 "keandre lambert smith": {
-"gp": 8,
+"gp": 9,
 "id": "00-0040184",
-"last_pct": 0.23,
+"last_pct": 0.31,
 "pos": "WR",
-"snap_pct": 0.274,
-"snaps": 148,
+"snap_pct": 0.278,
+"snaps": 170,
 "team": "LAC",
 "weeks": [
 {
@@ -21517,16 +22788,21 @@
 "pct": 0.23,
 "snaps": 16,
 "week": 15
+},
+{
+"pct": 0.31,
+"snaps": 22,
+"week": 16
 }
 ]
 },
 "keaton mitchell": {
-"gp": 13,
+"gp": 14,
 "id": "00-0038454",
 "last_pct": 0.18,
 "pos": "RB",
-"snap_pct": 0.257,
-"snaps": 215,
+"snap_pct": 0.251,
+"snaps": 228,
 "team": "LAC",
 "weeks": [
 {
@@ -21593,6 +22869,11 @@
 "pct": 0.18,
 "snaps": 13,
 "week": 15
+},
+{
+"pct": 0.18,
+"snaps": 13,
+"week": 16
 }
 ]
 },
@@ -21623,12 +22904,12 @@
 ]
 },
 "keenan allen": {
-"gp": 14,
+"gp": 15,
 "id": "00-0030279",
-"last_pct": 0.6,
+"last_pct": 0.71,
 "pos": "WR",
-"snap_pct": 0.568,
-"snaps": 523,
+"snap_pct": 0.577,
+"snaps": 563,
 "team": "SF",
 "weeks": [
 {
@@ -21700,6 +22981,11 @@
 "pct": 0.6,
 "snaps": 43,
 "week": 15
+},
+{
+"pct": 0.71,
+"snaps": 40,
+"week": 16
 }
 ]
 },
@@ -21934,16 +23220,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "kenneth walker": {
-"gp": 11,
+"gp": 12,
 "id": "00-0038134",
-"last_pct": 0.79,
+"last_pct": 0.7,
 "pos": "RB",
-"snap_pct": 0.74,
-"snaps": 528,
+"snap_pct": 0.737,
+"snaps": 575,
 "team": "KC",
 "weeks": [
 {
@@ -22000,6 +23291,11 @@
 "pct": 0.79,
 "snaps": 52,
 "week": 15
+},
+{
+"pct": 0.7,
+"snaps": 47,
+"week": 16
 }
 ]
 },
@@ -22117,12 +23413,12 @@
 ]
 },
 "kenyon sadiq": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041032",
-"last_pct": 0.54,
+"last_pct": 0.59,
 "pos": "TE",
-"snap_pct": 0.471,
-"snaps": 408,
+"snap_pct": 0.479,
+"snaps": 456,
 "team": "NYJ",
 "weeks": [
 {
@@ -22194,16 +23490,21 @@
 "pct": 0.54,
 "snaps": 38,
 "week": 15
+},
+{
+"pct": 0.59,
+"snaps": 48,
+"week": 16
 }
 ]
 },
 "keon coleman": {
-"gp": 13,
+"gp": 14,
 "id": "00-0039901",
-"last_pct": 0.87,
+"last_pct": 0.69,
 "pos": "WR",
-"snap_pct": 0.685,
-"snaps": 608,
+"snap_pct": 0.686,
+"snaps": 654,
 "team": "BUF",
 "weeks": [
 {
@@ -22270,6 +23571,11 @@
 "pct": 0.87,
 "snaps": 53,
 "week": 15
+},
+{
+"pct": 0.69,
+"snaps": 46,
+"week": 16
 }
 ]
 },
@@ -22296,6 +23602,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -22331,12 +23642,12 @@
 ]
 },
 "kevin coleman": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041529",
-"last_pct": 0.34,
+"last_pct": 0.57,
 "pos": "WR",
-"snap_pct": 0.411,
-"snaps": 356,
+"snap_pct": 0.421,
+"snaps": 392,
 "team": "MIA",
 "weeks": [
 {
@@ -22408,6 +23719,11 @@
 "pct": 0.34,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.57,
+"snaps": 36,
+"week": 16
 }
 ]
 },
@@ -22443,12 +23759,12 @@
 ]
 },
 "khalil herbert": {
-"gp": 8,
+"gp": 9,
 "id": "00-0036906",
-"last_pct": 0.18,
+"last_pct": 0.49,
 "pos": "RB",
-"snap_pct": 0.184,
-"snaps": 94,
+"snap_pct": 0.218,
+"snaps": 118,
 "team": "ATL",
 "weeks": [
 {
@@ -22490,16 +23806,21 @@
 "pct": 0.18,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.49,
+"snaps": 24,
+"week": 16
 }
 ]
 },
 "khalil shakir": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037261",
-"last_pct": 0.57,
+"last_pct": 0.66,
 "pos": "WR",
 "snap_pct": 0.653,
-"snaps": 615,
+"snaps": 659,
 "team": "BUF",
 "weeks": [
 {
@@ -22571,16 +23892,21 @@
 "pct": 0.57,
 "snaps": 35,
 "week": 15
+},
+{
+"pct": 0.66,
+"snaps": 44,
+"week": 16
 }
 ]
 },
 "kimani vidal": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039391",
-"last_pct": 0.33,
+"last_pct": 0.17,
 "pos": "RB",
-"snap_pct": 0.312,
-"snaps": 227,
+"snap_pct": 0.3,
+"snaps": 239,
 "team": "LAC",
 "weeks": [
 {
@@ -22637,16 +23963,21 @@
 "pct": 0.33,
 "snaps": 24,
 "week": 12
+},
+{
+"pct": 0.17,
+"snaps": 12,
+"week": 16
 }
 ]
 },
 "kirk cousins": {
-"gp": 15,
+"gp": 16,
 "id": "00-0029604",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.982,
-"snaps": 990,
+"snap_pct": 0.983,
+"snaps": 1056,
 "team": "MIN",
 "weeks": [
 {
@@ -22723,16 +24054,21 @@
 "pct": 1.0,
 "snaps": 71,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 66,
+"week": 16
 }
 ]
 },
 "kj osborn": {
-"gp": 2,
+"gp": 3,
 "id": "00-0036345",
-"last_pct": 0.07,
+"last_pct": 0.1,
 "pos": "WR",
-"snap_pct": 0.04,
-"snaps": 6,
+"snap_pct": 0.06,
+"snaps": 12,
 "team": "TEN",
 "weeks": [
 {
@@ -22754,16 +24090,21 @@
 "pct": 0.07,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.1,
+"snaps": 6,
+"week": 16
 }
 ]
 },
 "ko kieft": {
-"gp": 6,
+"gp": 7,
 "id": "00-0037311",
 "last_pct": 0.01,
 "pos": "TE",
-"snap_pct": 0.03,
-"snaps": 12,
+"snap_pct": 0.027,
+"snaps": 13,
 "team": "TB",
 "weeks": [
 {
@@ -22830,6 +24171,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.01,
+"snaps": 1,
+"week": 16
 }
 ]
 },
@@ -22850,12 +24196,12 @@
 ]
 },
 "konata mumpfield": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040590",
-"last_pct": 0.85,
+"last_pct": 0.87,
 "pos": "WR",
-"snap_pct": 0.581,
-"snaps": 550,
+"snap_pct": 0.6,
+"snaps": 604,
 "team": "LA",
 "weeks": [
 {
@@ -22927,6 +24273,11 @@
 "pct": 0.85,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.87,
+"snaps": 54,
+"week": 16
 }
 ]
 },
@@ -22962,12 +24313,12 @@
 ]
 },
 "kyle juszczyk": {
-"gp": 13,
+"gp": 14,
 "id": "00-0029892",
-"last_pct": 0.5,
+"last_pct": 0.39,
 "pos": "FB",
-"snap_pct": 0.483,
-"snaps": 397,
+"snap_pct": 0.476,
+"snaps": 419,
 "team": "SF",
 "weeks": [
 {
@@ -23034,6 +24385,11 @@
 "pct": 0.5,
 "snaps": 36,
 "week": 15
+},
+{
+"pct": 0.39,
+"snaps": 22,
+"week": 16
 }
 ]
 },
@@ -23074,12 +24430,12 @@
 ]
 },
 "kyle monangai": {
-"gp": 9,
+"gp": 10,
 "id": "00-0040236",
-"last_pct": 0.38,
+"last_pct": 0.43,
 "pos": "RB",
-"snap_pct": 0.438,
-"snaps": 279,
+"snap_pct": 0.437,
+"snaps": 309,
 "team": "CHI",
 "weeks": [
 {
@@ -23126,16 +24482,21 @@
 "pct": 0.38,
 "snaps": 27,
 "week": 15
+},
+{
+"pct": 0.43,
+"snaps": 30,
+"week": 16
 }
 ]
 },
 "kyle pitts": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036970",
-"last_pct": 0.6,
+"last_pct": 0.86,
 "pos": "TE",
-"snap_pct": 0.648,
-"snaps": 574,
+"snap_pct": 0.662,
+"snaps": 616,
 "team": "ATL",
 "weeks": [
 {
@@ -23207,16 +24568,21 @@
 "pct": 0.6,
 "snaps": 47,
 "week": 15
+},
+{
+"pct": 0.86,
+"snaps": 42,
+"week": 16
 }
 ]
 },
 "kyle williams": {
-"gp": 13,
+"gp": 14,
 "id": "00-0040131",
-"last_pct": 0.24,
+"last_pct": 0.21,
 "pos": "WR",
-"snap_pct": 0.418,
-"snaps": 343,
+"snap_pct": 0.404,
+"snaps": 350,
 "team": "NE",
 "weeks": [
 {
@@ -23283,6 +24649,11 @@
 "pct": 0.24,
 "snaps": 18,
 "week": 15
+},
+{
+"pct": 0.21,
+"snaps": 7,
+"week": 16
 }
 ]
 },
@@ -23334,6 +24705,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -23379,12 +24755,12 @@
 ]
 },
 "kyren williams": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037840",
-"last_pct": 0.42,
+"last_pct": 0.69,
 "pos": "RB",
-"snap_pct": 0.623,
-"snaps": 605,
+"snap_pct": 0.627,
+"snaps": 648,
 "team": "LA",
 "weeks": [
 {
@@ -23456,16 +24832,21 @@
 "pct": 0.42,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.69,
+"snaps": 43,
+"week": 16
 }
 ]
 },
 "ladd mcconkey": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039915",
-"last_pct": 0.86,
+"last_pct": 0.79,
 "pos": "WR",
-"snap_pct": 0.651,
-"snaps": 457,
+"snap_pct": 0.663,
+"snaps": 513,
 "team": "LAC",
 "weeks": [
 {
@@ -23522,6 +24903,11 @@
 "pct": 0.86,
 "snaps": 61,
 "week": 15
+},
+{
+"pct": 0.79,
+"snaps": 56,
+"week": 16
 }
 ]
 },
@@ -23628,12 +25014,12 @@
 ]
 },
 "lan larison": {
-"gp": 7,
+"gp": 8,
 "id": "00-0040568",
-"last_pct": 0.03,
+"last_pct": 0.12,
 "pos": "RB",
-"snap_pct": 0.097,
-"snaps": 42,
+"snap_pct": 0.1,
+"snaps": 46,
 "team": "NE",
 "weeks": [
 {
@@ -23675,16 +25061,21 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 15
+},
+{
+"pct": 0.12,
+"snaps": 4,
+"week": 16
 }
 ]
 },
 "laquon treadwell": {
-"gp": 14,
+"gp": 15,
 "id": "00-0032951",
-"last_pct": 0.93,
+"last_pct": 0.91,
 "pos": "WR",
-"snap_pct": 0.78,
-"snaps": 716,
+"snap_pct": 0.789,
+"snaps": 778,
 "team": "IND",
 "weeks": [
 {
@@ -23756,6 +25147,11 @@
 "pct": 0.93,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.91,
+"snaps": 62,
+"week": 16
 }
 ]
 },
@@ -23841,12 +25237,12 @@
 ]
 },
 "lew nichols": {
-"gp": 6,
+"gp": 7,
 "id": "00-0038409",
-"last_pct": 0.13,
+"last_pct": 0.02,
 "pos": "RB",
-"snap_pct": 0.088,
-"snaps": 32,
+"snap_pct": 0.079,
+"snaps": 33,
 "team": "PIT",
 "weeks": [
 {
@@ -23908,6 +25304,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.02,
+"snaps": 1,
+"week": 16
 }
 ]
 },
@@ -23968,13 +25369,29 @@
 }
 ]
 },
+"lucky jackson": {
+"gp": 1,
+"id": "00-0038181",
+"last_pct": 0.06,
+"pos": "WR",
+"snap_pct": 0.06,
+"snaps": 4,
+"team": "DET",
+"weeks": [
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
+}
+]
+},
 "luke farrell": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036887",
-"last_pct": 0.36,
+"last_pct": 0.23,
 "pos": "TE",
-"snap_pct": 0.446,
-"snaps": 392,
+"snap_pct": 0.431,
+"snaps": 405,
 "team": "SF",
 "weeks": [
 {
@@ -24046,16 +25463,21 @@
 "pct": 0.36,
 "snaps": 26,
 "week": 15
+},
+{
+"pct": 0.23,
+"snaps": 13,
+"week": 16
 }
 ]
 },
 "luke grimm": {
-"gp": 2,
+"gp": 3,
 "id": "00-0040461",
-"last_pct": 0.13,
+"last_pct": 0.07,
 "pos": "WR",
-"snap_pct": 0.11,
-"snaps": 14,
+"snap_pct": 0.097,
+"snaps": 19,
 "team": "LAC",
 "weeks": [
 {
@@ -24067,6 +25489,11 @@
 "pct": 0.13,
 "snaps": 9,
 "week": 15
+},
+{
+"pct": 0.07,
+"snaps": 5,
+"week": 16
 }
 ]
 },
@@ -24122,12 +25549,12 @@
 ]
 },
 "luke schoonmaker": {
-"gp": 12,
+"gp": 13,
 "id": "00-0038547",
-"last_pct": 0.19,
+"last_pct": 0.07,
 "pos": "TE",
-"snap_pct": 0.206,
-"snaps": 165,
+"snap_pct": 0.195,
+"snaps": 170,
 "team": "DAL",
 "weeks": [
 {
@@ -24189,16 +25616,21 @@
 "pct": 0.19,
 "snaps": 10,
 "week": 15
+},
+{
+"pct": 0.07,
+"snaps": 5,
+"week": 16
 }
 ]
 },
 "luther burden": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040735",
-"last_pct": 0.63,
+"last_pct": 0.5,
 "pos": "WR",
-"snap_pct": 0.62,
-"snaps": 612,
+"snap_pct": 0.612,
+"snaps": 647,
 "team": "CHI",
 "weeks": [
 {
@@ -24270,6 +25702,11 @@
 "pct": 0.63,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.5,
+"snaps": 35,
+"week": 16
 }
 ]
 },
@@ -24310,12 +25747,12 @@
 ]
 },
 "mack hollins": {
-"gp": 10,
+"gp": 11,
 "id": "00-0033555",
-"last_pct": 0.91,
+"last_pct": 0.85,
 "pos": "WR",
-"snap_pct": 0.745,
-"snaps": 478,
+"snap_pct": 0.755,
+"snaps": 507,
 "team": "NE",
 "weeks": [
 {
@@ -24367,16 +25804,21 @@
 "pct": 0.91,
 "snaps": 69,
 "week": 15
+},
+{
+"pct": 0.85,
+"snaps": 29,
+"week": 16
 }
 ]
 },
 "makai lemon": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040867",
-"last_pct": 0.89,
+"last_pct": 0.93,
 "pos": "WR",
-"snap_pct": 0.822,
-"snaps": 696,
+"snap_pct": 0.829,
+"snaps": 751,
 "team": "PHI",
 "weeks": [
 {
@@ -24448,16 +25890,21 @@
 "pct": 0.89,
 "snaps": 55,
 "week": 15
+},
+{
+"pct": 0.93,
+"snaps": 55,
+"week": 16
 }
 ]
 },
 "malachi corley": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039920",
-"last_pct": 0.12,
+"last_pct": 0.07,
 "pos": "WR",
-"snap_pct": 0.181,
-"snaps": 135,
+"snap_pct": 0.172,
+"snaps": 140,
 "team": "CLE",
 "weeks": [
 {
@@ -24524,16 +25971,21 @@
 "pct": 0.12,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.07,
+"snaps": 5,
+"week": 16
 }
 ]
 },
 "malachi fields": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041042",
-"last_pct": 0.81,
+"last_pct": 0.86,
 "pos": "WR",
-"snap_pct": 0.801,
-"snaps": 748,
+"snap_pct": 0.805,
+"snaps": 797,
 "team": "NYG",
 "weeks": [
 {
@@ -24605,16 +26057,21 @@
 "pct": 0.81,
 "snaps": 48,
 "week": 15
+},
+{
+"pct": 0.86,
+"snaps": 49,
+"week": 16
 }
 ]
 },
 "malik benson": {
-"gp": 9,
+"gp": 10,
 "id": "00-0040894",
-"last_pct": 0.02,
+"last_pct": 0.03,
 "pos": "WR",
-"snap_pct": 0.096,
-"snaps": 56,
+"snap_pct": 0.089,
+"snaps": 58,
 "team": "LV",
 "weeks": [
 {
@@ -24661,16 +26118,21 @@
 "pct": 0.02,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.03,
+"snaps": 2,
+"week": 16
 }
 ]
 },
 "malik mcclain": {
-"gp": 8,
+"gp": 9,
 "id": "00-0041267",
-"last_pct": 0.04,
+"last_pct": 0.01,
 "pos": "WR",
-"snap_pct": 0.068,
-"snaps": 34,
+"snap_pct": 0.061,
+"snaps": 35,
 "team": "NYJ",
 "weeks": [
 {
@@ -24732,16 +26194,21 @@
 "pct": 0.04,
 "snaps": 3,
 "week": 15
+},
+{
+"pct": 0.01,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "malik nabers": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039337",
-"last_pct": 0.73,
+"last_pct": 0.82,
 "pos": "WR",
-"snap_pct": 0.758,
-"snaps": 713,
+"snap_pct": 0.762,
+"snaps": 760,
 "team": "NYG",
 "weeks": [
 {
@@ -24813,6 +26280,11 @@
 "pct": 0.73,
 "snaps": 43,
 "week": 15
+},
+{
+"pct": 0.82,
+"snaps": 47,
+"week": 16
 }
 ]
 },
@@ -24904,12 +26376,12 @@
 ]
 },
 "malik willis": {
-"gp": 9,
+"gp": 10,
 "id": "00-0038128",
 "last_pct": 1.0,
 "pos": "QB",
 "snap_pct": 1.0,
-"snaps": 521,
+"snaps": 584,
 "team": "MIA",
 "weeks": [
 {
@@ -24956,6 +26428,11 @@
 "pct": 1.0,
 "snaps": 41,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 63,
+"week": 16
 }
 ]
 },
@@ -25001,12 +26478,12 @@
 ]
 },
 "mark andrews": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034753",
-"last_pct": 0.66,
+"last_pct": 0.65,
 "pos": "TE",
-"snap_pct": 0.617,
-"snaps": 542,
+"snap_pct": 0.619,
+"snaps": 594,
 "team": "BAL",
 "weeks": [
 {
@@ -25078,16 +26555,21 @@
 "pct": 0.66,
 "snaps": 42,
 "week": 15
+},
+{
+"pct": 0.65,
+"snaps": 52,
+"week": 16
 }
 ]
 },
 "mark redman": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040598",
-"last_pct": 0.53,
+"last_pct": 0.41,
 "pos": "TE",
-"snap_pct": 0.331,
-"snaps": 299,
+"snap_pct": 0.337,
+"snaps": 325,
 "team": "GB",
 "weeks": [
 {
@@ -25159,6 +26641,11 @@
 "pct": 0.53,
 "snaps": 39,
 "week": 15
+},
+{
+"pct": 0.41,
+"snaps": 26,
+"week": 16
 }
 ]
 },
@@ -25342,12 +26829,12 @@
 ]
 },
 "marvin harrison": {
-"gp": 11,
+"gp": 12,
 "id": "00-0039849",
-"last_pct": 0.52,
+"last_pct": 0.72,
 "pos": "WR",
-"snap_pct": 0.573,
-"snaps": 443,
+"snap_pct": 0.585,
+"snaps": 492,
 "team": "HOU",
 "weeks": [
 {
@@ -25404,16 +26891,21 @@
 "pct": 0.52,
 "snaps": 32,
 "week": 15
+},
+{
+"pct": 0.72,
+"snaps": 49,
+"week": 16
 }
 ]
 },
 "marvin mims": {
-"gp": 12,
+"gp": 13,
 "id": "00-0038976",
-"last_pct": 0.11,
+"last_pct": 0.18,
 "pos": "WR",
-"snap_pct": 0.212,
-"snaps": 167,
+"snap_pct": 0.21,
+"snaps": 180,
 "team": "DEN",
 "weeks": [
 {
@@ -25475,6 +26967,11 @@
 "pct": 0.11,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.18,
+"snaps": 13,
+"week": 16
 }
 ]
 },
@@ -25530,12 +27027,12 @@
 ]
 },
 "mason taylor": {
-"gp": 12,
+"gp": 13,
 "id": "00-0040736",
-"last_pct": 0.69,
+"last_pct": 0.8,
 "pos": "TE",
-"snap_pct": 0.652,
-"snaps": 511,
+"snap_pct": 0.664,
+"snaps": 577,
 "team": "NYJ",
 "weeks": [
 {
@@ -25597,16 +27094,21 @@
 "pct": 0.69,
 "snaps": 49,
 "week": 15
+},
+{
+"pct": 0.8,
+"snaps": 66,
+"week": 16
 }
 ]
 },
 "matthew golden": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040667",
-"last_pct": 0.81,
+"last_pct": 0.9,
 "pos": "WR",
-"snap_pct": 0.821,
-"snaps": 729,
+"snap_pct": 0.826,
+"snaps": 786,
 "team": "GB",
 "weeks": [
 {
@@ -25678,16 +27180,21 @@
 "pct": 0.81,
 "snaps": 59,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 57,
+"week": 16
 }
 ]
 },
 "matthew hibner": {
-"gp": 13,
+"gp": 14,
 "id": "00-0040879",
-"last_pct": 0.42,
+"last_pct": 0.6,
 "pos": "TE",
-"snap_pct": 0.47,
-"snaps": 383,
+"snap_pct": 0.479,
+"snaps": 431,
 "team": "BAL",
 "weeks": [
 {
@@ -25754,16 +27261,21 @@
 "pct": 0.42,
 "snaps": 27,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 48,
+"week": 16
 }
 ]
 },
 "matthew stafford": {
-"gp": 14,
+"gp": 15,
 "id": "00-0026498",
 "last_pct": 1.0,
 "pos": "QB",
 "snap_pct": 0.989,
-"snaps": 957,
+"snaps": 1019,
 "team": "LA",
 "weeks": [
 {
@@ -25835,16 +27347,21 @@
 "pct": 1.0,
 "snaps": 67,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 62,
+"week": 16
 }
 ]
 },
 "max bredeson": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041081",
-"last_pct": 0.17,
+"last_pct": 0.26,
 "pos": "FB",
-"snap_pct": 0.223,
-"snaps": 201,
+"snap_pct": 0.225,
+"snaps": 218,
 "team": "MIN",
 "weeks": [
 {
@@ -25916,6 +27433,11 @@
 "pct": 0.17,
 "snaps": 12,
 "week": 15
+},
+{
+"pct": 0.26,
+"snaps": 17,
+"week": 16
 }
 ]
 },
@@ -25936,12 +27458,12 @@
 ]
 },
 "max hurleman": {
-"gp": 4,
+"gp": 5,
 "id": "00-0040618",
-"last_pct": 0.09,
+"last_pct": 0.23,
 "pos": "WR",
-"snap_pct": 0.18,
-"snaps": 48,
+"snap_pct": 0.19,
+"snaps": 62,
 "team": "PIT",
 "weeks": [
 {
@@ -25968,16 +27490,21 @@
 "pct": 0.09,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.23,
+"snaps": 14,
+"week": 16
 }
 ]
 },
 "max klare": {
-"gp": 7,
+"gp": 8,
 "id": "00-0041510",
-"last_pct": 0.67,
+"last_pct": 0.29,
 "pos": "TE",
-"snap_pct": 0.359,
-"snaps": 160,
+"snap_pct": 0.35,
+"snaps": 178,
 "team": "LA",
 "weeks": [
 {
@@ -26034,6 +27561,11 @@
 "pct": 0.67,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.29,
+"snaps": 18,
+"week": 16
 }
 ]
 },
@@ -26267,12 +27799,12 @@
 ]
 },
 "michael pittman": {
-"gp": 7,
+"gp": 8,
 "id": "00-0036252",
-"last_pct": 0.28,
+"last_pct": 0.32,
 "pos": "WR",
-"snap_pct": 0.537,
-"snaps": 242,
+"snap_pct": 0.51,
+"snaps": 261,
 "team": "PIT",
 "weeks": [
 {
@@ -26309,6 +27841,11 @@
 "pct": 0.28,
 "snaps": 23,
 "week": 15
+},
+{
+"pct": 0.32,
+"snaps": 19,
+"week": 16
 }
 ]
 },
@@ -26435,12 +27972,12 @@
 ]
 },
 "mike gesicki": {
-"gp": 14,
+"gp": 15,
 "id": "00-0034829",
-"last_pct": 0.43,
+"last_pct": 0.28,
 "pos": "TE",
-"snap_pct": 0.427,
-"snaps": 385,
+"snap_pct": 0.417,
+"snaps": 402,
 "team": "CIN",
 "weeks": [
 {
@@ -26512,16 +28049,21 @@
 "pct": 0.43,
 "snaps": 27,
 "week": 15
+},
+{
+"pct": 0.28,
+"snaps": 17,
+"week": 16
 }
 ]
 },
 "mike washington": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040878",
-"last_pct": 0.32,
+"last_pct": 0.25,
 "pos": "RB",
-"snap_pct": 0.267,
-"snaps": 243,
+"snap_pct": 0.266,
+"snaps": 261,
 "team": "LV",
 "weeks": [
 {
@@ -26593,16 +28135,21 @@
 "pct": 0.32,
 "snaps": 20,
 "week": 15
+},
+{
+"pct": 0.25,
+"snaps": 18,
+"week": 16
 }
 ]
 },
 "mitchell evans": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040187",
 "last_pct": 0.51,
 "pos": "TE",
-"snap_pct": 0.481,
-"snaps": 466,
+"snap_pct": 0.483,
+"snaps": 506,
 "team": "CAR",
 "weeks": [
 {
@@ -26674,16 +28221,21 @@
 "pct": 0.51,
 "snaps": 37,
 "week": 15
+},
+{
+"pct": 0.51,
+"snaps": 40,
+"week": 16
 }
 ]
 },
 "mitchell tinsley": {
-"gp": 8,
+"gp": 9,
 "id": "00-0038839",
-"last_pct": 0.2,
+"last_pct": 0.26,
 "pos": "WR",
-"snap_pct": 0.219,
-"snaps": 115,
+"snap_pct": 0.223,
+"snaps": 131,
 "team": "CIN",
 "weeks": [
 {
@@ -26725,6 +28277,11 @@
 "pct": 0.2,
 "snaps": 15,
 "week": 13
+},
+{
+"pct": 0.26,
+"snaps": 16,
+"week": 16
 }
 ]
 },
@@ -26811,12 +28368,12 @@
 ]
 },
 "myles price": {
-"gp": 12,
+"gp": 13,
 "id": "00-0040506",
-"last_pct": 0.42,
+"last_pct": 0.21,
 "pos": "WR",
-"snap_pct": 0.242,
-"snaps": 178,
+"snap_pct": 0.239,
+"snaps": 192,
 "team": "MIN",
 "weeks": [
 {
@@ -26878,6 +28435,11 @@
 "pct": 0.42,
 "snaps": 30,
 "week": 15
+},
+{
+"pct": 0.21,
+"snaps": 14,
+"week": 16
 }
 ]
 },
@@ -26918,12 +28480,12 @@
 ]
 },
 "nate adkins": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038783",
-"last_pct": 0.33,
+"last_pct": 0.34,
 "pos": "TE",
 "snap_pct": 0.345,
-"snaps": 316,
+"snaps": 340,
 "team": "DEN",
 "weeks": [
 {
@@ -26995,16 +28557,21 @@
 "pct": 0.33,
 "snaps": 21,
 "week": 15
+},
+{
+"pct": 0.34,
+"snaps": 24,
+"week": 16
 }
 ]
 },
 "nate boerkircher": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041503",
-"last_pct": 0.52,
+"last_pct": 0.57,
 "pos": "TE",
-"snap_pct": 0.506,
-"snaps": 451,
+"snap_pct": 0.51,
+"snaps": 487,
 "team": "JAX",
 "weeks": [
 {
@@ -27076,6 +28643,11 @@
 "pct": 0.52,
 "snaps": 36,
 "week": 15
+},
+{
+"pct": 0.57,
+"snaps": 36,
+"week": 16
 }
 ]
 },
@@ -27106,12 +28678,12 @@
 ]
 },
 "nicholas singleton": {
-"gp": 6,
+"gp": 7,
 "id": "00-0040886",
-"last_pct": 0.06,
+"last_pct": 0.1,
 "pos": "RB",
-"snap_pct": 0.08,
-"snaps": 31,
+"snap_pct": 0.083,
+"snaps": 37,
 "team": "TEN",
 "weeks": [
 {
@@ -27153,6 +28725,11 @@
 "pct": 0.06,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.1,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -27169,16 +28746,21 @@
 "pct": 0.04,
 "snaps": 2,
 "week": 13
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "nick kallerup": {
-"gp": 11,
+"gp": 12,
 "id": "00-0040058",
-"last_pct": 0.38,
+"last_pct": 0.42,
 "pos": "TE",
-"snap_pct": 0.302,
-"snaps": 211,
+"snap_pct": 0.312,
+"snaps": 237,
 "team": "SEA",
 "weeks": [
 {
@@ -27235,6 +28817,11 @@
 "pct": 0.38,
 "snaps": 23,
 "week": 15
+},
+{
+"pct": 0.42,
+"snaps": 26,
+"week": 16
 }
 ]
 },
@@ -27255,12 +28842,12 @@
 ]
 },
 "nick muse": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037317",
-"last_pct": 0.17,
+"last_pct": 0.06,
 "pos": "TE",
-"snap_pct": 0.162,
-"snaps": 137,
+"snap_pct": 0.155,
+"snaps": 140,
 "team": "ATL",
 "weeks": [
 {
@@ -27332,16 +28919,21 @@
 "pct": 0.17,
 "snaps": 13,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 3,
+"week": 16
 }
 ]
 },
 "nick vannett": {
-"gp": 10,
+"gp": 11,
 "id": "00-0032394",
-"last_pct": 0.14,
+"last_pct": 0.21,
 "pos": "TE",
-"snap_pct": 0.233,
-"snaps": 144,
+"snap_pct": 0.231,
+"snaps": 161,
 "team": "BAL",
 "weeks": [
 {
@@ -27393,6 +28985,11 @@
 "pct": 0.14,
 "snaps": 9,
 "week": 15
+},
+{
+"pct": 0.21,
+"snaps": 17,
+"week": 16
 }
 ]
 },
@@ -27438,12 +29035,12 @@
 ]
 },
 "nico collins": {
-"gp": 12,
+"gp": 13,
 "id": "00-0036554",
-"last_pct": 0.82,
+"last_pct": 0.94,
 "pos": "WR",
-"snap_pct": 0.787,
-"snaps": 643,
+"snap_pct": 0.799,
+"snaps": 707,
 "team": "HOU",
 "weeks": [
 {
@@ -27505,16 +29102,21 @@
 "pct": 0.82,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.94,
+"snaps": 64,
+"week": 16
 }
 ]
 },
 "nikko remigio": {
-"gp": 3,
+"gp": 4,
 "id": "00-0038519",
 "last_pct": 0.01,
 "pos": "WR",
-"snap_pct": 0.017,
-"snaps": 4,
+"snap_pct": 0.015,
+"snaps": 5,
 "team": "HOU",
 "weeks": [
 {
@@ -27581,16 +29183,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.01,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "noah fant": {
-"gp": 13,
+"gp": 14,
 "id": "00-0035644",
-"last_pct": 0.44,
+"last_pct": 0.52,
 "pos": "TE",
-"snap_pct": 0.528,
-"snaps": 464,
+"snap_pct": 0.527,
+"snaps": 496,
 "team": "NO",
 "weeks": [
 {
@@ -27657,16 +29264,21 @@
 "pct": 0.44,
 "snaps": 30,
 "week": 15
+},
+{
+"pct": 0.52,
+"snaps": 32,
+"week": 16
 }
 ]
 },
 "noah gray": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036637",
-"last_pct": 0.61,
+"last_pct": 0.66,
 "pos": "TE",
-"snap_pct": 0.599,
-"snaps": 540,
+"snap_pct": 0.603,
+"snaps": 584,
 "team": "KC",
 "weeks": [
 {
@@ -27738,6 +29350,11 @@
 "pct": 0.61,
 "snaps": 40,
 "week": 15
+},
+{
+"pct": 0.66,
+"snaps": 44,
+"week": 16
 }
 ]
 },
@@ -27773,12 +29390,12 @@
 ]
 },
 "olamide zaccheaus": {
-"gp": 12,
+"gp": 13,
 "id": "00-0035208",
-"last_pct": 0.15,
+"last_pct": 0.33,
 "pos": "WR",
-"snap_pct": 0.374,
-"snaps": 278,
+"snap_pct": 0.371,
+"snaps": 294,
 "team": "ATL",
 "weeks": [
 {
@@ -27840,16 +29457,21 @@
 "pct": 0.15,
 "snaps": 8,
 "week": 14
+},
+{
+"pct": 0.33,
+"snaps": 16,
+"week": 16
 }
 ]
 },
 "ollie gordon": {
-"gp": 12,
+"gp": 13,
 "id": "00-0040198",
-"last_pct": 0.34,
+"last_pct": 0.76,
 "pos": "RB",
-"snap_pct": 0.607,
-"snaps": 457,
+"snap_pct": 0.619,
+"snaps": 505,
 "team": "MIA",
 "weeks": [
 {
@@ -27911,16 +29533,21 @@
 "pct": 0.34,
 "snaps": 17,
 "week": 13
+},
+{
+"pct": 0.76,
+"snaps": 48,
+"week": 16
 }
 ]
 },
 "omar cooper": {
-"gp": 8,
+"gp": 9,
 "id": "00-0041511",
-"last_pct": 0.52,
+"last_pct": 0.48,
 "pos": "WR",
-"snap_pct": 0.559,
-"snaps": 293,
+"snap_pct": 0.55,
+"snaps": 332,
 "team": "NYJ",
 "weeks": [
 {
@@ -27962,16 +29589,21 @@
 "pct": 0.52,
 "snaps": 37,
 "week": 15
+},
+{
+"pct": 0.48,
+"snaps": 39,
+"week": 16
 }
 ]
 },
 "omarion hampton": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040666",
-"last_pct": 0.8,
+"last_pct": 0.68,
 "pos": "RB",
-"snap_pct": 0.53,
-"snaps": 478,
+"snap_pct": 0.54,
+"snaps": 526,
 "team": "LAC",
 "weeks": [
 {
@@ -28043,16 +29675,21 @@
 "pct": 0.8,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.68,
+"snaps": 48,
+"week": 16
 }
 ]
 },
 "oronde gadsden": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040189",
-"last_pct": 0.24,
+"last_pct": 0.25,
 "pos": "TE",
-"snap_pct": 0.377,
-"snaps": 349,
+"snap_pct": 0.369,
+"snaps": 367,
 "team": "LAC",
 "weeks": [
 {
@@ -28124,16 +29761,21 @@
 "pct": 0.24,
 "snaps": 17,
 "week": 15
+},
+{
+"pct": 0.25,
+"snaps": 18,
+"week": 16
 }
 ]
 },
 "oscar delp": {
-"gp": 13,
+"gp": 14,
 "id": "00-0041041",
-"last_pct": 0.25,
+"last_pct": 0.55,
 "pos": "TE",
-"snap_pct": 0.275,
-"snaps": 239,
+"snap_pct": 0.294,
+"snaps": 273,
 "team": "NO",
 "weeks": [
 {
@@ -28200,16 +29842,21 @@
 "pct": 0.25,
 "snaps": 17,
 "week": 15
+},
+{
+"pct": 0.55,
+"snaps": 34,
+"week": 16
 }
 ]
 },
 "parker washington": {
-"gp": 11,
+"gp": 12,
 "id": "00-0038606",
-"last_pct": 0.64,
+"last_pct": 0.73,
 "pos": "WR",
-"snap_pct": 0.742,
-"snaps": 526,
+"snap_pct": 0.741,
+"snaps": 572,
 "team": "JAX",
 "weeks": [
 {
@@ -28266,16 +29913,21 @@
 "pct": 0.64,
 "snaps": 44,
 "week": 15
+},
+{
+"pct": 0.73,
+"snaps": 46,
+"week": 16
 }
 ]
 },
 "pat bryant": {
-"gp": 10,
+"gp": 11,
 "id": "00-0040134",
-"last_pct": 0.7,
+"last_pct": 0.73,
 "pos": "WR",
-"snap_pct": 0.622,
-"snaps": 414,
+"snap_pct": 0.632,
+"snaps": 466,
 "team": "DEN",
 "weeks": [
 {
@@ -28327,6 +29979,11 @@
 "pct": 0.7,
 "snaps": 44,
 "week": 15
+},
+{
+"pct": 0.73,
+"snaps": 52,
+"week": 16
 }
 ]
 },
@@ -28433,12 +30090,12 @@
 ]
 },
 "patrick mahomes": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033873",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.981,
-"snaps": 886,
+"snap_pct": 0.983,
+"snaps": 953,
 "team": "KC",
 "weeks": [
 {
@@ -28510,16 +30167,21 @@
 "pct": 1.0,
 "snaps": 66,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 67,
+"week": 16
 }
 ]
 },
 "patrick ricard": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033376",
-"last_pct": 0.58,
+"last_pct": 0.39,
 "pos": "FB",
-"snap_pct": 0.365,
-"snaps": 335,
+"snap_pct": 0.367,
+"snaps": 357,
 "team": "NYG",
 "weeks": [
 {
@@ -28591,16 +30253,21 @@
 "pct": 0.58,
 "snaps": 34,
 "week": 15
+},
+{
+"pct": 0.39,
+"snaps": 22,
+"week": 16
 }
 ]
 },
 "payne durham": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039050",
-"last_pct": 0.43,
+"last_pct": 0.38,
 "pos": "TE",
-"snap_pct": 0.293,
-"snaps": 276,
+"snap_pct": 0.299,
+"snaps": 303,
 "team": "TB",
 "weeks": [
 {
@@ -28672,16 +30339,21 @@
 "pct": 0.43,
 "snaps": 30,
 "week": 15
+},
+{
+"pct": 0.38,
+"snaps": 27,
+"week": 16
 }
 ]
 },
 "pharaoh brown": {
-"gp": 7,
+"gp": 8,
 "id": "00-0033439",
-"last_pct": 0.25,
+"last_pct": 0.13,
 "pos": "TE",
-"snap_pct": 0.204,
-"snaps": 92,
+"snap_pct": 0.195,
+"snaps": 101,
 "team": "IND",
 "weeks": [
 {
@@ -28718,6 +30390,11 @@
 "pct": 0.25,
 "snaps": 15,
 "week": 15
+},
+{
+"pct": 0.13,
+"snaps": 9,
+"week": 16
 }
 ]
 },
@@ -28748,12 +30425,12 @@
 ]
 },
 "phillip dorsett": {
-"gp": 2,
+"gp": 3,
 "id": "00-0032208",
-"last_pct": 0.04,
+"last_pct": 0.02,
 "pos": "WR",
-"snap_pct": 0.085,
-"snaps": 12,
+"snap_pct": 0.063,
+"snaps": 13,
 "team": "ARI",
 "weeks": [
 {
@@ -28765,6 +30442,11 @@
 "pct": 0.04,
 "snaps": 3,
 "week": 15
+},
+{
+"pct": 0.02,
+"snaps": 1,
+"week": 16
 }
 ]
 },
@@ -28851,12 +30533,12 @@
 ]
 },
 "qadir ismail": {
-"gp": 3,
+"gp": 4,
 "id": "00-0039843",
-"last_pct": 0.37,
+"last_pct": 0.49,
 "pos": "TE",
-"snap_pct": 0.343,
-"snaps": 67,
+"snap_pct": 0.38,
+"snaps": 101,
 "team": "CHI",
 "weeks": [
 {
@@ -28873,16 +30555,21 @@
 "pct": 0.37,
 "snaps": 26,
 "week": 15
+},
+{
+"pct": 0.49,
+"snaps": 34,
+"week": 16
 }
 ]
 },
 "quentin johnston": {
-"gp": 13,
+"gp": 14,
 "id": "00-0038544",
-"last_pct": 0.76,
+"last_pct": 0.75,
 "pos": "WR",
-"snap_pct": 0.781,
-"snaps": 654,
+"snap_pct": 0.779,
+"snaps": 707,
 "team": "LAC",
 "weeks": [
 {
@@ -28949,16 +30636,21 @@
 "pct": 0.76,
 "snaps": 54,
 "week": 15
+},
+{
+"pct": 0.75,
+"snaps": 53,
+"week": 16
 }
 ]
 },
 "quez watkins": {
-"gp": 4,
+"gp": 5,
 "id": "00-0036271",
-"last_pct": 0.05,
+"last_pct": 0.09,
 "pos": "WR",
-"snap_pct": 0.122,
-"snaps": 31,
+"snap_pct": 0.116,
+"snaps": 37,
 "team": "IND",
 "weeks": [
 {
@@ -28980,6 +30672,11 @@
 "pct": 0.05,
 "snaps": 3,
 "week": 15
+},
+{
+"pct": 0.09,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -29010,12 +30707,12 @@
 ]
 },
 "quinshon judkins": {
-"gp": 11,
+"gp": 12,
 "id": "00-0040784",
-"last_pct": 0.63,
+"last_pct": 0.19,
 "pos": "RB",
-"snap_pct": 0.527,
-"snaps": 371,
+"snap_pct": 0.499,
+"snaps": 384,
 "team": "CLE",
 "weeks": [
 {
@@ -29072,16 +30769,21 @@
 "pct": 0.63,
 "snaps": 36,
 "week": 13
+},
+{
+"pct": 0.19,
+"snaps": 13,
+"week": 16
 }
 ]
 },
 "quintin morris": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036590",
-"last_pct": 0.2,
+"last_pct": 0.24,
 "pos": "TE",
-"snap_pct": 0.162,
-"snaps": 142,
+"snap_pct": 0.167,
+"snaps": 157,
 "team": "JAX",
 "weeks": [
 {
@@ -29153,16 +30855,21 @@
 "pct": 0.2,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.24,
+"snaps": 15,
+"week": 16
 }
 ]
 },
 "rachaad white": {
-"gp": 13,
+"gp": 14,
 "id": "00-0037256",
-"last_pct": 0.27,
+"last_pct": 0.09,
 "pos": "RB",
-"snap_pct": 0.404,
-"snaps": 340,
+"snap_pct": 0.381,
+"snaps": 345,
 "team": "WAS",
 "weeks": [
 {
@@ -29229,16 +30936,21 @@
 "pct": 0.27,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.09,
+"snaps": 5,
+"week": 16
 }
 ]
 },
 "raheim sanders": {
-"gp": 8,
+"gp": 9,
 "id": "00-0040466",
-"last_pct": 0.45,
+"last_pct": 0.12,
 "pos": "RB",
-"snap_pct": 0.329,
-"snaps": 169,
+"snap_pct": 0.306,
+"snaps": 177,
 "team": "CLE",
 "weeks": [
 {
@@ -29285,16 +30997,21 @@
 "pct": 0.45,
 "snaps": 27,
 "week": 15
+},
+{
+"pct": 0.12,
+"snaps": 8,
+"week": 16
 }
 ]
 },
 "rashee rice": {
-"gp": 12,
+"gp": 13,
 "id": "00-0039067",
-"last_pct": 0.89,
+"last_pct": 0.75,
 "pos": "WR",
-"snap_pct": 0.628,
-"snaps": 498,
+"snap_pct": 0.638,
+"snaps": 548,
 "team": "KC",
 "weeks": [
 {
@@ -29356,6 +31073,11 @@
 "pct": 0.89,
 "snaps": 59,
 "week": 15
+},
+{
+"pct": 0.75,
+"snaps": 50,
+"week": 16
 }
 ]
 },
@@ -29437,16 +31159,21 @@
 "pct": 0.02,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "rashid shaheed": {
-"gp": 12,
+"gp": 13,
 "id": "00-0037545",
-"last_pct": 0.62,
+"last_pct": 0.47,
 "pos": "WR",
-"snap_pct": 0.533,
-"snaps": 401,
+"snap_pct": 0.528,
+"snaps": 430,
 "team": "SEA",
 "weeks": [
 {
@@ -29508,6 +31235,11 @@
 "pct": 0.62,
 "snaps": 37,
 "week": 15
+},
+{
+"pct": 0.47,
+"snaps": 29,
+"week": 16
 }
 ]
 },
@@ -29588,12 +31320,12 @@
 ]
 },
 "ray davis": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039875",
-"last_pct": 0.08,
+"last_pct": 0.06,
 "pos": "RB",
-"snap_pct": 0.117,
-"snaps": 111,
+"snap_pct": 0.113,
+"snaps": 115,
 "team": "BUF",
 "weeks": [
 {
@@ -29665,6 +31397,11 @@
 "pct": 0.08,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.06,
+"snaps": 4,
+"week": 16
 }
 ]
 },
@@ -29725,12 +31462,12 @@
 ]
 },
 "reggie virgil": {
-"gp": 10,
+"gp": 11,
 "id": "00-0041070",
-"last_pct": 0.74,
+"last_pct": 0.89,
 "pos": "WR",
-"snap_pct": 0.299,
-"snaps": 191,
+"snap_pct": 0.353,
+"snaps": 246,
 "team": "ARI",
 "weeks": [
 {
@@ -29782,16 +31519,21 @@
 "pct": 0.74,
 "snaps": 51,
 "week": 15
+},
+{
+"pct": 0.89,
+"snaps": 55,
+"week": 16
 }
 ]
 },
 "rhamondre stevenson": {
-"gp": 14,
+"gp": 15,
 "id": "00-0036875",
-"last_pct": 0.89,
+"last_pct": 0.53,
 "pos": "RB",
-"snap_pct": 0.674,
-"snaps": 616,
+"snap_pct": 0.665,
+"snaps": 634,
 "team": "NE",
 "weeks": [
 {
@@ -29863,16 +31605,21 @@
 "pct": 0.89,
 "snaps": 68,
 "week": 15
+},
+{
+"pct": 0.53,
+"snaps": 18,
+"week": 16
 }
 ]
 },
 "rico dowdle": {
-"gp": 11,
+"gp": 12,
 "id": "00-0036139",
-"last_pct": 0.43,
+"last_pct": 0.5,
 "pos": "RB",
-"snap_pct": 0.383,
-"snaps": 273,
+"snap_pct": 0.392,
+"snaps": 303,
 "team": "PIT",
 "weeks": [
 {
@@ -29929,16 +31676,37 @@
 "pct": 0.43,
 "snaps": 35,
 "week": 15
+},
+{
+"pct": 0.5,
+"snaps": 30,
+"week": 16
+}
+]
+},
+"riley leonard": {
+"gp": 1,
+"id": "00-0040206",
+"last_pct": 0.09,
+"pos": "QB",
+"snap_pct": 0.09,
+"snaps": 6,
+"team": "IND",
+"weeks": [
+{
+"pct": 0.09,
+"snaps": 6,
+"week": 16
 }
 ]
 },
 "riley nowakowski": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041398",
-"last_pct": 0.09,
+"last_pct": 0.13,
 "pos": "FB",
-"snap_pct": 0.084,
-"snaps": 73,
+"snap_pct": 0.087,
+"snaps": 81,
 "team": "PIT",
 "weeks": [
 {
@@ -30010,16 +31778,21 @@
 "pct": 0.09,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.13,
+"snaps": 8,
+"week": 16
 }
 ]
 },
 "rj harvey": {
-"gp": 9,
+"gp": 10,
 "id": "00-0040730",
 "last_pct": 0.48,
 "pos": "RB",
-"snap_pct": 0.382,
-"snaps": 214,
+"snap_pct": 0.392,
+"snaps": 248,
 "team": "DEN",
 "weeks": [
 {
@@ -30066,6 +31839,11 @@
 "pct": 0.48,
 "snaps": 30,
 "week": 15
+},
+{
+"pct": 0.48,
+"snaps": 34,
+"week": 16
 }
 ]
 },
@@ -30086,12 +31864,12 @@
 ]
 },
 "robert tonyan": {
-"gp": 13,
+"gp": 14,
 "id": "00-0033757",
-"last_pct": 0.11,
+"last_pct": 0.37,
 "pos": "TE",
-"snap_pct": 0.092,
-"snaps": 76,
+"snap_pct": 0.112,
+"snaps": 98,
 "team": "PIT",
 "weeks": [
 {
@@ -30163,16 +31941,21 @@
 "pct": 0.11,
 "snaps": 9,
 "week": 15
+},
+{
+"pct": 0.37,
+"snaps": 22,
+"week": 16
 }
 ]
 },
 "roman wilson": {
-"gp": 10,
+"gp": 11,
 "id": "00-0039739",
-"last_pct": 0.36,
+"last_pct": 0.4,
 "pos": "WR",
-"snap_pct": 0.363,
-"snaps": 247,
+"snap_pct": 0.366,
+"snaps": 271,
 "team": "PIT",
 "weeks": [
 {
@@ -30224,16 +32007,21 @@
 "pct": 0.36,
 "snaps": 29,
 "week": 15
+},
+{
+"pct": 0.4,
+"snaps": 24,
+"week": 16
 }
 ]
 },
 "rome odunze": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039919",
-"last_pct": 0.96,
+"last_pct": 0.66,
 "pos": "WR",
-"snap_pct": 0.869,
-"snaps": 860,
+"snap_pct": 0.855,
+"snaps": 906,
 "team": "CHI",
 "weeks": [
 {
@@ -30305,16 +32093,21 @@
 "pct": 0.96,
 "snaps": 68,
 "week": 15
+},
+{
+"pct": 0.66,
+"snaps": 46,
+"week": 16
 }
 ]
 },
 "romeo doubs": {
-"gp": 9,
+"gp": 10,
 "id": "00-0037816",
-"last_pct": 0.61,
+"last_pct": 0.79,
 "pos": "WR",
-"snap_pct": 0.564,
-"snaps": 345,
+"snap_pct": 0.587,
+"snaps": 372,
 "team": "NE",
 "weeks": [
 {
@@ -30361,6 +32154,11 @@
 "pct": 0.61,
 "snaps": 46,
 "week": 15
+},
+{
+"pct": 0.79,
+"snaps": 27,
+"week": 16
 }
 ]
 },
@@ -30412,6 +32210,11 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -30488,16 +32291,21 @@
 "pct": 0.0,
 "snaps": 0,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
 "ryan flournoy": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039410",
-"last_pct": 0.74,
+"last_pct": 0.68,
 "pos": "WR",
-"snap_pct": 0.746,
-"snaps": 720,
+"snap_pct": 0.741,
+"snaps": 767,
 "team": "DAL",
 "weeks": [
 {
@@ -30569,6 +32377,11 @@
 "pct": 0.74,
 "snaps": 40,
 "week": 15
+},
+{
+"pct": 0.68,
+"snaps": 47,
+"week": 16
 }
 ]
 },
@@ -30650,12 +32463,12 @@
 ]
 },
 "sam darnold": {
-"gp": 11,
+"gp": 12,
 "id": "00-0034869",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.9,
-"snaps": 643,
+"snap_pct": 0.908,
+"snaps": 705,
 "team": "SEA",
 "weeks": [
 {
@@ -30712,6 +32525,11 @@
 "pct": 1.0,
 "snaps": 60,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 62,
+"week": 16
 }
 ]
 },
@@ -30732,12 +32550,12 @@
 ]
 },
 "sam laporta": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039065",
-"last_pct": 0.96,
+"last_pct": 0.87,
 "pos": "TE",
-"snap_pct": 0.895,
-"snaps": 831,
+"snap_pct": 0.893,
+"snaps": 890,
 "team": "DET",
 "weeks": [
 {
@@ -30809,16 +32627,21 @@
 "pct": 0.96,
 "snaps": 55,
 "week": 15
+},
+{
+"pct": 0.87,
+"snaps": 59,
+"week": 16
 }
 ]
 },
 "sam roush": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041558",
-"last_pct": 0.85,
+"last_pct": 0.84,
 "pos": "TE",
-"snap_pct": 0.461,
-"snaps": 445,
+"snap_pct": 0.487,
+"snaps": 504,
 "team": "CHI",
 "weeks": [
 {
@@ -30890,6 +32713,11 @@
 "pct": 0.85,
 "snaps": 60,
 "week": 15
+},
+{
+"pct": 0.84,
+"snaps": 59,
+"week": 16
 }
 ]
 },
@@ -30965,12 +32793,12 @@
 ]
 },
 "savion williams": {
-"gp": 9,
+"gp": 10,
 "id": "00-0040009",
-"last_pct": 0.64,
+"last_pct": 0.6,
 "pos": "WR",
-"snap_pct": 0.57,
-"snaps": 327,
+"snap_pct": 0.573,
+"snaps": 365,
 "team": "GB",
 "weeks": [
 {
@@ -31017,16 +32845,21 @@
 "pct": 0.64,
 "snaps": 47,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 38,
+"week": 16
 }
 ]
 },
 "scott matlock": {
-"gp": 10,
+"gp": 11,
 "id": "00-0038614",
-"last_pct": 0.18,
+"last_pct": 0.39,
 "pos": "FB",
-"snap_pct": 0.318,
-"snaps": 200,
+"snap_pct": 0.325,
+"snaps": 228,
 "team": "LAC",
 "weeks": [
 {
@@ -31078,6 +32911,11 @@
 "pct": 0.18,
 "snaps": 13,
 "week": 15
+},
+{
+"pct": 0.39,
+"snaps": 28,
+"week": 16
 }
 ]
 },
@@ -31098,12 +32936,12 @@
 ]
 },
 "sean tucker": {
-"gp": 7,
+"gp": 8,
 "id": "00-0038951",
-"last_pct": 0.59,
+"last_pct": 0.71,
 "pos": "RB",
-"snap_pct": 0.156,
-"snaps": 76,
+"snap_pct": 0.225,
+"snaps": 127,
 "team": "TB",
 "weeks": [
 {
@@ -31165,16 +33003,21 @@
 "pct": 0.59,
 "snaps": 41,
 "week": 15
+},
+{
+"pct": 0.71,
+"snaps": 51,
+"week": 16
 }
 ]
 },
 "seth mcgowan": {
-"gp": 12,
+"gp": 13,
 "id": "00-0041125",
-"last_pct": 0.16,
+"last_pct": 0.32,
 "pos": "RB",
-"snap_pct": 0.219,
-"snaps": 169,
+"snap_pct": 0.227,
+"snaps": 191,
 "team": "IND",
 "weeks": [
 {
@@ -31236,6 +33079,11 @@
 "pct": 0.16,
 "snaps": 10,
 "week": 15
+},
+{
+"pct": 0.32,
+"snaps": 22,
+"week": 16
 }
 ]
 },
@@ -31337,12 +33185,12 @@
 ]
 },
 "shedeur sanders": {
-"gp": 7,
+"gp": 8,
 "id": "00-0040668",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.583,
-"snaps": 269,
+"snap_pct": 0.635,
+"snaps": 336,
 "team": "CLE",
 "weeks": [
 {
@@ -31379,16 +33227,21 @@
 "pct": 1.0,
 "snaps": 60,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 67,
+"week": 16
 }
 ]
 },
 "simi fehoko": {
-"gp": 12,
+"gp": 13,
 "id": "00-0036646",
-"last_pct": 0.84,
+"last_pct": 0.81,
 "pos": "WR",
-"snap_pct": 0.465,
-"snaps": 341,
+"snap_pct": 0.492,
+"snaps": 391,
 "team": "ARI",
 "weeks": [
 {
@@ -31460,16 +33313,21 @@
 "pct": 0.84,
 "snaps": 58,
 "week": 15
+},
+{
+"pct": 0.81,
+"snaps": 50,
+"week": 16
 }
 ]
 },
 "sione vaki": {
-"gp": 13,
+"gp": 14,
 "id": "00-0039364",
-"last_pct": 0.42,
+"last_pct": 0.29,
 "pos": "RB",
-"snap_pct": 0.272,
-"snaps": 237,
+"snap_pct": 0.274,
+"snaps": 257,
 "team": "DET",
 "weeks": [
 {
@@ -31536,6 +33394,11 @@
 "pct": 0.42,
 "snaps": 28,
 "week": 14
+},
+{
+"pct": 0.29,
+"snaps": 20,
+"week": 16
 }
 ]
 },
@@ -31571,12 +33434,12 @@
 ]
 },
 "skyy moore": {
-"gp": 8,
+"gp": 9,
 "id": "00-0038090",
-"last_pct": 0.04,
+"last_pct": 0.05,
 "pos": "WR",
-"snap_pct": 0.21,
-"snaps": 104,
+"snap_pct": 0.192,
+"snaps": 107,
 "team": "GB",
 "weeks": [
 {
@@ -31623,16 +33486,21 @@
 "pct": 0.04,
 "snaps": 3,
 "week": 15
+},
+{
+"pct": 0.05,
+"snaps": 3,
+"week": 16
 }
 ]
 },
 "spencer rattler": {
-"gp": 5,
+"gp": 6,
 "id": "00-0039376",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.626,
-"snaps": 205,
+"snap_pct": 0.688,
+"snaps": 267,
 "team": "NO",
 "weeks": [
 {
@@ -31659,16 +33527,21 @@
 "pct": 1.0,
 "snaps": 68,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 62,
+"week": 16
 }
 ]
 },
 "stefon diggs": {
-"gp": 13,
+"gp": 14,
 "id": "00-0031588",
-"last_pct": 0.52,
+"last_pct": 0.6,
 "pos": "WR",
-"snap_pct": 0.623,
-"snaps": 511,
+"snap_pct": 0.621,
+"snaps": 546,
 "team": "WAS",
 "weeks": [
 {
@@ -31735,6 +33608,11 @@
 "pct": 0.52,
 "snaps": 27,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 35,
+"week": 16
 }
 ]
 },
@@ -31827,12 +33705,12 @@
 ]
 },
 "tai felton": {
-"gp": 13,
+"gp": 14,
 "id": "00-0040154",
-"last_pct": 0.06,
+"last_pct": 0.02,
 "pos": "WR",
-"snap_pct": 0.372,
-"snaps": 330,
+"snap_pct": 0.347,
+"snaps": 331,
 "team": "MIN",
 "weeks": [
 {
@@ -31904,16 +33782,21 @@
 "pct": 0.06,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.02,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "tank bigsby": {
-"gp": 6,
+"gp": 7,
 "id": "00-0038555",
-"last_pct": 0.24,
+"last_pct": 0.34,
 "pos": "RB",
-"snap_pct": 0.242,
-"snaps": 89,
+"snap_pct": 0.256,
+"snaps": 109,
 "team": "PHI",
 "weeks": [
 {
@@ -31945,6 +33828,11 @@
 "pct": 0.24,
 "snaps": 15,
 "week": 15
+},
+{
+"pct": 0.34,
+"snaps": 20,
+"week": 16
 }
 ]
 },
@@ -32000,13 +33888,13 @@
 ]
 },
 "tanner arkin": {
-"gp": 4,
+"gp": 5,
 "id": "00-0041314",
-"last_pct": 0.22,
+"last_pct": 0.03,
 "pos": "TE",
-"snap_pct": 0.232,
-"snaps": 60,
-"team": "NE",
+"snap_pct": 0.192,
+"snaps": 62,
+"team": "GB",
 "weeks": [
 {
 "pct": 0.0,
@@ -32032,6 +33920,11 @@
 "pct": 0.22,
 "snaps": 14,
 "week": 9
+},
+{
+"pct": 0.03,
+"snaps": 2,
+"week": 16
 }
 ]
 },
@@ -32067,12 +33960,12 @@
 ]
 },
 "tanner koziol": {
-"gp": 12,
+"gp": 13,
 "id": "00-0041084",
-"last_pct": 0.1,
+"last_pct": 0.14,
 "pos": "TE",
 "snap_pct": 0.138,
-"snaps": 104,
+"snaps": 113,
 "team": "JAX",
 "weeks": [
 {
@@ -32134,16 +34027,21 @@
 "pct": 0.1,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.14,
+"snaps": 9,
+"week": 16
 }
 ]
 },
 "tanner mckee": {
-"gp": 5,
+"gp": 6,
 "id": "00-0038400",
-"last_pct": 0.13,
+"last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.674,
-"snaps": 218,
+"snap_pct": 0.728,
+"snaps": 277,
 "team": "PHI",
 "weeks": [
 {
@@ -32170,16 +34068,21 @@
 "pct": 0.13,
 "snaps": 8,
 "week": 15
+},
+{
+"pct": 1.0,
+"snaps": 59,
+"week": 16
 }
 ]
 },
 "tay martin": {
-"gp": 10,
+"gp": 11,
 "id": "00-0037524",
-"last_pct": 0.02,
+"last_pct": 0.09,
 "pos": "WR",
-"snap_pct": 0.047,
-"snaps": 32,
+"snap_pct": 0.051,
+"snaps": 38,
 "team": "DET",
 "weeks": [
 {
@@ -32251,6 +34154,11 @@
 "pct": 0.02,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.09,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -32311,12 +34219,12 @@
 ]
 },
 "ted hurst": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041048",
 "last_pct": 0.65,
 "pos": "WR",
-"snap_pct": 0.574,
-"snaps": 546,
+"snap_pct": 0.579,
+"snaps": 593,
 "team": "TB",
 "weeks": [
 {
@@ -32388,16 +34296,21 @@
 "pct": 0.65,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.65,
+"snaps": 47,
+"week": 16
 }
 ]
 },
 "tee higgins": {
-"gp": 12,
+"gp": 13,
 "id": "00-0036410",
-"last_pct": 0.79,
+"last_pct": 0.77,
 "pos": "WR",
-"snap_pct": 0.793,
-"snaps": 606,
+"snap_pct": 0.792,
+"snaps": 653,
 "team": "CIN",
 "weeks": [
 {
@@ -32459,6 +34372,11 @@
 "pct": 0.79,
 "snaps": 50,
 "week": 15
+},
+{
+"pct": 0.77,
+"snaps": 47,
+"week": 16
 }
 ]
 },
@@ -32525,12 +34443,12 @@
 ]
 },
 "tetairoa mcmillan": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040124",
-"last_pct": 0.85,
+"last_pct": 0.87,
 "pos": "WR",
-"snap_pct": 0.827,
-"snaps": 803,
+"snap_pct": 0.83,
+"snaps": 871,
 "team": "CAR",
 "weeks": [
 {
@@ -32602,16 +34520,21 @@
 "pct": 0.85,
 "snaps": 61,
 "week": 15
+},
+{
+"pct": 0.87,
+"snaps": 68,
+"week": 16
 }
 ]
 },
 "tez johnson": {
-"gp": 14,
+"gp": 15,
 "id": "00-0040237",
-"last_pct": 0.2,
+"last_pct": 0.17,
 "pos": "WR",
-"snap_pct": 0.39,
-"snaps": 368,
+"snap_pct": 0.375,
+"snaps": 380,
 "team": "TB",
 "weeks": [
 {
@@ -32683,16 +34606,21 @@
 "pct": 0.2,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.17,
+"snaps": 12,
+"week": 16
 }
 ]
 },
 "theo johnson": {
-"gp": 9,
+"gp": 10,
 "id": "00-0039847",
-"last_pct": 0.08,
+"last_pct": 0.19,
 "pos": "TE",
-"snap_pct": 0.273,
-"snaps": 173,
+"snap_pct": 0.265,
+"snaps": 184,
 "team": "NYG",
 "weeks": [
 {
@@ -32739,6 +34667,11 @@
 "pct": 0.08,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.19,
+"snaps": 11,
+"week": 16
 }
 ]
 },
@@ -32861,12 +34794,12 @@
 ]
 },
 "tj hockenson": {
-"gp": 13,
+"gp": 14,
 "id": "00-0035229",
-"last_pct": 0.8,
+"last_pct": 0.71,
 "pos": "TE",
-"snap_pct": 0.688,
-"snaps": 566,
+"snap_pct": 0.689,
+"snaps": 613,
 "team": "MIN",
 "weeks": [
 {
@@ -32933,6 +34866,11 @@
 "pct": 0.8,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.71,
+"snaps": 47,
+"week": 16
 }
 ]
 },
@@ -32973,12 +34911,12 @@
 ]
 },
 "tommy devito": {
-"gp": 7,
+"gp": 8,
 "id": "00-0038476",
-"last_pct": 1.0,
+"last_pct": 0.79,
 "pos": "QB",
-"snap_pct": 0.737,
-"snaps": 329,
+"snap_pct": 0.744,
+"snaps": 356,
 "team": "NE",
 "weeks": [
 {
@@ -33015,16 +34953,21 @@
 "pct": 1.0,
 "snaps": 76,
 "week": 15
+},
+{
+"pct": 0.79,
+"snaps": 27,
+"week": 16
 }
 ]
 },
 "tommy tremble": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037005",
-"last_pct": 0.75,
+"last_pct": 0.85,
 "pos": "TE",
-"snap_pct": 0.665,
-"snaps": 644,
+"snap_pct": 0.677,
+"snaps": 710,
 "team": "CAR",
 "weeks": [
 {
@@ -33096,16 +35039,21 @@
 "pct": 0.75,
 "snaps": 54,
 "week": 15
+},
+{
+"pct": 0.85,
+"snaps": 66,
+"week": 16
 }
 ]
 },
 "tony pollard": {
-"gp": 14,
+"gp": 15,
 "id": "00-0035261",
-"last_pct": 0.93,
+"last_pct": 0.9,
 "pos": "RB",
-"snap_pct": 0.727,
-"snaps": 653,
+"snap_pct": 0.739,
+"snaps": 708,
 "team": "TEN",
 "weeks": [
 {
@@ -33177,16 +35125,21 @@
 "pct": 0.93,
 "snaps": 67,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 55,
+"week": 16
 }
 ]
 },
 "tory horton": {
-"gp": 13,
+"gp": 14,
 "id": "00-0040648",
-"last_pct": 0.23,
+"last_pct": 0.31,
 "pos": "WR",
-"snap_pct": 0.325,
-"snaps": 281,
+"snap_pct": 0.324,
+"snaps": 300,
 "team": "SEA",
 "weeks": [
 {
@@ -33253,16 +35206,21 @@
 "pct": 0.23,
 "snaps": 14,
 "week": 15
+},
+{
+"pct": 0.31,
+"snaps": 19,
+"week": 16
 }
 ]
 },
 "travis etienne": {
-"gp": 9,
+"gp": 10,
 "id": "00-0036973",
-"last_pct": 0.43,
+"last_pct": 0.48,
 "pos": "RB",
-"snap_pct": 0.454,
-"snaps": 290,
+"snap_pct": 0.457,
+"snaps": 320,
 "team": "NO",
 "weeks": [
 {
@@ -33309,6 +35267,11 @@
 "pct": 0.43,
 "snaps": 29,
 "week": 15
+},
+{
+"pct": 0.48,
+"snaps": 30,
+"week": 16
 }
 ]
 },
@@ -33465,12 +35428,12 @@
 ]
 },
 "travis kelce": {
-"gp": 14,
+"gp": 15,
 "id": "00-0030506",
 "last_pct": 0.82,
 "pos": "TE",
-"snap_pct": 0.755,
-"snaps": 683,
+"snap_pct": 0.759,
+"snaps": 738,
 "team": "KC",
 "weeks": [
 {
@@ -33542,6 +35505,11 @@
 "pct": 0.82,
 "snaps": 54,
 "week": 15
+},
+{
+"pct": 0.82,
+"snaps": 55,
+"week": 16
 }
 ]
 },
@@ -33612,12 +35580,12 @@
 ]
 },
 "tre tucker": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038563",
-"last_pct": 0.57,
+"last_pct": 0.59,
 "pos": "WR",
-"snap_pct": 0.688,
-"snaps": 636,
+"snap_pct": 0.681,
+"snaps": 678,
 "team": "LV",
 "weeks": [
 {
@@ -33689,6 +35657,11 @@
 "pct": 0.57,
 "snaps": 36,
 "week": 15
+},
+{
+"pct": 0.59,
+"snaps": 42,
+"week": 16
 }
 ]
 },
@@ -33755,12 +35728,12 @@
 ]
 },
 "trevor etienne": {
-"gp": 8,
+"gp": 9,
 "id": "00-0040644",
-"last_pct": 0.06,
+"last_pct": 0.01,
 "pos": "RB",
-"snap_pct": 0.124,
-"snaps": 64,
+"snap_pct": 0.111,
+"snaps": 65,
 "team": "CAR",
 "weeks": [
 {
@@ -33812,16 +35785,21 @@
 "pct": 0.06,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.01,
+"snaps": 1,
+"week": 16
 }
 ]
 },
 "trevor lawrence": {
-"gp": 13,
+"gp": 14,
 "id": "00-0036971",
 "last_pct": 1.0,
 "pos": "QB",
-"snap_pct": 0.972,
-"snaps": 806,
+"snap_pct": 0.974,
+"snaps": 869,
 "team": "JAX",
 "weeks": [
 {
@@ -33888,16 +35866,21 @@
 "pct": 1.0,
 "snaps": 64,
 "week": 14
+},
+{
+"pct": 1.0,
+"snaps": 63,
+"week": 16
 }
 ]
 },
 "trey mcbride": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037744",
-"last_pct": 0.93,
+"last_pct": 0.81,
 "pos": "TE",
-"snap_pct": 0.894,
-"snaps": 837,
+"snap_pct": 0.888,
+"snaps": 887,
 "team": "ARI",
 "weeks": [
 {
@@ -33969,6 +35952,11 @@
 "pct": 0.93,
 "snaps": 64,
 "week": 15
+},
+{
+"pct": 0.81,
+"snaps": 50,
+"week": 16
 }
 ]
 },
@@ -34085,12 +36073,12 @@
 ]
 },
 "troy franklin": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039868",
-"last_pct": 0.44,
+"last_pct": 0.42,
 "pos": "WR",
-"snap_pct": 0.408,
-"snaps": 371,
+"snap_pct": 0.409,
+"snaps": 401,
 "team": "DEN",
 "weeks": [
 {
@@ -34162,6 +36150,11 @@
 "pct": 0.44,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.42,
+"snaps": 30,
+"week": 16
 }
 ]
 },
@@ -34258,12 +36251,12 @@
 ]
 },
 "tutu atwell": {
-"gp": 11,
+"gp": 12,
 "id": "00-0036849",
-"last_pct": 0.15,
+"last_pct": 0.4,
 "pos": "WR",
-"snap_pct": 0.282,
-"snaps": 213,
+"snap_pct": 0.292,
+"snaps": 238,
 "team": "LA",
 "weeks": [
 {
@@ -34320,16 +36313,21 @@
 "pct": 0.15,
 "snaps": 10,
 "week": 15
+},
+{
+"pct": 0.4,
+"snaps": 25,
+"week": 16
 }
 ]
 },
 "ty johnson": {
-"gp": 12,
+"gp": 13,
 "id": "00-0035537",
-"last_pct": 0.28,
+"last_pct": 0.39,
 "pos": "RB",
-"snap_pct": 0.258,
-"snaps": 208,
+"snap_pct": 0.268,
+"snaps": 234,
 "team": "BUF",
 "weeks": [
 {
@@ -34391,6 +36389,11 @@
 "pct": 0.28,
 "snaps": 17,
 "week": 15
+},
+{
+"pct": 0.39,
+"snaps": 26,
+"week": 16
 }
 ]
 },
@@ -34441,12 +36444,12 @@
 ]
 },
 "tylan wallace": {
-"gp": 12,
+"gp": 13,
 "id": "00-0036630",
-"last_pct": 0.07,
+"last_pct": 0.24,
 "pos": "WR",
-"snap_pct": 0.285,
-"snaps": 224,
+"snap_pct": 0.282,
+"snaps": 240,
 "team": "CLE",
 "weeks": [
 {
@@ -34508,16 +36511,21 @@
 "pct": 0.07,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.24,
+"snaps": 16,
+"week": 16
 }
 ]
 },
 "tyler allgeier": {
-"gp": 14,
+"gp": 15,
 "id": "00-0037263",
-"last_pct": 0.64,
+"last_pct": 0.52,
 "pos": "RB",
-"snap_pct": 0.596,
-"snaps": 545,
+"snap_pct": 0.591,
+"snaps": 577,
 "team": "ARI",
 "weeks": [
 {
@@ -34589,16 +36597,21 @@
 "pct": 0.64,
 "snaps": 44,
 "week": 15
+},
+{
+"pct": 0.52,
+"snaps": 32,
+"week": 16
 }
 ]
 },
 "tyler badie": {
-"gp": 9,
+"gp": 10,
 "id": "00-0037085",
-"last_pct": 0.03,
+"last_pct": 0.1,
 "pos": "RB",
-"snap_pct": 0.147,
-"snaps": 87,
+"snap_pct": 0.142,
+"snaps": 94,
 "team": "DEN",
 "weeks": [
 {
@@ -34645,16 +36658,21 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 15
+},
+{
+"pct": 0.1,
+"snaps": 7,
+"week": 16
 }
 ]
 },
 "tyler conklin": {
-"gp": 12,
+"gp": 13,
 "id": "00-0034270",
-"last_pct": 0.28,
+"last_pct": 0.25,
 "pos": "TE",
-"snap_pct": 0.209,
-"snaps": 164,
+"snap_pct": 0.212,
+"snaps": 181,
 "team": "DET",
 "weeks": [
 {
@@ -34716,16 +36734,21 @@
 "pct": 0.28,
 "snaps": 16,
 "week": 15
+},
+{
+"pct": 0.25,
+"snaps": 17,
+"week": 16
 }
 ]
 },
 "tyler goodson": {
-"gp": 7,
+"gp": 8,
 "id": "00-0037120",
-"last_pct": 0.25,
+"last_pct": 0.17,
 "pos": "RB",
-"snap_pct": 0.183,
-"snaps": 95,
+"snap_pct": 0.181,
+"snaps": 107,
 "team": "DAL",
 "weeks": [
 {
@@ -34762,16 +36785,21 @@
 "pct": 0.25,
 "snaps": 20,
 "week": 9
+},
+{
+"pct": 0.17,
+"snaps": 12,
+"week": 16
 }
 ]
 },
 "tyler higbee": {
-"gp": 14,
+"gp": 15,
 "id": "00-0033110",
-"last_pct": 0.79,
+"last_pct": 0.68,
 "pos": "TE",
-"snap_pct": 0.653,
-"snaps": 631,
+"snap_pct": 0.655,
+"snaps": 673,
 "team": "LA",
 "weeks": [
 {
@@ -34843,6 +36871,11 @@
 "pct": 0.79,
 "snaps": 53,
 "week": 15
+},
+{
+"pct": 0.68,
+"snaps": 42,
+"week": 16
 }
 ]
 },
@@ -34949,12 +36982,12 @@
 ]
 },
 "tyler warren": {
-"gp": 12,
+"gp": 13,
 "id": "00-0040128",
-"last_pct": 0.87,
+"last_pct": 0.9,
 "pos": "TE",
-"snap_pct": 0.866,
-"snaps": 665,
+"snap_pct": 0.868,
+"snaps": 726,
 "team": "IND",
 "weeks": [
 {
@@ -35016,6 +37049,11 @@
 "pct": 0.87,
 "snaps": 53,
 "week": 15
+},
+{
+"pct": 0.9,
+"snaps": 61,
+"week": 16
 }
 ]
 },
@@ -35051,12 +37089,12 @@
 ]
 },
 "tyrell shavers": {
-"gp": 5,
+"gp": 6,
 "id": "00-0038679",
-"last_pct": 0.26,
+"last_pct": 0.28,
 "pos": "WR",
-"snap_pct": 0.384,
-"snaps": 128,
+"snap_pct": 0.367,
+"snaps": 147,
 "team": "BUF",
 "weeks": [
 {
@@ -35083,6 +37121,27 @@
 "pct": 0.26,
 "snaps": 16,
 "week": 15
+},
+{
+"pct": 0.28,
+"snaps": 19,
+"week": 16
+}
+]
+},
+"tyren montgomery": {
+"gp": 0,
+"id": "00-0040919",
+"last_pct": 0.0,
+"pos": "WR",
+"snap_pct": 0.0,
+"snaps": 0,
+"team": "TEN",
+"weeks": [
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -35118,12 +37177,12 @@
 ]
 },
 "tyrone tracy": {
-"gp": 9,
+"gp": 10,
 "id": "00-0039384",
-"last_pct": 0.41,
+"last_pct": 0.6,
 "pos": "RB",
-"snap_pct": 0.203,
-"snaps": 126,
+"snap_pct": 0.243,
+"snaps": 160,
 "team": "NYG",
 "weeks": [
 {
@@ -35170,6 +37229,11 @@
 "pct": 0.41,
 "snaps": 24,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 34,
+"week": 16
 }
 ]
 },
@@ -35200,12 +37264,12 @@
 ]
 },
 "van jefferson": {
-"gp": 9,
+"gp": 10,
 "id": "00-0036415",
-"last_pct": 0.37,
+"last_pct": 0.26,
 "pos": "WR",
-"snap_pct": 0.299,
-"snaps": 161,
+"snap_pct": 0.295,
+"snaps": 176,
 "team": "WAS",
 "weeks": [
 {
@@ -35252,16 +37316,21 @@
 "pct": 0.37,
 "snaps": 19,
 "week": 15
+},
+{
+"pct": 0.26,
+"snaps": 15,
+"week": 16
 }
 ]
 },
 "velus jones": {
-"gp": 6,
+"gp": 7,
 "id": "00-0037745",
-"last_pct": 0.03,
+"last_pct": 0.1,
 "pos": "RB",
-"snap_pct": 0.082,
-"snaps": 32,
+"snap_pct": 0.084,
+"snaps": 38,
 "team": "SEA",
 "weeks": [
 {
@@ -35313,6 +37382,11 @@
 "pct": 0.03,
 "snaps": 2,
 "week": 15
+},
+{
+"pct": 0.1,
+"snaps": 6,
+"week": 16
 }
 ]
 },
@@ -35372,13 +37446,29 @@
 }
 ]
 },
+"will howard": {
+"gp": 1,
+"id": "00-0040203",
+"last_pct": 0.83,
+"pos": "QB",
+"snap_pct": 0.83,
+"snaps": 50,
+"team": "PIT",
+"weeks": [
+{
+"pct": 0.83,
+"snaps": 50,
+"week": 16
+}
+]
+},
 "will kacmarek": {
-"gp": 14,
+"gp": 15,
 "id": "00-0041524",
-"last_pct": 0.66,
+"last_pct": 0.38,
 "pos": "TE",
-"snap_pct": 0.417,
-"snaps": 343,
+"snap_pct": 0.415,
+"snaps": 367,
 "team": "MIA",
 "weeks": [
 {
@@ -35450,6 +37540,11 @@
 "pct": 0.66,
 "snaps": 27,
 "week": 15
+},
+{
+"pct": 0.38,
+"snaps": 24,
+"week": 16
 }
 ]
 },
@@ -35541,12 +37636,12 @@
 ]
 },
 "woody marks": {
-"gp": 13,
+"gp": 14,
 "id": "00-0040583",
-"last_pct": 0.57,
+"last_pct": 0.51,
 "pos": "RB",
-"snap_pct": 0.575,
-"snaps": 501,
+"snap_pct": 0.57,
+"snaps": 536,
 "team": "HOU",
 "weeks": [
 {
@@ -35613,16 +37708,21 @@
 "pct": 0.57,
 "snaps": 35,
 "week": 15
+},
+{
+"pct": 0.51,
+"snaps": 35,
+"week": 16
 }
 ]
 },
 "xavier gipson": {
-"gp": 5,
+"gp": 6,
 "id": "00-0038496",
-"last_pct": 0.08,
+"last_pct": 0.04,
 "pos": "WR",
-"snap_pct": 0.088,
-"snaps": 28,
+"snap_pct": 0.08,
+"snaps": 30,
 "team": "NYG",
 "weeks": [
 {
@@ -35649,16 +37749,21 @@
 "pct": 0.08,
 "snaps": 5,
 "week": 15
+},
+{
+"pct": 0.04,
+"snaps": 2,
+"week": 16
 }
 ]
 },
 "xavier hutchinson": {
-"gp": 14,
+"gp": 15,
 "id": "00-0038618",
-"last_pct": 0.87,
+"last_pct": 0.6,
 "pos": "WR",
-"snap_pct": 0.657,
-"snaps": 628,
+"snap_pct": 0.653,
+"snaps": 669,
 "team": "HOU",
 "weeks": [
 {
@@ -35730,6 +37835,11 @@
 "pct": 0.87,
 "snaps": 53,
 "week": 15
+},
+{
+"pct": 0.6,
+"snaps": 41,
+"week": 16
 }
 ]
 },
@@ -35770,12 +37880,12 @@
 ]
 },
 "xavier restrepo": {
-"gp": 6,
+"gp": 7,
 "id": "00-0040522",
-"last_pct": 0.85,
+"last_pct": 0.75,
 "pos": "WR",
-"snap_pct": 0.445,
-"snaps": 183,
+"snap_pct": 0.489,
+"snaps": 229,
 "team": "TEN",
 "weeks": [
 {
@@ -35812,16 +37922,21 @@
 "pct": 0.85,
 "snaps": 61,
 "week": 15
+},
+{
+"pct": 0.75,
+"snaps": 46,
+"week": 16
 }
 ]
 },
 "xavier smith": {
-"gp": 8,
+"gp": 9,
 "id": "00-0038359",
-"last_pct": 0.1,
+"last_pct": 0.21,
 "pos": "WR",
-"snap_pct": 0.3,
-"snaps": 162,
+"snap_pct": 0.29,
+"snaps": 175,
 "team": "LA",
 "weeks": [
 {
@@ -35863,16 +37978,21 @@
 "pct": 0.1,
 "snaps": 7,
 "week": 15
+},
+{
+"pct": 0.21,
+"snaps": 13,
+"week": 16
 }
 ]
 },
 "xavier worthy": {
-"gp": 14,
+"gp": 15,
 "id": "00-0039894",
-"last_pct": 0.52,
+"last_pct": 0.58,
 "pos": "WR",
-"snap_pct": 0.756,
-"snaps": 681,
+"snap_pct": 0.745,
+"snaps": 720,
 "team": "KC",
 "weeks": [
 {
@@ -35944,6 +38064,11 @@
 "pct": 0.52,
 "snaps": 34,
 "week": 15
+},
+{
+"pct": 0.58,
+"snaps": 39,
+"week": 16
 }
 ]
 },
@@ -35994,12 +38119,12 @@
 ]
 },
 "zach ertz": {
-"gp": 8,
+"gp": 9,
 "id": "00-0030061",
-"last_pct": 0.06,
+"last_pct": 0.07,
 "pos": "TE",
-"snap_pct": 0.231,
-"snaps": 102,
+"snap_pct": 0.213,
+"snaps": 106,
 "team": "PHI",
 "weeks": [
 {
@@ -36041,16 +38166,21 @@
 "pct": 0.06,
 "snaps": 4,
 "week": 15
+},
+{
+"pct": 0.07,
+"snaps": 4,
+"week": 16
 }
 ]
 },
 "zachariah branch": {
-"gp": 11,
+"gp": 12,
 "id": "00-0041044",
-"last_pct": 0.58,
+"last_pct": 0.76,
 "pos": "WR",
-"snap_pct": 0.327,
-"snaps": 230,
+"snap_pct": 0.363,
+"snaps": 267,
 "team": "ATL",
 "weeks": [
 {
@@ -36107,6 +38237,11 @@
 "pct": 0.58,
 "snaps": 45,
 "week": 15
+},
+{
+"pct": 0.76,
+"snaps": 37,
+"week": 16
 }
 ]
 },
@@ -36143,6 +38278,11 @@
 "pct": 0.02,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -36164,6 +38304,11 @@
 "pct": 0.01,
 "snaps": 1,
 "week": 15
+},
+{
+"pct": 0.0,
+"snaps": 0,
+"week": 16
 }
 ]
 },
@@ -36199,12 +38344,12 @@
 ]
 },
 "zavion thomas": {
-"gp": 13,
+"gp": 14,
 "id": "00-0041051",
-"last_pct": 0.39,
+"last_pct": 0.34,
 "pos": "WR",
-"snap_pct": 0.185,
-"snaps": 163,
+"snap_pct": 0.196,
+"snaps": 187,
 "team": "CHI",
 "weeks": [
 {
@@ -36276,16 +38421,21 @@
 "pct": 0.39,
 "snaps": 28,
 "week": 15
+},
+{
+"pct": 0.34,
+"snaps": 24,
+"week": 16
 }
 ]
 },
 "zay flowers": {
-"gp": 13,
+"gp": 14,
 "id": "00-0039064",
-"last_pct": 0.89,
+"last_pct": 0.8,
 "pos": "WR",
-"snap_pct": 0.742,
-"snaps": 607,
+"snap_pct": 0.746,
+"snaps": 671,
 "team": "BAL",
 "weeks": [
 {
@@ -36352,6 +38502,11 @@
 "pct": 0.89,
 "snaps": 57,
 "week": 15
+},
+{
+"pct": 0.8,
+"snaps": 64,
+"week": 16
 }
 ]
 },
